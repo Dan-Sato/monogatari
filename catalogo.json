@@ -6048,42 +6048,87 @@
       "chapter_kanji": "第六百七十二章",
       "arc": "86 - 昔語り編 — のっぺらぼうと笠地蔵",
       "group": "86 - 昔語り編 — のっぺらぼうと笠地蔵",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "雨の夜には、昔話を",
+      "file": "chapters/第672章　雨の夜には、昔話を.html",
+      "status": "existing"
     },
     {
       "chapter": 673,
       "chapter_kanji": "第六百七十三章",
       "arc": "86 - 昔語り編 — のっぺらぼうと笠地蔵",
       "group": "86 - 昔語り編 — のっぺらぼうと笠地蔵",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "お客さん、こんな顔でしたか",
+      "file": "chapters/第673章　お客さん、こんな顔でしたか.html",
+      "status": "existing"
     },
     {
       "chapter": 674,
       "chapter_kanji": "第六百七十四章",
       "arc": "86 - 昔語り編 — のっぺらぼうと笠地蔵",
       "group": "86 - 昔語り編 — のっぺらぼうと笠地蔵",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "雪の日の、五つの笠",
+      "file": "chapters/第674章　雪の日の、五つの笠.html",
+      "status": "existing"
     },
     {
       "chapter": 675,
       "chapter_kanji": "第六百七十五章",
       "arc": "86 - 昔語り編 — のっぺらぼうと笠地蔵",
       "group": "86 - 昔語り編 — のっぺらぼうと笠地蔵",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "戸口に届いた、あたたかいもの",
+      "file": "chapters/第675章　戸口に届いた、あたたかいもの.html",
+      "status": "existing"
     },
     {
       "chapter": 676,
       "chapter_kanji": "第六百七十六章",
       "arc": "86 - 昔語り編 — のっぺらぼうと笠地蔵",
       "group": "86 - 昔語り編 — のっぺらぼうと笠地蔵",
+      "title": "雨上がりまで、もう一話？",
+      "file": "chapters/第676章　雨上がりまで、もう一話？.html",
+      "status": "existing"
+    },
+    {
+      "chapter": 677,
+      "chapter_kanji": "第六百七十七章",
+      "arc": "87 - ",
+      "group": "87 - ",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 678,
+      "chapter_kanji": "第六百七十八章",
+      "arc": "87 - ",
+      "group": "87 - ",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 679,
+      "chapter_kanji": "第六百七十九章",
+      "arc": "87 - ",
+      "group": "87 - ",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 680,
+      "chapter_kanji": "第六百八十章",
+      "arc": "87 - ",
+      "group": "87 - ",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 681,
+      "chapter_kanji": "第六百八十一章",
+      "arc": "87 - ",
+      "group": "87 - ",
       "title": null,
       "file": null,
       "status": "planned"

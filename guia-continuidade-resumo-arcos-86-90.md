@@ -59,7 +59,7 @@ Antes de dormir, discutem quem apagará a luz da sala. 舞, que passou a noite p
 _Cinco chapéus num dia de neve_
 
 A chuva continua no dia seguinte. Antes do café, ダン pergunta a ティファ se terá treino, já que está chovendo. Ela diz que o bom da calestenia é que dá para fazer em qualquer lugar, já que usa o peso do corpo para os exercícios, então ficam só com a rotina de exercícios no meio da sala.
-Depois, durante o café, ティファ acusa 舞 de ter tornado uma toalha comum suspeita. ダン acrescenta que agora esperará o vendedor mostrar o rosto antes de pedir soba. キャミィ considera exagero, embora tenha acendido a luz do corredor sem necessidade na noite anterior.
+Depois, durante o café, retomando a noite anterior, ティファ acusa 舞 de ter tornado uma toalha comum suspeita. ダン acrescenta que agora esperará o vendedor mostrar o rosto antes de pedir soba. キャミィ considera exagero, embora tenha acendido a luz do corredor sem necessidade na noite anterior.
 舞 oferece uma história mais tranquila como compensação. Dessa vez, nada de apagar luminárias. Enquanto os outros dobram algumas roupas secas e preparam o lanche, ela apresenta um casal idoso que vive com pouco e deseja comprar comida para o Ano-Novo.
 O marido leva chapéus de palha para vender, mas não consegue compradores. Na volta, debaixo de neve, encontra seis estátuas de Jizō com a cabeça descoberta. Ele limpa a neve e distribui os cinco chapéus. Para o último, usa seu próprio tenugui.
 キャミィ pergunta se o tecido não ficará molhado. 舞 admite que a criança que foi também se preocupava com detalhes assim. ダン pergunta o que a avó respondia. 「ないより、あったかいでしょう、って」.
@@ -96,7 +96,7 @@ Mais tarde, uma sacola esquecida perto da entrada faz ダン anunciar a chegada 
 
 _Mais uma história até a chuva passar?_
 
-No terceiro dia, a chuva enfraquece, mas ninguém se anima a sair só para comprovar. ダン encontra 舞 no sofá, folheando um livro enquanto tenta lembrar uma frase da avó. Pergunta se ela tinha vozes para todos os personagens. 「私より、ずっと上手だったわよ」. Ele duvida; ela recebe o elogio sem esconder a satisfação.
+No terceiro dia, a chuva enfraquece, mas ninguém se anima a sair só para comprovar. ダン encontra 舞 no sofá, folheando um livro enquanto tenta lembrar uma frase da avó. Ele senta ao lado e a puxa para ela deitar em seu colo e pergunta se ela tinha vozes para todos os personagens. 「私より、ずっと上手だったわよ」. Ele duvida; ela recebe o elogio sem esconder a satisfação.
 ティファ e キャミィ se juntam aos dois com bebidas quentes. A conversa vira uma comparação: qual conto deixou a imagem mais forte? キャミィ escolhe os chapéus na neve, mas admite que o vendedor de soba continua atrapalhando. ティファ prefere a mulher do velho, porque sua primeira reação foi acolhê-lo.
 舞 conta um pequeno detalhe de como escutava as histórias em criança: tentava prolongar a hora de dormir fazendo perguntas sobre tudo. Não precisa ser uma grande revelação sobre sua família; basta a lembrança de alguém ajeitando a coberta enquanto ela pedia mais uma.
 ダン pede exatamente isso. 舞 percebe a imitação e o cutuca. Antes que escolha outro conto, uma batida no corredor faz ティファ virar o rosto depressa. É apenas uma porta vizinha fechando. キャミィ tenta não rir e falha.
