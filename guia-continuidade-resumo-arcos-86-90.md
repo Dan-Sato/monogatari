@@ -119,3 +119,89 @@ Quando perguntam o jantar, ele sugere soba. Três olhares respondem antes das pa
 - **A neve pertence à história:** o presente continua nos dias chuvosos da continuidade atual; não há salto automático para o Ano-Novo.
 - **Ritmo da escrita futura:** os contos precisam aparecer narrados em cenas, não apenas mencionados. As interrupções devem criar cumplicidade sem destruir o suspense ou impedir que 舞 termine uma passagem.
 - Não é necessário descrever o treino, é a rotina semanal offscreen, só a mensão já é suficiente
+
+## 87 — 677–681 - 大人の遊び編２
+
+_Brincadeiras adultas — Parte 2_
+
+Cinco capítulos, **677–681**, o arco 86 encerra no 676, e o arco 64 permanece registrado como uma experiência consensual de intimidade e confiança entre os casais. A continuação pode desenvolver a comunicação entre eles sem repetir as mesmas situações.
+
+### 677 — 寄り道の袋は、まだ開けない
+
+_Ainda não abram a sacola do desvio_
+
+Num dia em que ダン e キャミィ ficam encarregados de fazer pequenas compras, na volta para casa, ダン e キャミィ passam diante da loja que 舞 e ティファ visitaram meses antes. Ele diminui o passo e comenta que 舞 continua lembrando uma promessa: os dois também deveriam escolher alguma surpresa. キャミィ olha a vitrine, depois a lista de mantimentos. 「……帰り道ではあるな」.
+
+Entram tentando agir com naturalidade, mas descobrem que nenhum dos dois sabe por onde começar. ダン lê uma embalagem pelo lado errado; キャミィ pede esclarecimentos sobre um produto com tamanha seriedade que ele precisa se afastar para esconder uma risada. Ela percebe e o chama para ouvir a explicação também.
+
+Na seção de figurinos, キャミィ encontra um conjunto temático de gata para ティファ. ダン lembra o Halloween e pergunta se aquilo é uma revanche. 「似合うと思っただけだ」. A resposta sai depressa demais. Ela compra brinquedos como pena para cócegas, pequeno vibrador, etc... Ele escolhe algumas surpresas para 舞, mas admite que comprar algo não significa saber se ela vai gostar. Dentre as coisas estão corda shibari, pregador de mamilo, pequeno vibrador, etc...
+
+Combinam guardar os presentes separadamente e conversar antes de qualquer plano. Ao sair, percebem que esqueceram o produto mais banal da lista. Precisam voltar ao supermercado carregando as sacolas discretas como se fossem compras inteiramente comuns.
+
+Em casa, 舞 reconhece a expressão dos dois antes de ver as embalagens. ティファ pergunta se encontraram tudo. ダン responde que sim; キャミィ corrige: faltou o detergente. As perguntas sobre o desvio começam imediatamente, mas os presentes ficam fechados até depois do jantar.
+
+### 678 — 猫役は、私ですか？
+
+_Eu vou fazer o papel de gata?_
+
+Depois do jantar, no quarto, キャミィ chama ティファ para mostrar o presente. Sua explicação começa prática: viu o conjunto, lembrou do Halloween e achou que combinaria com ela. ティファ retira as orelhas da embalagem e pergunta se precisa ouvir uma apresentação tão formal para aceitar um presente da namorada.
+
+Ao experimentar o figurino, percebe que キャミィ preparou cuidadosamente o quarto, mas não pensou no que dizer quando ela aparecesse. A pausa entre as duas vale mais que qualquer elogio ensaiado. 「何か言ってくれないと、恥ずかしいんだけど」. キャミィ finalmente responde que ficou bonita.
+
+ティファ aproveita a inversão de papéis para pedir um pouco de leite e escolher a música. キャミィ percebe que, mesmo tendo organizado a surpresa, não precisa conduzir cada momento. Elas conversam sobre o que lhes agrada, o que parece engraçado apenas na imaginação e o que preferem deixar de lado.
+
+O romance segue com a gata ティファ engatinhando na cama, miando, lambendo partes do corpo, abraços, uso dos brinquedos. Uma cena um pouco mais quente. Mais tarde, com as duas acomodadas e conversando sem pressa. ティファ tira as orelhas, coloca-as em キャミィ e declara que o acessório deve ser compartilhado.
+
+### 679 — 格好をつけるのは、難しい
+
+_É difícil bancar o confiante_
+
+Ao mesmo tempo em que キャミィ e ティファ estão brincando, no outro quarto, ダン apresenta seus presentes a 舞, corda shibari, pregador de mamilo, pequeno vibrador, entre outros. Ela demonstra expanto e curiosidade sincera, mas logo percebe que ele está preocupado em corresponder a uma imagem muito específica de alguém seguro e experiente. Quando tenta fazer uma entrada solene, esquece parte do que pretendia dizer e ri de si mesmo.
+
+舞 não o deixa transformar a surpresa numa prova. Senta-se ao seu lado e pergunta quais escolhas realmente despertaram sua curiosidade. Ele admite que parte das compras veio da expectativa de agradá-la, não de uma preferência própria. Se bem que algumas coisas podem ter sido preferência própria. 「喜んでほしかったんだけど、ちょっと張り切りすぎたかも」.
+
+Ela gosta de ter sido lembrada, mas prefere ouvi-lo a assistir a uma atuação desconfortável. Examinam os presentes, conversam e deixam alguns guardados, sem obrigação de aproveitar tudo naquela noite. A aproximação romântica acontece com a amarração mal feita, presilha muito apertada, etc. Depois que ele percebe que ela está desconfortável no sentido de mal feito, não de sentimento, ele retira um pouco das coisas e eles brincam só com o brinqueddo de vibrar e beijos pelo corpo. Depois do romance a narrativa corta para uma conversa posterior.
+
+ダン acaba confessando que tomar a iniciativa daquela maneira não lhe pareceu tão natural quanto esperava. 舞 pergunta se isso significa que a companhia foi ruim. Ele nega imediatamente. O problema não era estar com ela, mas tentar representar alguém que não era.
+
+Ela o abraça e brinca que deveria ter avisado antes de preparar um discurso inteiro. Ele pergunta se foi tão óbvio. 「最初の一言からね」. O capítulo termina com os dois rindo e guardando os presentes juntos, em vez de tratar a noite como sucesso ou fracasso.
+
+### 680 — 好きなことは、口にしないと
+
+_É preciso dizer do que se gosta_
+
+Na manhã seguinte, 舞 encontra uma das peças sobre o sofá e pergunta quem esteve ali. キャミィ responde que a investigação não diz respeito a ela. ティファ aparece atrás, oferece-lhe uma xícara e acrescenta um discreto 「にゃん」. キャミィ quase esquece de pegar o chá.
+
+舞 provoca キャミィ sobre a compra do figurino. ティファ aceita comentar a surpresa, mas estabelece que certas lembranças pertencem apenas às duas. A conversa dos quatro permanece nas partes engraçadas: embalagens difíceis de entender, planos excessivos e falas que não saíram como imaginavam. 舞 e ダン comentam que ouviram alguns miados no quarto delas.
+
+Quando chega sua vez, ダン hesita. Explica que se sentiu estranho tentando assumir um papel mais controlador. Acha que prefere quando 舞 toma a iniciativa e ele pode acompanhá-la, sem precisar dirigir a situação. Diz isso sem pedir desculpas, embora procure a reação dela.
+
+舞 começa com uma provocação, percebe que ele está falando sério e responde da mesma forma. Fica feliz em finalmente ダン e キャミィ cumprirem a promessa. ティファ observa que experimentar também pode servir para descobrir o que não combina com alguém. キャミィ acrescenta que nenhuma compra obriga a manter um plano.
+
+A conversa se desvia para quem costuma escolher os passeios, as refeições e os filmes. Descobrem que os papéis mudam conforme a ocasião: 舞 gosta de organizar encontros, mas entrega a cozinha sem protestar, apesar de amar fazer bentôs; キャミィ confia em ティファ para escolher músicas.
+
+Mais tarde, sozinha no quarto, 舞 encontra a roupa guardada do arco anterior (64 大人の遊び編 (caps. 547–551)). Olha para ela por um instante e sorri. Em vez de anunciar um grande plano, pergunta a ダン se ele quer deixar a próxima noite por conta dela. A resposta vem sem hesitação.
+
+### 681 — 「舞様」は、朝食まで
+
+_“Mai-sama” até o café da manhã_
+
+Na noite seguinte, 舞 chama ダン ao quarto usando a roupa que havia guardado. Sua postura é teatral, mas ela quebra o personagem antes de começar: quer saber se ele realmente está confortável em deixá-la conduzir a surpresa. Ele confirma e, entrando na brincadeira, responde: 「はい、舞様」.
+
+A expressão de satisfação dela dura pouco. ダン repete o tratamento com tanta solenidade que os dois precisam interromper a cena para rir. 舞 reclama que ele está confundindo autoridade com uma personagem de drama histórico. Ele pede instruções mais claras; ela responde que a primeira é parar de antecipar o roteiro inteiro.
+
+A noite a bricadeira segue com lambidas nos pés, axilas e punições a ele. Há beijos pelo corpo, abraços, mãos no bumbum, mamilos e virilha. O capítulo retoma na manhã seguinte, quando 舞 chega à cozinha esperando uma rotina normal. ダン lhe oferece uma xícara e pergunta: 「お茶でよろしいですか、舞様？」.
+
+ティファ ergue os olhos. キャミィ espera alguns segundos e pergunta se houve mudança na administração do apartamento. 舞 tenta preservar a dignidade, mas perde a expressão quando ダン acrescenta que a torrada também está pronta.
+
+A brincadeira continua até ele usar o tratamento ao pedir que ela passe a manteiga. Agora é 舞 quem fica sem graça e exige o fim do título. Ele se aproxima, chama-a simplesmente pelo nome e lhe dá um beijo.
+
+Ao guardarem as compras, concordam que não precisam repetir papéis para provar nada. 舞 ainda reserva o direito de preparar novas surpresas. ダン concorda — desde que ninguém transforme o café da manhã numa cerimônia oficial.
+
+### Notas de continuidade
+
+- A ida à loja cumpre a promessa de ダン e キャミィ escolherem presentes, sem criar obrigação de usar tudo.
+- As conversas coletivas preservam ou não a privacidade de cada casal, não existe vergonha ou pudor entre os quatro; o humor vem dos preparativos e dos mal-entendidos.
+- A preferência de ダン não altera sua autonomia cotidiana nem o progresso do treinamento.
+- 「舞様」 funciona como brincadeira particular que transborda para a manhã seguinte, não como mudança permanente na relação.
+- A roupa guardada retorna como ligação com o arco 64; os detalhes dessa continuidade seguem a referência que você forneceu.

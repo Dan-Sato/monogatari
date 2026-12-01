@@ -207,3 +207,4 @@ Focada em:
 - **Personagens do FFVII:** Personagens do FFVII aparecem por meio do passado narrado por ティファ. _Arcos: ティファの過去編_
 - **ヤンユー** (Jianyu): Irmã de Xiayu; Escapa da instalação e volta para buscar a irmã, com um bastão e trança longa (635). Desconfia da Delta Red e exige que o resgate não vire recrutamento. Chama a ジウユー pelo nome, abre as presilhas da máscara (639) e assina o termo de tratamento (640). _Arcos: ドールズの帰る場所編 1_
 - **ジウユー** (Xiayu): Irmã de Jianyu; Mantida por uma máscara de rosto inteiro que dá ordens e confunde a orientação. Ataca com nunchaku e repete 「対象を排除する」 (638). Hesita com o hábito de dividir o prato, perde a máscara e diz 「お姉ちゃん？」 (639). Aceita ir a Londres com a irmã (640). _Arcos: ドールズの帰る場所編 1_
+-
