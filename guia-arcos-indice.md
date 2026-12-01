@@ -376,3 +376,7 @@ Cotidiano distribuídos por alguns dias: supermercado, roupa para lavar, uma peq
 ### 86 — 672–676 - 昔語り編 — のっぺらぼうと笠地蔵 (Contos de outros tempos — O sem-rosto e os Jizō de chapéu)
 
 Ao longo de três dias chuvosos, 舞 conta duas histórias: um conto misterioso, um homem encontra uma mulher sem rosto e procura abrigo junto de um vendedor de soba, apenas para descobrir que o segundo encontro também é sobrenatural. É curto e funciona pela maneira de contar, não por violência ou explicações sobre o monstro. Para o segundo, a variante do casal idoso, dos seis Jizō e dos cinco chapéus, completados com um tenugui. O contraste é bom: a primeira história termina com uma luz se apagando; a segunda, com um gesto de cuidado sendo retribuído.
+
+### 87 — 677–681 - 大人の遊び編２ (Brincadeiras adultas — Parte 2)
+
+Cumprindo a promessa de visitar a loja de "brinquedos adultos", o arco 86 encerra no 676, e o arco 64 permanece registrado como uma experiência consensual de intimidade e confiança entre os casais. A continuação pode desenvolver a comunicação entre eles sem repetir as mesmas situações.
