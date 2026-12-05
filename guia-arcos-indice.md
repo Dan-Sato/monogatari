@@ -377,6 +377,12 @@ Cotidiano distribuídos por alguns dias: supermercado, roupa para lavar, uma peq
 
 Ao longo de três dias chuvosos, 舞 conta duas histórias: um conto misterioso, um homem encontra uma mulher sem rosto e procura abrigo junto de um vendedor de soba, apenas para descobrir que o segundo encontro também é sobrenatural. É curto e funciona pela maneira de contar, não por violência ou explicações sobre o monstro. Para o segundo, a variante do casal idoso, dos seis Jizō e dos cinco chapéus, completados com um tenugui. O contraste é bom: a primeira história termina com uma luz se apagando; a segunda, com um gesto de cuidado sendo retribuído.
 
-### 87 — 677–681 - 大人の遊び編２ (Brincadeiras adultas — Parte 2)
+### 87 — 677–681 - 大人の遊び編２ (Brincadeiras adultas — Parte 2) ⭐⭐⭐⭐⭐⭐
 
 Cumprindo a promessa de visitar a loja de "brinquedos adultos", o arco 86 encerra no 676, e o arco 64 permanece registrado como uma experiência consensual de intimidade e confiança entre os casais. A continuação pode desenvolver a comunicação entre eles sem repetir as mesmas situações.
+
+### 88 — 682–688 - アルディア再訪編 — 王国対抗大闘技会 (De volta a アルディア — O Grande Torneio dos Reinos)
+
+A cidade neutra de リーベル recebe, a cada dez anos, delegações de vários reinos para uma competição de combate, magia, justas e astúcia. エルヴィラ contrata novamente os quatro mercenários para representar アルディア e acompanhá-la durante o evento.
+O torneio terá provas individuais que somam pontos para cada equipe, terminando numa disputa coletiva. Assim, todos participam sem precisar dominar todas as modalidades.
+A conspiração será conduzida por ヴァルター, responsável pela segurança mágica do evento. Ele pretende transformar a cerimônia final numa armadilha contra os governantes e atribuir o atentado a uma das delegações, provocando uma guerra. Sua identidade será descoberta pelas pistas, não por uma revelação sem preparação.

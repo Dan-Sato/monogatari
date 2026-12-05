@@ -166,7 +166,7 @@ Quando chega sua vez, ダン hesita. Explica que se sentiu estranho tentando ass
 A conversa avança e depois se desvia para quem costuma escolher os passeios, as refeições e os filmes. Descobrem que os papéis mudam conforme a ocasião: 舞 gosta de organizar encontros, mas entrega a cozinha sem protestar, apesar de amar fazer bentôs; キャミィ confia em ティファ para escolher músicas.
 Mais tarde, sozinha no quarto, 舞 encontra a roupa guardada do arco anterior (64 大人の遊び編 (caps. 547–551)). Olha para ela por um instante e sorri. Em vez de anunciar um grande plano, pergunta a ダン, voltando do banheiro, se ele quer deixar a noite por conta dela. A resposta vem sem hesitação.
 
-### 681 — 「舞様」は、朝食まで
+### 681 — 「舞様」は、朝食まで ⭐⭐⭐
 
 _“Mai-sama” até o café da manhã_
 
@@ -185,3 +185,135 @@ Concordam que não precisam repetir papéis para provar nada. 舞 ainda reserva 
 - A preferência de ダン não altera sua autonomia cotidiana nem o progresso do treinamento.
 - 「舞様」 funciona como brincadeira particular que transborda para a manhã seguinte, não como mudança permanente na relação.
 - A roupa guardada retorna como ligação com o arco 64; os detalhes dessa continuidade seguem a referência que você forneceu.
+
+## 88 — 682–688 - アルディア再訪編 — 王国対抗大闘技会
+
+_De volta a アルディア — O Grande Torneio dos Reinos_
+
+Proponho **sete capítulos, 682–688**, divididos em três sessões de RPG ao longo de alguns dias de dezembro. Isso dá espaço para conhecer a cidade, participar de provas diferentes, reunir pistas e impedir o atentado sem transformar a competição inteira num prólogo.
+
+Conferi o guia atualizado dos arcos 86–90 e consultei o capítulo 563. A continuação preserva a passagem pela campanha Sengoku, mas recupera as classes originais conforme sua proposta: ダン como mago e mestre, 舞 como ladra, ティファ como monge e キャミィ como guerreira. A numeração segue o encerramento do arco 87 no 681. [GitHub: guia atualizado](https://github.com/Dan-Sato/monogatari/blob/HEAD/guia-continuidade-resumo-arcos-86-90.md) · [GitHub: capítulo 563](https://github.com/Dan-Sato/monogatari/blob/HEAD/chapters/第563章%E3%80%80妖怪魔導師との決戦.html)
+
+### Premissa da campanha
+
+A cidade neutra de **リーベル** recebe, a cada dez anos, delegações de vários reinos para uma competição de combate, magia, justas e astúcia. エルヴィラ contrata novamente os quatro mercenários para representar アルディア e acompanhá-la durante o evento.
+
+O torneio terá provas individuais que somam pontos para cada equipe, terminando numa disputa coletiva. Assim, todos participam sem precisar dominar todas as modalidades.
+
+A conspiração será conduzida por **ヴァルター**, responsável pela segurança mágica do evento. Ele pretende transformar a cerimônia final numa armadilha contra os governantes e atribuir o atentado a uma das delegações, provocando uma guerra. Sua identidade será descoberta pelas pistas, não por uma revelação sem preparação.
+
+### 682 — 十二月の夜、冒険の続きを
+
+_Numa noite de dezembro, a continuação da aventura_
+
+No começo de dezembro, depois de terminarem uma obra de fantasia medieval, os quatro continuam discutindo uma decisão absurda do protagonista. キャミィ explica como teria evitado a emboscada; 舞 responde que, seguindo aquele raciocínio, a história terminaria antes da metade. ダン recolhe as xícaras e pergunta: 「じゃあ、自分たちならどうする？」
+
+As fichas antigas reaparecem. ティファ procura suas anotações, 舞 quer saber quanto dinheiro ainda possui e キャミィ pergunta se os equipamentos sobreviveram à campanha anterior. ダン anuncia o retorno a アルディア, agora com os papéis originais. A preparação ocupa os dias seguintes, enquanto elas discutem compras imaginárias durante tarefas perfeitamente comuns.
+
+Na primeira sessão, o grupo é recebido por エルヴィラ, imediatamente depois de voltarem do portal do arco 66. 戦国異聞録編 (557–563). A rainha, de vestido decotado e confiança exuberante, celebra o retorno dos mercenários e apresenta seu convite para o torneio. Aproxima-se do mago e da ladra e comenta que sentiu falta de sua companhia.
+
+舞 levanta a mão fora da personagem: 「それ、誰が言ってるの？」. ダン responde que é uma fala da rainha, não uma declaração pessoal. ティファ pede que ele continue interpretando, porque a explicação ficou ainda mais suspeita.
+
+O contrato promete pagamento, hospedagem e uma parcela dos prêmios. キャミィ examina as condições; 舞 já imagina o tesouro. A aventura começa quando as torres de リーベル aparecem além da estrada, cercadas por bandeiras de reinos que não costumam dividir a mesma mesa.
+
+### 683 — 中立都市と、最初の失敗
+
+_A cidade neutra e o primeiro desastre_
+
+リーベル recebe os viajantes com mercados, músicos e competidores exibindo armaduras caras demais. ダン descreve uma entrada grandiosa, interrompida quando 舞 pergunta se consegue identificar quem está carregando a maior bolsa. Ele lembra que acabaram de chegar como representantes oficiais. 「下見よ、下見」.
+
+Na inscrição, descobrem que o torneio soma resultados de várias modalidades. キャミィ quer distribuir as provas segundo as habilidades das fichas; ティファ prefere experimentar algo diferente. Decidem começar pela astúcia, cuja primeira etapa exige atravessar um percurso e recuperar um estandarte sem disparar os alarmes.
+
+舞 anuncia uma entrada elegante por cima de um muro. A rainha comenta que é a mais bela ladra do reino. Mas o dado prega uma peça e a ladra cai sobre um carro de adereços e emerge coberta por fitas cerimoniais. Ela insiste que se trata de um disfarce improvisado. ティファ transforma a distração numa oportunidade, enquanto キャミィ protege a retirada e o mago tenta um truque simples que funciona melhor que o plano original.
+
+Conseguem pontuar, mas não vencer a etapa. Durante a saída, 舞 encontra um crachá de manutenção entre as fitas. O objeto apresenta um símbolo diferente daquele usado pelos funcionários que conheceram.
+
+No apartamento, キャミィ anota o detalhe. ダン tenta encerrar a sessão com a chegada à hospedaria, mas elas querem seguir o funcionário imediatamente. Ele fecha o caderno: 「続きは次回」. Três protestos respondem antes que possa guardar os dados.
+
+### 684 — 槍と魔法と、予定外の拍手
+
+_Lanças, magia e aplausos inesperados_
+
+Na sessão seguinte, ダン encontra as três prontas antes de terminar de organizar a mesa. 舞 colocou os lanches perto da própria ficha e declara que representam as provisões da ladra. キャミィ pede que não coma os marcadores.
+
+O torneio continua com a justa. A guerreira de キャミィ demonstra excelente controle da lança, o que faz a rainha elogiá-la pela técnica e beleza, mas uma rolagem ruim faz sua montaria parar diante de um enfeite da pista. Ela questiona a disciplina do cavalo; ティファ lembra que ele não recebeu suas instruções. Na segunda passagem, consegue uma vitória limpa e agradece ao animal com uma solenidade que diverte a mesa inteira.
+
+Na prova de magia, o mago de ダン precisa acertar alvos móveis. O resultado de seus dados fica exposto e as outras resolvem a pontuação. Ele consegue completar o percurso, mas um efeito de luz assume uma forma ridícula, recebendo mais aplausos do que o feitiço planejado.
+
+エルヴィラ manda um cumprimento especialmente caloroso. 舞 pergunta se a rainha não tem outros representantes para elogiar. Respondem que já elogiou a キャミィ e ela mesma um tempo atrás.
+
+Entre as provas, ティファ observa um funcionário marcando a estrutura acima da tribuna real. キャミィ reconhece o símbolo do crachá. Ao investigar, descobrem uma lâmina de cristal inserida num mecanismo de proteção. Oficialmente, a peça deveria conter apenas inscrições defensivas.
+
+Antes que possam examinar melhor, os competidores são chamados para a etapa seguinte. A investigação agora disputa tempo com o torneio.
+
+### 685 — 武闘の舞台と、消えた職人
+
+_A arena de combate e o artesão desaparecido_
+
+ティファ entra na prova de combate desarmado contra uma adversária que não pode superar apenas repetindo golpes. ダン descreve uma lutadora paciente, especializada em aproveitar avanços precipitados. Na primeira troca, a monge perde o equilíbrio e quase sai da área.
+
+キャミィ começa a oferecer três instruções ao mesmo tempo. ティファ cobre sua ficha: 「今は、私の番」. Muda de estratégia, provoca uma aproximação e vence por margem pequena. A rainha elogia pela vitória e pelo corpo escultural. A adversária aceita o resultado e, no intervalo, comenta que seu amuleto de proteção foi recolhido para uma inspeção incomum.
+
+Em paralelo, 舞 procura o artesão responsável pelos cristais. Encontra a oficina fechada, mas decide entrar depois de verificar sinais de luta. Uma falha discreta faz uma campainha tocar; ela passa o resto da busca tentando convencê-la a parar como se o objeto pudesse negociar.
+
+O grupo encontra o artesão preso num depósito próximo. Ele revela que foi obrigado a alterar peças das proteções cerimoniais. Não conhece todos os responsáveis, mas identifica uma autorização assinada pelo gabinete de segurança mágica.
+
+Os quatro levam as informações a エルヴィラ em particular. Ela interrompe as brincadeiras e ouve com atenção. Cancelar o evento sem provas suficientes pode provocar pânico e um incidente diplomático; permanecer como se nada houvesse também seria irresponsável.
+
+A rainha aciona discretamente pessoas de confiança e pede aos mercenários que descubram o funcionamento da armadilha. Pela primeira vez, o prêmio deixa de ser a maior preocupação da ladra.
+
+### 686 — 仮面の宴と、四つの手がかり
+
+_O banquete de máscaras e as quatro pistas_
+
+O banquete entre delegações permite investigar sem abandonar oficialmente o torneio. エルヴィラ chega com os mercenários e usa uma conversa ostensivamente charmosa com o mago para atrair olhares, abrindo espaço para os outros circularem.
+
+Na mesa, 舞 pergunta se essa distração exige tanta proximidade. ダン mantém a voz da rainha para responder: 「外交には、距離感も大切ですわ」. Ela ameaça subornar o próprio mestre com o último doce.
+
+A investigação distribui descobertas: 舞 consegue uma cópia do programa cerimonial; キャミィ compara os turnos e encontra substituições de guardas; ティファ reconhece um falso assistente entre os funcionários; o mago examina uma réplica dos cristais fornecida pelo artesão.
+
+As peças se encaixam. Os governantes receberão distintivos que os ligam à proteção da arena. Na cerimônia final, o mesmo sistema será invertido, transformando o escudo numa prisão atingida por descargas mágicas. O sinal de ativação estará no bastão de ヴァルター, responsável pela segurança.
+
+Eles entregam as provas à rainha e aos aliados confiáveis. Porém, uma troca precipitada de distintivos faz um deles perceber que está sendo observado. Os conspiradores antecipam parte do plano.
+
+O capítulo termina com エルヴィラ voltando ao salão sem demonstrar alarme. Sob a mesa, entrega ao grupo uma mensagem curta: precisam impedir a ativação antes que os líderes sejam reunidos para a final.
+
+### 687 — 優勝よりも、大事なもの
+
+_Algo mais importante que vencer_
+
+A final coletiva começa com o grupo ainda entre os favoritos. O objetivo é conquistar um estandarte no centro de uma arena com obstáculos mágicos. 舞 observa que seria possível vencer e salvar todos; キャミィ responde que primeiro precisam garantir a segunda parte.
+
+O espetáculo oferece cobertura à operação. Aliados da rainha afastam discretamente espectadores das áreas vulneráveis, enquanto os mercenários usam o percurso para alcançar os mecanismos. O mago de ダン fica limitado ao apoio combinado; as decisões principais permanecem com as três jogadoras.
+
+舞 alcança a passarela, mas uma falha faz sua ferramenta cair numa bandeja levada por um funcionário. Precisa recuperá-la sem denunciar o movimento. ティファ abandona a disputa pelo estandarte para retirar um competidor de uma zona prestes a ser isolada. キャミィ chega à tribuna justamente quando ヴァルター tenta ativar os distintivos.
+
+A guerreira intercepta sua aproximação, enquanto a ladra corta a ligação de um dos cristais. A ativação começa incompleta: parte da estrutura se fecha sobre エルヴィラ. ティファ e o mago mantêm uma passagem aberta tempo suficiente para tirá-la dali.
+
+Desmascarado diante de testemunhas, ヴァルター tenta concluir o feitiço pela força. Os quatro precisam coordenar uma última ação. Na mesa, os dados rolam quase juntos. 舞 pede que ninguém toque no dela: desta vez, está absolutamente convencida de que a sorte entendeu a situação.
+
+### 688 — 女王の褒美と、冷めたお茶
+
+_A recompensa da rainha e o chá que esfriou_
+
+A ação conjunta interrompe o mecanismo e permite capturar ヴァルター. Os cristais, os documentos e o depoimento do artesão demonstram a conspiração; nenhuma delegação precisa aceitar uma acusação baseada apenas na palavra dos heróis.
+
+O torneio é encerrado depois que todos estão em segurança. Outra equipe recebe o título pelos resultados oficiais, enquanto os quatro ganham uma distinção pelo resgate. 舞 tenta negociar os dois prêmios. エルヴィラ pergunta se ela prefere dinheiro ou um jantar particular com a rainha. A ladra escolhe o dinheiro antes que o mago possa abrir a boca. A rainha pergunta se tem certeza com um tom um pouco desapontado e propõe que haja um banho na grande banheira real ou "algo a mais" depois do jantar também.
+
+Na despedida, a soberana agradece sem teatralidade. Os mercenários protegeram não apenas sua vida, mas a possibilidade de os reinos continuarem conversando. Depois, recupera o sorriso e diz que ainda espera revê-los em circunstâncias menos agitadas.
+
+ダン fecha o caderno. Só então percebem o chá frio e um prato que quase ninguém tocou durante a última cena. キャミィ revisa a classificação; ティファ quer saber o que havia numa porta que nunca abriram. 舞 pergunta quantas páginas ele precisou abandonar por causa das decisões delas.
+
+Ele mostra um encontro inteiro que não aconteceu. As três imediatamente querem jogá-lo. 「今日は、ここまで」.
+
+Enquanto guardam as fichas, conversam sobre a melhor falha da campanha. O cavalo vence por unanimidade, exceto pelo voto de キャミィ. Lá fora, a noite de dezembro está fria; dentro, deixam a próxima aventura para outro dia e vão preparar alguma coisa quente para comer.
+
+## Notas para a geração dos capítulos
+
+- **Campanha, não transporte real:** a aventura pode ganhar narração imersiva, mas cada capítulo terá pequenas voltas ao apartamento. Dados, interrupções e lanches mantêm clara a moldura de RPG.
+- **Continuação sem desfazer Sengoku:** recuperar as classes originais não apaga aquela aventura. Suas lembranças podem aparecer em comparações e piadas, sem trazer automaticamente poderes dos jobs anteriores.
+- **ダン como mestre e mago:** o personagem ajuda, mas não revela pistas por conhecimento do mestre nem resolve sozinho o clímax. Suas rolagens competitivas ficam abertas.
+- **Torneio com resultados legíveis:** astúcia no 683; justa e magia no 684; combate desarmado no 685; final coletiva no 687. Não é necessário vencer todas as provas.
+- **Pistas encadeadas:** crachá irregular → cristal alterado → artesão coagido → programa, distintivos e autorização → identificação do responsável.
+- **Falhas movimentam a história:** produzem constrangimento, dificuldades ou escolhas novas; não devem bloquear a única pista necessária nem ser anuladas imediatamente.
+- **エルヴィラ tem presença própria:** charmosa e provocadora, mas também capaz de agir politicamente e coordenar apoio. Não fica passivamente esperando o resgate.
