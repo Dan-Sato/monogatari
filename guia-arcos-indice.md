@@ -371,7 +371,7 @@ No dia seguinte, ティファ acorda mais cedo e por causa das lembranças do tr
 
 Cotidiano distribuídos por alguns dias: supermercado, roupa para lavar, uma pequena reorganização da casa e uma noite sem programação. A graça está nas diferenças de hábitos dos quatro, sem transformar toda tarefa numa competição ou numa operação militar.
 
-## Arcos 86–90 (folclore, sem-rosto e jizo; Brincadeiras adultas; )
+## Arcos 86–90 (folclore, sem-rosto e jizo; Brincadeiras adultas; RPG; Rotina ; )
 
 ### 86 — 672–676 - 昔語り編 — のっぺらぼうと笠地蔵 (Contos de outros tempos — O sem-rosto e os Jizō de chapéu)
 
@@ -385,4 +385,6 @@ Cumprindo a promessa de visitar a loja de "brinquedos adultos", o arco 86 encerr
 
 Numa noite de dezembro, o grupo retoma a campanha de RPG no apartamento e volta a アルディア, onde a rainha エルヴィラ os convida para o torneio entre reinos na cidade neutra de リーベル que ocorre a cada dez anos. São competições de combate, magia, justas e astúcia. Durante as provas, a 舞 acha um crachá com um símbolo estranho e o grupo descobre lâminas de cristal sabotando a proteção da arena. O artesão ガルム, coagido a fabricá-las, revela uma autorização do gabinete de segurança mágica. No banquete de máscaras, quatro pistas apontam o chefe de segurança ヴァルター, que usaria o bastão para transformar a barreira em prisão com descargas contra os líderes. Na final, o grupo ganha pontos, resgata um competidor e a rainha e desmascara ヴァルター. Vence o torneio por 1 ponto (66 a 65) e recebe uma medalha de mérito. De volta a アルディア, a 舞 escolhe ouro em vez do jantar, e a rainha deixa suas propostas em aberto. Na mesa, o ダン guarda uma aventura não jogada: a torre da ilusão e o labirinto de espelhos.
 
-### 89 — 689–693
+### 89 — 689–693 - 師走のうっかり日和編 (Dezembro, dias de pequenas distrações)
+
+Um intervalo leve antes do encontro de Natal: despertador, comida, uma encomenda, fotografias e discussões sem importância — que os quatro conseguem prolongar bastante.
