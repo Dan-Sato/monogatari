@@ -16,7 +16,7 @@ _Projeto de leitura em japonês._
 >
 > Dupla verificação de todas as tags
 >
-> Em torno de 25k a 30k caracteres no HTML
+> Em torno de 25k a 30k caracteres no HTML, no máximo 40k
 >
 > Nome dos arquivos: 第000章　タイトル.html
 >
@@ -52,738 +52,109 @@ _Projeto de leitura em japonês._
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>第五百七十六章 目覚めの朝、そして誕生日</title>
+    <title>第六百八十一章 「舞様」は、朝食まで</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div class="page">
-      <h1>
-        第五百七十六章
-        <ruby>目覚<rt>めざ</rt><span class="mean">despertar</span></ruby
-        >めの<ruby>朝<rt>あさ</rt><span class="mean">manha</span></ruby
-        >、そして<ruby>誕生日<rt>たんじょうび</rt><span class="mean">aniversario</span></ruby>
-      </h1>
+      <h1><ruby>第<rt>だい</rt><span class="mean">ordinal</span></ruby><ruby>六百八十一<rt>ろっぴゃくはちじゅういち</rt><span class="mean">681</span></ruby><ruby>章<rt>しょう</rt><span class="mean">capítulo</span></ruby> 「<ruby>舞様<rt>まいさま</rt><span class="mean">Mai-sama</span></ruby>」は、<ruby>朝食<rt>ちょうしょく</rt><span class="mean">café da manhã</span></ruby>まで</h1>
 
-      <p>
-        <ruby>朝<rt>あさ</rt><span class="mean">manha</span></ruby
-        >の<ruby>光<rt>ひかり</rt><span class="mean">luz</span></ruby
-        >が<ruby>カーテン<rt>カーテン</rt><span class="mean">cortina</span></ruby
-        >の<ruby>隙間<rt>すきま</rt><span class="mean">fresta</span></ruby
-        >から<ruby>柔<rt>やわ</rt><span class="mean">suave</span></ruby
-        >らかく<ruby>差<rt>さ</rt><span class="mean">entrar</span></ruby
-        >し<ruby>込<rt>こ</rt><span class="mean">entrar</span></ruby
-        >んでいた。<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >は<ruby>先<rt>さき</rt><span class="mean">primeiro</span></ruby
-        >に<ruby>目<rt>め</rt><span class="mean">olhos</span></ruby
-        >を<ruby>覚<rt>さ</rt><span class="mean">despertar</span></ruby
-        >まし、<ruby>隣<rt>となり</rt><span class="mean">ao lado</span></ruby
-        >で<ruby>眠<rt>ねむ</rt><span class="mean">dormir</span></ruby
-        >っている<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >の<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >をぼんやりと<ruby>見<rt>み</rt><span class="mean">olhar</span></ruby
-        >つめた。<ruby>何<rt>なに</rt><span class="mean">nada</span></ruby
-        >も<ruby>纏<rt>まと</rt><span class="mean">vestir</span></ruby
-        >わない<ruby>二人<rt>ふたり</rt><span class="mean">os dois</span></ruby
-        >の<ruby>体<rt>からだ</rt><span class="mean">corpo</span></ruby
-        >が、<ruby>薄<rt>うす</rt><span class="mean">fino</span></ruby
-        >い<ruby>布団<rt>ふとん</rt><span class="mean">futon</span></ruby
-        >の<ruby>下<rt>した</rt><span class="mean">embaixo</span></ruby
-        >で<ruby>寄<rt>よ</rt><span class="mean">encostar-se</span></ruby
-        >り<ruby>添<rt>そ</rt><span class="mean">encostar-se</span></ruby
-        >っていた。
-      </p>
-
-      <p>
-        <ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >の<ruby>睫毛<rt>まつげ</rt><span class="mean">cilios</span></ruby
-        >が<ruby>微<rt>かす</rt><span class="mean">levemente</span></ruby
-        >かに<ruby>震<rt>ふる</rt><span class="mean">tremer</span></ruby
-        >え、それから<ruby>ゆっくり<rt>ゆっくり</rt><span class="mean">lentamente</span></ruby
-        >と<ruby>目<rt>め</rt><span class="mean">olhos</span></ruby
-        >が<ruby>開<rt>ひら</rt><span class="mean">abrir</span></ruby
-        >いた。<ruby>視線<rt>しせん</rt><span class="mean">olhar</span></ruby
-        >の<ruby>先<rt>さき</rt><span class="mean">adiante</span></ruby
-        >に、<ruby>じっと<rt>じっと</rt><span class="mean">fixamente</span></ruby
-        >こちらを<ruby>見<rt>み</rt><span class="mean">olhar</span></ruby
-        >つめる<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >の<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >があった。「……おはよう」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>眠<rt>ねむ</rt><span class="mean">sonolento</span></ruby
-        >そうな<ruby>声<rt>こえ</rt><span class="mean">voz</span></ruby
-        >で<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby
-        >った。「<ruby>何<rt>なに</rt><span class="mean">o que</span></ruby
-        >？<ruby>何<rt>なに</rt><span class="mean">algo</span></ruby
-        >かあった？」
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>小<rt>ちい</rt><span class="mean">pequeno</span></ruby
-        >さく<ruby>笑<rt>わら</rt><span class="mean">sorrir</span></ruby
-        >った。「<ruby>何<rt>なに</rt><span class="mean">nada</span></ruby
-        >もない。ただ<ruby>お前<rt>おまえ</rt><span class="mean">voce</span></ruby
-        >を<ruby>見<rt>み</rt><span class="mean">olhar</span></ruby
-        >てただけだ」<ruby>そう<rt>そう</rt><span class="mean">assim</span></ruby
-        >言<ruby>い<rt>い</rt><span class="mean">dizer</span></ruby
-        >ながら、<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >は<ruby>手<rt>て</rt><span class="mean">mao</span></ruby
-        >を<ruby>伸<rt>の</rt><span class="mean">estender</span></ruby
-        >ばして<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >の<ruby>頬<rt>ほお</rt><span class="mean">bochecha</span></ruby
-        >に<ruby>触<rt>ふ</rt><span class="mean">tocar</span></ruby
-        >れ、それから<ruby>乱<rt>みだ</rt><span class="mean">desarrumado</span></ruby
-        >れた<ruby>髪<rt>かみ</rt><span class="mean">cabelo</span></ruby
-        >を<ruby>そっと<rt>そっと</rt><span class="mean">suavemente</span></ruby
-        >撫でた。「<ruby>綺麗<rt>きれい</rt><span class="mean">bonito</span></ruby
-        >だな、お<ruby>前<rt>まえ</rt><span class="mean">voce</span></ruby
-        >」
-      </p>
-
-      <p>
-        <ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>目<rt>め</rt><span class="mean">olhos</span></ruby
-        >を<ruby>丸<rt>まる</rt><span class="mean">arregalar</span></ruby
-        >くしてから、<ruby>慌<rt>あわ</rt><span class="mean">apressado</span></ruby
-        >てて<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >の<ruby>前<rt>まえ</rt><span class="mean">frente</span></ruby
-        >で<ruby>手<rt>て</rt><span class="mean">mao</span></ruby
-        >を<ruby>振<rt>ふ</rt><span class="mean">balancar</span></ruby
-        >った。「そんなわけないでしょ。<ruby>絶対<rt>ぜったい</rt><span class="mean">absolutamente</span></ruby
-        >、<ruby>髪<rt>かみ</rt><span class="mean">cabelo</span></ruby
-        >も<ruby>ぼさぼさ<rt>ぼさぼさ</rt><span class="mean">desarrumado</span></ruby
-        >で、<ruby>変<rt>へん</rt><span class="mean">estranho</span></ruby
-        >な<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >してるはずだよ」<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>首<rt>くび</rt><span class="mean">pescoco</span></ruby
-        >を<ruby>横<rt>よこ</rt><span class="mean">de lado</span></ruby
-        >に<ruby>振<rt>ふ</rt><span class="mean">balancar</span></ruby
-        >った。「<ruby>寧<rt>むし</rt><span class="mean">pelo contrario</span></ruby
-        >ろ、そういう<ruby>崩<rt>くず</rt><span class="mean">descontraido</span></ruby
-        >れた<ruby>感<rt>かん</rt><span class="mean">sensacao</span></ruby
-        >じ、すごく<ruby>色<rt>いろ</rt><span class="mean">sensual</span></ruby
-        >っぽいと<ruby>思<rt>おも</rt><span class="mean">achar</span></ruby
-        >うぞ」
-      </p>
-
-      <p>
-        <ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >の<ruby>頬<rt>ほお</rt><span class="mean">bochecha</span></ruby
-        >が<ruby>赤<rt>あか</rt><span class="mean">vermelho</span></ruby
-        >らんだ。「もう……そういうこと、<ruby>朝<rt>あさ</rt><span class="mean">manha</span></ruby
-        >から<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby
-        >わないでよ」<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >いながら<ruby>彼女<rt>かのじょ</rt><span class="mean">ela</span></ruby
-        >を<ruby>もう<rt>もう</rt><span class="mean">mais</span></ruby
-        ><ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby
-        >し<ruby>近<rt>ちか</rt><span class="mean">aproximar</span></ruby
-        >づけた。「なあ、<ruby>知<rt>し</rt><span class="mean">saber</span></ruby
-        >ってるか。お<ruby>前<rt>まえ</rt><span class="mean">voce</span></ruby
-        >、<ruby>寝<rt>ね</rt><span class="mean">dormir</span></ruby
-        >てる<ruby>時<rt>とき</rt><span class="mean">momento</span></ruby
-        >、たまに<ruby>変<rt>へん</rt><span class="mean">estranho</span></ruby
-        >な<ruby>寝言<rt>ねごと</rt><span class="mean">fala durante o sono</span></ruby
-        >を<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby
-        >うんだぞ」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>驚<rt>おどろ</rt><span class="mean">surpreender</span></ruby
-        >いた<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >をした。「え、<ruby>本当<rt>ほんとう</rt><span class="mean">realmente</span></ruby
-        >？<ruby>何<rt>なに</rt><span class="mean">o que</span></ruby
-        >て<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby
-        >ってた？」
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>悪戯<rt>いたずら</rt><span class="mean">travesso</span></ruby
-        >っぽく<ruby>笑<rt>わら</rt><span class="mean">sorrir</span></ruby
-        >った。「<ruby>秘密<rt>ひみつ</rt><span class="mean">segredo</span></ruby
-        >」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>拳<rt>こぶし</rt><span class="mean">punho</span></ruby
-        >で<ruby>軽<rt>かる</rt><span class="mean">leve</span></ruby
-        >く<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >の<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby
-        >を<ruby>叩<rt>たた</rt><span class="mean">bater</span></ruby
-        >いた。「ずるい！<ruby>教<rt>おし</rt><span class="mean">ensinar</span></ruby
-        >えなさいよ」それでもその<ruby>声<rt>こえ</rt><span class="mean">voz</span></ruby
-        >には<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >いが<ruby>混<rt>ま</rt><span class="mean">misturar</span></ruby
-        >じっていた。
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>不意<rt>ふい</rt><span class="mean">de repente</span></ruby
-        >に<ruby>真剣<rt>しんけん</rt><span class="mean">serio</span></ruby
-        >な<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >になった。「<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >、<ruby>愛<rt>あい</rt><span class="mean">amor</span></ruby
-        >してる」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>一瞬<rt>いっしゅん</rt><span class="mean">por um instante</span></ruby
-        >、<ruby>目<rt>め</rt><span class="mean">olhos</span></ruby
-        >を<ruby>見開<rt>みひら</rt><span class="mean">arregalar</span></ruby
-        >いてから、<ruby>柔<rt>やわ</rt><span class="mean">suave</span></ruby
-        >らかく<ruby>微笑<rt>ほほえ</rt><span class="mean">sorrir</span></ruby
-        >んだ。<ruby>両手<rt>りょうて</rt><span class="mean">ambas as maos</span></ruby
-        >を<ruby>伸<rt>の</rt><span class="mean">estender</span></ruby
-        >ばし、<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >を<ruby>ぎゅっと<rt>ぎゅっと</rt><span class="mean">bem apertado</span></ruby
-        ><ruby>抱<rt>だ</rt><span class="mean">abracar</span></ruby
-        >き<ruby>寄<rt>よ</rt><span class="mean">puxar</span></ruby
-        >せた。「<ruby>私<rt>わたし</rt><span class="mean">eu</span></ruby
-        >も<ruby>愛<rt>あい</rt><span class="mean">amor</span></ruby
-        >してる。<ruby>誰<rt>だれ</rt><span class="mean">ninguem</span></ruby
-        >よりも」
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >の<ruby>頭<rt>あたま</rt><span class="mean">cabeca</span></ruby
-        >が<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >の<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby
-        >に<ruby>埋<rt>うず</rt><span class="mean">enterrar</span></ruby
-        >もれ、<ruby>二人<rt>ふたり</rt><span class="mean">os dois</span></ruby
-        >の<ruby>脚<rt>あし</rt><span class="mean">pernas</span></ruby
-        >が<ruby>自然<rt>しぜん</rt><span class="mean">naturalmente</span></ruby
-        >と<ruby>絡<rt>から</rt><span class="mean">entrelacar</span></ruby
-        >み<ruby>合<rt>あ</rt><span class="mean">entrelacar-se</span></ruby
-        >った。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >の<ruby>髪<rt>かみ</rt><span class="mean">cabelo</span></ruby
-        >を<ruby>優<rt>やさ</rt><span class="mean">gentilmente</span></ruby
-        >しく<ruby>撫<rt>な</rt><span class="mean">acariciar</span></ruby
-        >でながら、<ruby>静<rt>しず</rt><span class="mean">silencioso</span></ruby
-        >かに<ruby>時間<rt>じかん</rt><span class="mean">tempo</span></ruby
-        >が<ruby>流<rt>なが</rt><span class="mean">fluir</span></ruby
-        >れていくのを<ruby>感<rt>かん</rt><span class="mean">sentir</span></ruby
-        >じていた。
-      </p>
-
-      <p>
-        <ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby
-        >し<ruby>経<rt>た</rt><span class="mean">passar</span></ruby
-        >って、<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >がぼそりと<ruby>呟<rt>つぶや</rt><span class="mean">murmurar</span></ruby
-        >いた。「……<ruby>天国<rt>てんごく</rt><span class="mean">ceu</span></ruby
-        >にいる<ruby>気分<rt>きぶん</rt><span class="mean">sensacao</span></ruby
-        >だ」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>小<rt>ちい</rt><span class="mean">pequeno</span></ruby
-        >さく<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >い<ruby>声<rt>ごえ</rt><span class="mean">voz</span></ruby
-        >を<ruby>漏<rt>も</rt><span class="mean">deixar escapar</span></ruby
-        >らした。「<ruby>大袈裟<rt>おおげさ</rt><span class="mean">exagerado</span></ruby
-        >だなあ」でも、その<ruby>声<rt>こえ</rt><span class="mean">voz</span></ruby
-        >には<ruby>嬉<rt>うれ</rt><span class="mean">feliz</span></ruby
-        >しさが<ruby>隠<rt>かく</rt><span class="mean">esconder</span></ruby
-        >せていなかった。
-      </p>
-
-      <p>
-        <ruby>やがて<rt>やがて</rt><span class="mean">eventualmente</span></ruby
-        >、<ruby>二人<rt>ふたり</rt><span class="mean">os dois</span></ruby
-        >は<ruby>身<rt>み</rt><span class="mean">corpo</span></ruby
-        >を<ruby>起<rt>お</rt><span class="mean">levantar</span></ruby
-        >こし、<ruby>身支度<rt>みじたく</rt><span class="mean">preparativos</span></ruby
-        >を<ruby>整<rt>ととの</rt><span class="mean">arrumar</span></ruby
-        >えて<ruby>部屋<rt>へや</rt><span class="mean">quarto</span></ruby
-        >を<ruby>出<rt>で</rt><span class="mean">sair</span></ruby
-        >た。<ruby>ホテル<rt>ホテル</rt><span class="mean">hotel</span></ruby
-        >の<ruby>玄関<rt>げんかん</rt><span class="mean">entrada</span></ruby
-        >を<ruby>出<rt>で</rt><span class="mean">sair</span></ruby
-        >ると、<ruby>朝<rt>あさ</rt><span class="mean">manha</span></ruby
-        >の<ruby>光<rt>ひかり</rt><span class="mean">luz</span></ruby
-        >が<ruby>眩<rt>まぶ</rt><span class="mean">deslumbrante</span></ruby
-        >しかった。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>昨夜<rt>ゆうべ</rt><span class="mean">ontem a noite</span></ruby
-        >の<ruby>ワンピース<rt>ワンピース</rt><span class="mean">vestido</span></ruby
-        >のまま、<ruby>気<rt>き</rt><span class="mean">preocupacao</span></ruby
-        >まずそうに<ruby>周囲<rt>しゅうい</rt><span class="mean">arredores</span></ruby
-        >を<ruby>見<rt>み</rt><span class="mean">olhar</span></ruby
-        >回した。「なんか、こういう<ruby>格好<rt>かっこう</rt><span class="mean">roupa</span></ruby
-        >で<ruby>朝<rt>あさ</rt><span class="mean">manha</span></ruby
-        >からラブホから<ruby>出<rt>で</rt><span class="mean">sair</span></ruby
-        >てくるの、<ruby>すごく<rt>すごく</rt><span class="mean">muito</span></ruby
-        ><ruby>恥<rt>は</rt><span class="mean">vergonha</span></ruby
-        >ずかしいんだけど」
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>肩<rt>かた</rt><span class="mean">ombro</span></ruby
-        >をすくめた。「<ruby>誰<rt>だれ</rt><span class="mean">ninguem</span></ruby
-        >も<ruby>気<rt>き</rt><span class="mean">notar</span></ruby
-        >にしてないよ」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>頬<rt>ほお</rt><span class="mean">bochecha</span></ruby
-        >を<ruby>膨<rt>ふく</rt><span class="mean">inflar</span></ruby
-        >らませた。「<ruby>私<rt>わたし</rt><span class="mean">eu</span></ruby
-        >が<ruby>気<rt>き</rt><span class="mean">preocupacao</span></ruby
-        >にしてるの！」<ruby>二人<rt>ふたり</rt><span class="mean">os dois</span></ruby
-        >は<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >い<ruby>合<rt>あ</rt><span class="mean">reciprocamente</span></ruby
-        >いながら、<ruby>手<rt>て</rt><span class="mean">mao</span></ruby
-        >を<ruby>繋<rt>つな</rt><span class="mean">segurar</span></ruby
-        >いで<ruby>家<rt>いえ</rt><span class="mean">casa</span></ruby
-        >へと<ruby>向<rt>む</rt><span class="mean">direcionar-se</span></ruby
-        >かった。
-      </p>
-
-      <p>
-        <ruby>扉<rt>とびら</rt><span class="mean">porta</span></ruby
-        >を<ruby>開<rt>あ</rt><span class="mean">abrir</span></ruby
-        >けると、<ruby>ティファ<rt>ティファ</rt><span class="mean">Tifa</span></ruby
-        >が<ruby>腕<rt>うで</rt><span class="mean">braco</span></ruby
-        >を<ruby>組<rt>く</rt><span class="mean">cruzar</span></ruby
-        >んで<ruby>待<rt>ま</rt><span class="mean">esperar</span></ruby
-        >っていた。「もう、<ruby>二人<rt>ふたり</rt><span class="mean">os dois</span></ruby
-        >とも、こんな<ruby>時間<rt>じかん</rt><span class="mean">horario</span></ruby
-        >まで<ruby>帰<rt>かえ</rt><span class="mean">voltar</span></ruby
-        >ってこないんだから。<ruby>心配<rt>しんぱい</rt><span class="mean">preocupacao</span></ruby
-        >したんだよ」<ruby>キャミィ<rt>キャミィ</rt><span class="mean">Cammy</span></ruby
-        >が<ruby>台所<rt>だいどころ</rt><span class="mean">cozinha</span></ruby
-        >から<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >を<ruby>出<rt>だ</rt><span class="mean">aparecer</span></ruby
-        >した。「まあ、<ruby>戻<rt>もど</rt><span class="mean">voltar</span></ruby
-        >ってきたなら<ruby>良<rt>よ</rt><span class="mean">bom</span></ruby
-        >い」
-      </p>
-
-      <p>
-        <ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>両手<rt>りょうて</rt><span class="mean">ambas as maos</span></ruby
-        >を<ruby>合<rt>あ</rt><span class="mean">juntar</span></ruby
-        >わせて<ruby>謝<rt>あやま</rt><span class="mean">desculpar-se</span></ruby
-        >った。「ごめん、<ruby>ごめん<rt>ごめん</rt><span class="mean">desculpe</span></ruby
-        >！ちょっと<ruby>朝<rt>あさ</rt><span class="mean">manha</span></ruby
-        >まで<ruby>ゆっくり<rt>ゆっくり</rt><span class="mean">lentamente</span></ruby
-        >しちゃって」<ruby>ティファ<rt>ティファ</rt><span class="mean">Tifa</span></ruby
-        >が<ruby>溜息<rt>ためいき</rt><span class="mean">suspiro</span></ruby
-        >をついた。「そのせいで、<ruby>ケーキ<rt>ケーキ</rt><span class="mean">bolo</span></ruby
-        >を<ruby>切<rt>き</rt><span class="mean">cortar</span></ruby
-        >るのが<ruby>誕生日<rt>たんじょうび</rt><span class="mean">aniversario</span></ruby
-        >の<ruby>翌日<rt>よくじつ</rt><span class="mean">dia seguinte</span></ruby
-        >になっちゃったよ」
-      </p>
-
-      <p>
-        <ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >の<ruby>頬<rt>ほお</rt><span class="mean">bochecha</span></ruby
-        >が<ruby>真<rt>ま</rt><span class="mean">totalmente</span></ruby
-        >っ<ruby>赤<rt>あか</rt><span class="mean">vermelho</span></ruby
-        >になった。「そ、それは……あれだから……ラブホに<ruby>朝<rt>あさ</rt><span class="mean">manha</span></ruby
-        >まで<ruby>いた<rt>いた</rt><span class="mean">ficar</span></ruby
-        >から……」<ruby>言葉<rt>ことば</rt><span class="mean">palavras</span></ruby
-        >を<ruby>濁<rt>にご</rt><span class="mean">deixar vago</span></ruby
-        >らせながら<ruby>視線<rt>しせん</rt><span class="mean">olhar</span></ruby
-        >を<ruby>逸<rt>そ</rt><span class="mean">desviar</span></ruby
-        >らした。<ruby>キャミィ<rt>キャミィ</rt><span class="mean">Cammy</span></ruby
-        >が<ruby>淡々<rt>たんたん</rt><span class="mean">calmamente</span></ruby
-        >と<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby
-        >った。「<ruby>説明<rt>せつめい</rt><span class="mean">explicacao</span></ruby
-        >は<ruby>不要<rt>ふよう</rt><span class="mean">desnecessario</span></ruby
-        >だ。<ruby>大体<rt>だいたい</rt><span class="mean">mais ou menos</span></ruby
-        >の<ruby>想像<rt>そうぞう</rt><span class="mean">imaginacao</span></ruby
-        >はつく」
-      </p>
-
-      <p>
-        <ruby>四人<rt>よにん</rt><span class="mean">os quatro</span></ruby
-        >は<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >を見<ruby>合<rt>あ</rt><span class="mean">entreolhar</span></ruby
-        >わせて<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >い<ruby>始<rt>はじ</rt><span class="mean">comecar</span></ruby
-        >めた。<ruby>ティファ<rt>ティファ</rt><span class="mean">Tifa</span></ruby
-        >が<ruby>台所<rt>だいどころ</rt><span class="mean">cozinha</span></ruby
-        >から<ruby>箱<rt>はこ</rt><span class="mean">caixa</span></ruby
-        >を<ruby>取<rt>と</rt><span class="mean">pegar</span></ruby
-        >り<ruby>出<rt>だ</rt><span class="mean">tirar</span></ruby
-        >した。「よし、<ruby>遅<rt>おく</rt><span class="mean">atrasado</span></ruby
-        >れちゃったけど、ケーキの<ruby>時間<rt>じかん</rt><span class="mean">hora</span></ruby
-        >にしよう」<ruby>箱<rt>はこ</rt><span class="mean">caixa</span></ruby
-        >の<ruby>中<rt>なか</rt><span class="mean">dentro</span></ruby
-        >には、<ruby>三人<rt>さんにん</rt><span class="mean">as tres</span></ruby
-        >で<ruby>協力<rt>きょうりょく</rt><span class="mean">cooperar</span></ruby
-        >して<ruby>作<rt>つく</rt><span class="mean">fazer</span></ruby
-        >った、<ruby>生<rt>なま</rt><span class="mean">fresco</span></ruby
-        >クリームと<ruby>果物<rt>くだもの</rt><span class="mean">fruta</span></ruby
-        >たっぷりのケーキが<ruby>入<rt>はい</rt><span class="mean">estar dentro</span></ruby
-        >っていた。
-      </p>
-
-      <p>
-        <ruby>蝋燭<rt>ろうそく</rt><span class="mean">vela</span></ruby
-        >に<ruby>火<rt>ひ</rt><span class="mean">fogo</span></ruby
-        >が<ruby>灯<rt>とも</rt><span class="mean">acender</span></ruby
-        >され、<ruby>四人<rt>よにん</rt><span class="mean">os quatro</span></ruby
-        >が<ruby>声<rt>こえ</rt><span class="mean">voz</span></ruby
-        >を<ruby>揃<rt>そろ</rt><span class="mean">juntos</span></ruby
-        >えて<ruby>誕生日<rt>たんじょうび</rt><span class="mean">aniversario</span></ruby
-        >の<ruby>歌<rt>うた</rt><span class="mean">musica</span></ruby
-        >を<ruby>歌<rt>うた</rt><span class="mean">cantar</span></ruby
-        >った。<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>照<rt>て</rt><span class="mean">envergonhar-se</span></ruby
-        >れくさそうに<ruby>笑<rt>わら</rt><span class="mean">sorrir</span></ruby
-        >いながら<ruby>蝋燭<rt>ろうそく</rt><span class="mean">vela</span></ruby
-        >を<ruby>吹<rt>ふ</rt><span class="mean">soprar</span></ruby
-        >き<ruby>消<rt>け</rt><span class="mean">apagar</span></ruby
-        >した。<ruby>皆<rt>みんな</rt><span class="mean">todos</span></ruby
-        >が<ruby>拍手<rt>はくしゅ</rt><span class="mean">aplauso</span></ruby
-        >をし、<ruby>ケーキ<rt>ケーキ</rt><span class="mean">bolo</span></ruby
-        >を<ruby>切<rt>き</rt><span class="mean">cortar</span></ruby
-        >り<ruby>分<rt>わ</rt><span class="mean">dividir</span></ruby
-        >けて<ruby>食<rt>た</rt><span class="mean">comer</span></ruby
-        >べ<ruby>始<rt>はじ</rt><span class="mean">comecar</span></ruby
-        >めた。
-      </p>
-
-      <p>
-        <ruby>ソファ<rt>ソファ</rt><span class="mean">sofa</span></ruby
-        >に<ruby>座<rt>すわ</rt><span class="mean">sentar</span></ruby
-        >り、ケーキを<ruby>頬張<rt>ほおば</rt><span class="mean">comer com a boca cheia</span></ruby
-        >りながら、<ruby>ティファ<rt>ティファ</rt><span class="mean">Tifa</span></ruby
-        >が<ruby>興味深<rt>きょうみぶか</rt><span class="mean">com interesse</span></ruby
-        >そうに<ruby>聞<rt>き</rt><span class="mean">perguntar</span></ruby
-        >いた。「それで、<ruby>結局<rt>けっきょく</rt><span class="mean">no final</span></ruby
-        >、<ruby>昨日<rt>きのう</rt><span class="mean">ontem</span></ruby
-        ><ruby>一日<rt>いちにち</rt><span class="mean">um dia</span></ruby
-        >、どんな<ruby>感<rt>かん</rt><span class="mean">sensacao</span></ruby
-        >じだった？」<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>満足<rt>まんぞく</rt><span class="mean">satisfeito</span></ruby
-        >そうな<ruby>笑顔<rt>えがお</rt><span class="mean">sorriso</span></ruby
-        >を<ruby>浮<rt>う</rt><span class="mean">exibir</span></ruby
-        >かべた。「<ruby>最高<rt>さいこう</rt><span class="mean">o melhor</span></ruby
-        >だったよ。<ruby>全部<rt>ぜんぶ</rt><span class="mean">tudo</span></ruby
-        >、<ruby>一<rt>ひと</rt><span class="mean">um</span></ruby
-        >つ<ruby>一<rt>ひと</rt><span class="mean">um</span></ruby
-        >つ<ruby>話<rt>はな</rt><span class="mean">contar</span></ruby
-        >していいか？」
-      </p>
-
-      <p>
-        <ruby>キャミィ<rt>キャミィ</rt><span class="mean">Cammy</span></ruby
-        >が<ruby>眉<rt>まゆ</rt><span class="mean">sobrancelha</span></ruby
-        >を<ruby>上<rt>あ</rt><span class="mean">levantar</span></ruby
-        >げた。「<ruby>詳細<rt>しょうさい</rt><span class="mean">detalhes</span></ruby
-        >まで<ruby>話<rt>はな</rt><span class="mean">contar</span></ruby
-        >す<ruby>必要<rt>ひつよう</rt><span class="mean">necessario</span></ruby
-        >はないぞ」<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >いながら<ruby>手<rt>て</rt><span class="mean">mao</span></ruby
-        >を<ruby>振<rt>ふ</rt><span class="mean">balancar</span></ruby
-        >った。「そういう<ruby>意味<rt>いみ</rt><span class="mean">significado</span></ruby
-        >じゃないよ。<ruby>朝<rt>あさ</rt><span class="mean">manha</span></ruby
-        >のキャミィの<ruby>特訓<rt>とっくん</rt><span class="mean">treino intensivo</span></ruby
-        >、<ruby>本当<rt>ほんとう</rt><span class="mean">realmente</span></ruby
-        >に<ruby>死<rt>し</rt><span class="mean">morrer</span></ruby
-        >ぬかと<ruby>思<rt>おも</rt><span class="mean">pensar</span></ruby
-        >ったぞ。<ruby>公園<rt>こうえん</rt><span class="mean">parque</span></ruby
-        >でのサンドイッチも、<ruby>本当<rt>ほんとう</rt><span class="mean">realmente</span></ruby
-        >にうまかったし」
-      </p>
-
-      <p>
-        <ruby>キャミィ<rt>キャミィ</rt><span class="mean">Cammy</span></ruby
-        >が<ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby
-        >し<ruby>誇<rt>ほこ</rt><span class="mean">orgulhoso</span></ruby
-        >らしげに<ruby>頷<rt>うなず</rt><span class="mean">acenar</span></ruby
-        >いた。<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>続<rt>つづ</rt><span class="mean">continuar</span></ruby
-        >けた。「それから、<ruby>芝生<rt>しばふ</rt><span class="mean">gramado</span></ruby
-        >で<ruby>休<rt>やす</rt><span class="mean">descansar</span></ruby
-        >んでる<ruby>時<rt>とき</rt><span class="mean">momento</span></ruby
-        >、キャミィがキスしてくれたんだ。<ruby>誕生日<rt>たんじょうび</rt><span class="mean">aniversario</span></ruby
-        >おめでとうって」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>目<rt>め</rt><span class="mean">olhos</span></ruby
-        >を<ruby>丸<rt>まる</rt><span class="mean">arregalar</span></ruby
-        >くしてから、<ruby>頬<rt>ほお</rt><span class="mean">bochecha</span></ruby
-        >を<ruby>膨<rt>ふく</rt><span class="mean">inflar</span></ruby
-        >らませた。「なにそれ、<ruby>羨<rt>うらや</rt><span class="mean">invejar</span></ruby
-        >ましい」
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >いながら<ruby>続<rt>つづ</rt><span class="mean">continuar</span></ruby
-        >けた。「<ruby>午後<rt>ごご</rt><span class="mean">tarde</span></ruby
-        >は<ruby>ティファ<rt>ティファ</rt><span class="mean">Tifa</span></ruby
-        >と<ruby>街<rt>まち</rt><span class="mean">cidade</span></ruby
-        >を<ruby>歩<rt>ある</rt><span class="mean">andar</span></ruby
-        >き<ruby>回<rt>まわ</rt><span class="mean">passear</span></ruby
-        >って、バーでカクテル<ruby>飲<rt>の</rt><span class="mean">beber</span></ruby
-        >んで、<ruby>観覧車<rt>かんらんしゃ</rt><span class="mean">roda gigante</span></ruby
-        >にも<ruby>乗<rt>の</rt><span class="mean">andar</span></ruby
-        >ったんだ」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>頬<rt>ほお</rt><span class="mean">bochecha</span></ruby
-        >を<ruby>膨<rt>ふく</rt><span class="mean">inflar</span></ruby
-        >らませたまま<ruby>ティファ<rt>ティファ</rt><span class="mean">Tifa</span></ruby
-        >を<ruby>見<rt>み</rt><span class="mean">olhar</span></ruby
-        >た。「ティファもキスしたんでしょ、<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >に<ruby>書<rt>か</rt><span class="mean">escrever</span></ruby
-        >いてある」<ruby>ティファ<rt>ティファ</rt><span class="mean">Tifa</span></ruby
-        >が<ruby>頬<rt>ほお</rt><span class="mean">bochecha</span></ruby
-        >を<ruby>赤<rt>あか</rt><span class="mean">vermelho</span></ruby
-        >らめながら<ruby>笑<rt>わら</rt><span class="mean">sorrir</span></ruby
-        >った。「うん、<ruby>観覧車<rt>かんらんしゃ</rt><span class="mean">roda gigante</span></ruby
-        >の<ruby>上<rt>うえ</rt><span class="mean">em cima</span></ruby
-        >で」
-      </p>
-
-      <p>
-        <ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>唇<rt>くちびる</rt><span class="mean">labios</span></ruby
-        >を<ruby>尖<rt>とが</rt><span class="mean">fazer bico</span></ruby
-        >らせた。「もう、<ruby>二人<rt>ふたり</rt><span class="mean">as duas</span></ruby
-        >とも<ruby>抜<rt>ぬ</rt><span class="mean">adiantar-se</span></ruby
-        >け<ruby>目<rt>め</rt><span class="mean">adiantar-se</span></ruby
-        >ないんだから」でも、その<ruby>口調<rt>くちょう</rt><span class="mean">tom de voz</span></ruby
-        >には<ruby>本気<rt>ほんき</rt><span class="mean">seriedade</span></ruby
-        >の<ruby>怒<rt>いか</rt><span class="mean">raiva</span></ruby
-        >りは<ruby>感<rt>かん</rt><span class="mean">sentir</span></ruby
-        >じられなかった。<ruby>キャミィ<rt>キャミィ</rt><span class="mean">Cammy</span></ruby
-        >が<ruby>肩<rt>かた</rt><span class="mean">ombro</span></ruby
-        >をすくめた。「<ruby>気<rt>き</rt><span class="mean">se importar</span></ruby
-        >にしてないみたいだが」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >いながら<ruby>認<rt>みと</rt><span class="mean">admitir</span></ruby
-        >めた。「うん、<ruby>気<rt>き</rt><span class="mean">se importar</span></ruby
-        >にしてない。<ruby>私<rt>わたし</rt><span class="mean">eu</span></ruby
-        >たち、みんな<ruby>選<rt>えら</rt><span class="mean">escolher</span></ruby
-        >んだ<ruby>家族<rt>かぞく</rt><span class="mean">familia</span></ruby
-        >なんだから」
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>頷<rt>うなず</rt><span class="mean">acenar</span></ruby
-        >いてから、<ruby>いよいよ<rt>いよいよ</rt><span class="mean">finalmente</span></ruby
-        ><ruby>夜<rt>よる</rt><span class="mean">noite</span></ruby
-        >の<ruby>話<rt>はなし</rt><span class="mean">historia</span></ruby
-        >に<ruby>入<rt>はい</rt><span class="mean">entrar</span></ruby
-        >った。「それで、<ruby>夜<rt>よる</rt><span class="mean">noite</span></ruby
-        >は<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>レストラン<rt>レストラン</rt><span class="mean">restaurante</span></ruby
-        >に<ruby>連<rt>つ</rt><span class="mean">levar</span></ruby
-        >れてってくれて、それからホテルの<ruby>部屋<rt>へや</rt><span class="mean">quarto</span></ruby
-        >で……」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>慌<rt>あわ</rt><span class="mean">apressado</span></ruby
-        >てて<ruby>口<rt>くち</rt><span class="mean">boca</span></ruby
-        >を<ruby>塞<rt>ふさ</rt><span class="mean">tapar</span></ruby
-        >いだ。「ちょっと、それ<ruby>以上<rt>いじょう</rt><span class="mean">mais que isso</span></ruby
-        >は<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby
-        >わないで！」
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >いながら<ruby>続<rt>つづ</rt><span class="mean">continuar</span></ruby
-        >けた。「<ruby>大丈夫<rt>だいじょうぶ</rt><span class="mean">tudo bem</span></ruby
-        >、そこは<ruby>話<rt>はな</rt><span class="mean">contar</span></ruby
-        >さないよ。でも、ポールダンスのことは<ruby>話<rt>はな</rt><span class="mean">contar</span></ruby
-        >していいだろ？」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >を<ruby>覆<rt>おお</rt><span class="mean">cobrir</span></ruby
-        >った。「やめて、それは<ruby>恥<rt>は</rt><span class="mean">vergonha</span></ruby
-        >ずかしすぎる」<ruby>ティファ<rt>ティファ</rt><span class="mean">Tifa</span></ruby
-        >と<ruby>キャミィ<rt>キャミィ</rt><span class="mean">Cammy</span></ruby
-        >が<ruby>同時<rt>どうじ</rt><span class="mean">ao mesmo tempo</span></ruby
-        >に<ruby>身<rt>み</rt><span class="mean">corpo</span></ruby
-        >を<ruby>乗<rt>の</rt><span class="mean">inclinar</span></ruby
-        >り<ruby>出<rt>だ</rt><span class="mean">para frente</span></ruby
-        >した。「ポールダンス！？」
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>楽<rt>たの</rt><span class="mean">divertido</span></ruby
-        >しそうに<ruby>話<rt>はな</rt><span class="mean">contar</span></ruby
-        >し<ruby>始<rt>はじ</rt><span class="mean">comecar</span></ruby
-        >めた。「<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >、ホテルの<ruby>部屋<rt>へや</rt><span class="mean">quarto</span></ruby
-        >にあったポールで、<ruby>動画<rt>どうが</rt><span class="mean">video</span></ruby
-        >で<ruby>練習<rt>れんしゅう</rt><span class="mean">praticar</span></ruby
-        >したダンスを<ruby>披露<rt>ひろう</rt><span class="mean">apresentar</span></ruby
-        >しようとしたんだけど……<ruby>見事<rt>みごと</rt><span class="mean">de forma admiravel</span></ruby
-        >に<ruby>滑<rt>すべ</rt><span class="mean">escorregar</span></ruby
-        >って<ruby>落<rt>お</rt><span class="mean">cair</span></ruby
-        >ちたんだ」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>クッション<rt>クッション</rt><span class="mean">almofada</span></ruby
-        >を<ruby>掴<rt>つか</rt><span class="mean">agarrar</span></ruby
-        >んでダンに<ruby>投<rt>な</rt><span class="mean">arremessar</span></ruby
-        >げた。「もう、<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby
-        >わないでって<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby
-        >ったのに！」
-      </p>
-
-      <p>
-        <ruby>ティファ<rt>ティファ</rt><span class="mean">Tifa</span></ruby
-        >が<ruby>声<rt>こえ</rt><span class="mean">voz</span></ruby
-        >を<ruby>上<rt>あ</rt><span class="mean">soltar</span></ruby
-        >げて<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >った。「<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >らしいね、それ！」<ruby>キャミィ<rt>キャミィ</rt><span class="mean">Cammy</span></ruby
-        >も<ruby>珍<rt>めずら</rt><span class="mean">raramente</span></ruby
-        >しく<ruby>口元<rt>くちもと</rt><span class="mean">canto da boca</span></ruby
-        >を<ruby>緩<rt>ゆる</rt><span class="mean">relaxar</span></ruby
-        >めた。<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >いながらもクッションを<ruby>避<rt>さ</rt><span class="mean">evitar</span></ruby
-        >けた。「それでも<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >、ちゃんと<ruby>普通<rt>ふつう</rt><span class="mean">normal</span></ruby
-        >に<ruby>踊<rt>おど</rt><span class="mean">dancar</span></ruby
-        >るダンスも<ruby>見<rt>み</rt><span class="mean">mostrar</span></ruby
-        >せてくれたんだ。あれは<ruby>本当<rt>ほんとう</rt><span class="mean">realmente</span></ruby
-        >に<ruby>綺麗<rt>きれい</rt><span class="mean">bonito</span></ruby
-        >だった」
-      </p>
-
-      <p>
-        <ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >の<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >が<ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby
-        >し<ruby>照<rt>て</rt><span class="mean">envergonhar-se</span></ruby
-        >れたように<ruby>緩<rt>ゆる</rt><span class="mean">relaxar</span></ruby
-        >んだ。<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>構<rt>かま</rt><span class="mean">nao se importar</span></ruby
-        >わず<ruby>続<rt>つづ</rt><span class="mean">continuar</span></ruby
-        >けた。「<ruby>俺<rt>おれ</rt><span class="mean">eu</span></ruby
-        >の<ruby>膝<rt>ひざ</rt><span class="mean">joelho</span></ruby
-        >の<ruby>上<rt>うえ</rt><span class="mean">em cima</span></ruby
-        >に<ruby>座<rt>すわ</rt><span class="mean">sentar</span></ruby
-        >って<ruby>踊<rt>おど</rt><span class="mean">dancar</span></ruby
-        >ったやつもあったんだけど、あれは……」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>今度<rt>こんど</rt><span class="mean">desta vez</span></ruby
-        >は<ruby>本気<rt>ほんき</rt><span class="mean">seriedade</span></ruby
-        >で<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >の<ruby>口<rt>くち</rt><span class="mean">boca</span></ruby
-        >を<ruby>手<rt>て</rt><span class="mean">mao</span></ruby
-        >で<ruby>塞<rt>ふさ</rt><span class="mean">tapar</span></ruby
-        >いだ。「それ<ruby>以上<rt>いじょう</rt><span class="mean">mais que isso</span></ruby
-        >は、<ruby>本当<rt>ほんとう</rt><span class="mean">realmente</span></ruby
-        >に、<ruby>絶対<rt>ぜったい</rt><span class="mean">absolutamente</span></ruby
-        >に<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby
-        >わせない」
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >の<ruby>手<rt>て</rt><span class="mean">mao</span></ruby
-        >を<ruby>優<rt>やさ</rt><span class="mean">gentilmente</span></ruby
-        >しく<ruby>外<rt>はず</rt><span class="mean">remover</span></ruby
-        >した。「わかったよ、<ruby>そこ<rt>そこ</rt><span class="mean">isso</span></ruby
-        >は<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby
-        >わない。でも、<ruby>最後<rt>さいご</rt><span class="mean">por ultimo</span></ruby
-        >に<ruby>二人<rt>ふたり</rt><span class="mean">os dois</span></ruby
-        >で<ruby>一緒<rt>いっしょ</rt><span class="mean">junto</span></ruby
-        >に<ruby>踊<rt>おど</rt><span class="mean">dancar</span></ruby
-        >った<ruby>時<rt>とき</rt><span class="mean">momento</span></ruby
-        >は、<ruby>俺<rt>おれ</rt><span class="mean">eu</span></ruby
-        >が<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >の<ruby>足<rt>あし</rt><span class="mean">pe</span></ruby
-        >を<ruby>何度<rt>なんど</rt><span class="mean">varias vezes</span></ruby
-        >も<ruby>踏<rt>ふ</rt><span class="mean">pisar</span></ruby
-        >んじゃって」<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >が<ruby>頷<rt>うなず</rt><span class="mean">acenar</span></ruby
-        >いた。「<ruby>本当<rt>ほんとう</rt><span class="mean">realmente</span></ruby
-        >に<ruby>下手<rt>へた</rt><span class="mean">sem jeito</span></ruby
-        >なダンサーだったよね」
-      </p>
-
-      <p>
-        <ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>苦笑<rt>くしょう</rt><span class="mean">sorriso amargo</span></ruby
-        >いした。「<ruby>否定<rt>ひてい</rt><span class="mean">negar</span></ruby
-        >できないな。それでも、あの<ruby>時間<rt>じかん</rt><span class="mean">tempo</span></ruby
-        >、すごく<ruby>楽<rt>たの</rt><span class="mean">divertido</span></ruby
-        >しかった」<ruby>皆<rt>みんな</rt><span class="mean">todos</span></ruby
-        >が<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >い<ruby>合<rt>あ</rt><span class="mean">reciprocamente</span></ruby
-        >う<ruby>中<rt>なか</rt><span class="mean">meio de</span></ruby
-        >、<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>不意<rt>ふい</rt><span class="mean">de repente</span></ruby
-        >に<ruby>真剣<rt>しんけん</rt><span class="mean">serio</span></ruby
-        >な<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >になった。
-      </p>
-
-      <p>
-        「なあ、<ruby>三人<rt>さんにん</rt><span class="mean">as tres</span></ruby
-        >とも、<ruby>本当<rt>ほんとう</rt><span class="mean">realmente</span></ruby
-        >にありがとう」<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >が<ruby>一人一人<rt>ひとりひとり</rt><span class="mean">cada uma</span></ruby
-        >の<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >を<ruby>見<rt>み</rt><span class="mean">olhar</span></ruby
-        >つめた。「<ruby>愛<rt>あい</rt><span class="mean">amor</span></ruby
-        >してる、<ruby>三人<rt>さんにん</rt><span class="mean">as tres</span></ruby
-        >とも。お<ruby>前<rt>まえ</rt><span class="mean">voces</span></ruby
-        >らは<ruby>俺<rt>おれ</rt><span class="mean">eu</span></ruby
-        >にとって、<ruby>最高<rt>さいこう</rt><span class="mean">o melhor</span></ruby
-        >の<ruby>相棒<rt>あいぼう</rt><span class="mean">companheira</span></ruby
-        >で、<ruby>最高<rt>さいこう</rt><span class="mean">o melhor</span></ruby
-        >の<ruby>友達<rt>ともだち</rt><span class="mean">amiga</span></ruby
-        >で――それ<ruby>以上<rt>いじょう</rt><span class="mean">mais que isso</span></ruby
-        >の<ruby>存在<rt>そんざい</rt><span class="mean">existencia</span></ruby
-        >だ」
-      </p>
-
-      <p>
-        <ruby>一瞬<rt>いっしゅん</rt><span class="mean">por um instante</span></ruby
-        >、<ruby>部屋<rt>へや</rt><span class="mean">quarto</span></ruby
-        >が<ruby>静<rt>しず</rt><span class="mean">silencioso</span></ruby
-        >まった。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby
-        >、<ruby>ティファ<rt>ティファ</rt><span class="mean">Tifa</span></ruby
-        >、<ruby>キャミィ<rt>キャミィ</rt><span class="mean">Cammy</span></ruby
-        >が<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby
-        >を見<ruby>合<rt>あ</rt><span class="mean">entreolhar</span></ruby
-        >わせ、それから<ruby>三人<rt>さんにん</rt><span class="mean">as tres</span></ruby
-        >が<ruby>同時<rt>どうじ</rt><span class="mean">ao mesmo tempo</span></ruby
-        >に<ruby>ダン<rt>ダン</rt><span class="mean">Dan</span></ruby
-        >に<ruby>飛<rt>と</rt><span class="mean">saltar</span></ruby
-        >びついた。<ruby>四人<rt>よにん</rt><span class="mean">os quatro</span></ruby
-        >はソファの<ruby>上<rt>うえ</rt><span class="mean">em cima</span></ruby
-        >で<ruby>ぎゅっと<rt>ぎゅっと</rt><span class="mean">bem apertado</span></ruby
-        ><ruby>抱<rt>だ</rt><span class="mean">abracar</span></ruby
-        >き<ruby>合<rt>あ</rt><span class="mean">reciprocamente</span></ruby
-        >い、<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >い<ruby>声<rt>ごえ</rt><span class="mean">voz</span></ruby
-        >が<ruby>部屋<rt>へや</rt><span class="mean">quarto</span></ruby
-        >いっぱいに<ruby>響<rt>ひび</rt><span class="mean">ressoar</span></ruby
-        >いた。
-      </p>
-
-      <p>
-        <ruby>窓<rt>まど</rt><span class="mean">janela</span></ruby
-        >から<ruby>差<rt>さ</rt><span class="mean">entrar</span></ruby
-        >し<ruby>込<rt>こ</rt><span class="mean">entrar</span></ruby
-        >む<ruby>柔<rt>やわ</rt><span class="mean">suave</span></ruby
-        >らかな<ruby>陽<rt>ひ</rt><span class="mean">sol</span></ruby
-        >の<ruby>光<rt>ひかり</rt><span class="mean">luz</span></ruby
-        >が、<ruby>四人<rt>よにん</rt><span class="mean">os quatro</span></ruby
-        >を<ruby>優<rt>やさ</rt><span class="mean">gentilmente</span></ruby
-        >しく<ruby>照<rt>て</rt><span class="mean">iluminar</span></ruby
-        >らしていた。<ruby>誕生日<rt>たんじょうび</rt><span class="mean">aniversario</span></ruby
-        >の<ruby>三<rt>み</rt><span class="mean">tres</span></ruby
-        >つの<ruby>部<rt>ぶ</rt><span class="mean">parte</span></ruby
-        >が<ruby>全<rt>すべ</rt><span class="mean">todos</span></ruby
-        >て<ruby>終<rt>お</rt><span class="mean">terminar</span></ruby
-        >わり、それぞれの<ruby>思<rt>おも</rt><span class="mean">pensamento</span></ruby
-        >いが<ruby>込<rt>こ</rt><span class="mean">colocar</span></ruby
-        >められた<ruby>特別<rt>とくべつ</rt><span class="mean">especial</span></ruby
-        >な<ruby>一日<rt>いちにち</rt><span class="mean">um dia</span></ruby
-        >が、<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby
-        >い<ruby>声<rt>ごえ</rt><span class="mean">voz</span></ruby
-        >とともに<ruby>幕<rt>まく</rt><span class="mean">cortina</span></ruby
-        >を<ruby>閉<rt>と</rt><span class="mean">fechar</span></ruby
-        >じようとしていた。
-      </p>
+      <p>「ダン。……ちょっと、<ruby>部屋<rt>へや</rt><span class="mean">quarto</span></ruby>に<ruby>来<rt>き</rt><span class="mean">vir</span></ruby>て」</p>
+      <p><ruby>寝室<rt>しんしつ</rt><span class="mean">quarto</span></ruby>の<ruby>中<rt>なか</rt><span class="mean">dentro</span></ruby>は、<ruby>照明<rt>しょうめい</rt><span class="mean">iluminação</span></ruby>が<ruby>暗<rt>くら</rt><span class="mean">escuro</span></ruby>く<ruby>落<rt>お</rt><span class="mean">cair</span></ruby>とされていた。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、<ruby>椅子<rt>いす</rt><span class="mean">cadeira</span></ruby>に<ruby>脚<rt>あし</rt><span class="mean">perna</span></ruby>を<ruby>組<rt>く</rt><span class="mean">cruzar</span></ruby>んで<ruby>座<rt>すわ</rt><span class="mean">sentar</span></ruby>り、<ruby>黒<rt>くろ</rt><span class="mean">preto</span></ruby>い<ruby>革<rt>かわ</rt><span class="mean">couro</span></ruby>の<ruby>衣装<rt>いしょう</rt><span class="mean">fantasia</span></ruby>が、<ruby>灯<rt>あか</rt><span class="mean">luz</span></ruby>りに<ruby>鈍<rt>にぶ</rt><span class="mean">fosco</span></ruby>く<ruby>光<rt>ひか</rt><span class="mean">brilhar</span></ruby>っている。<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>には、いつもの<ruby>扇子<rt>せんす</rt><span class="mean">leque</span></ruby>と、<ruby>細<rt>ほそ</rt><span class="mean">fino</span></ruby>い<ruby>革<rt>かわ</rt><span class="mean">couro</span></ruby>の<ruby>鞭<rt>むち</rt><span class="mean">chicote</span></ruby>。</p>
+      <p>「……<ruby>遅<rt>おそ</rt><span class="mean">lento</span></ruby>かったわね」</p>
+      <p>「<ruby>今夜<rt>こんや</rt><span class="mean">esta noite</span></ruby>の<ruby>主人<rt>しゅじん</rt><span class="mean">dono</span></ruby>は、<ruby>私<rt>わたし</rt><span class="mean">eu</span></ruby>よ。……わかっているわね？」</p>
+      <p>「……ねえ、ダン」</p>
+      <p>「ん？」</p>
+      <p>「……その、<ruby>本当<rt>ほんとう</rt><span class="mean">de verdade</span></ruby>に、<ruby>大丈夫<rt>だいじょうぶ</rt><span class="mean">tudo bem</span></ruby>？ <ruby>今夜<rt>こんや</rt><span class="mean">esta noite</span></ruby>、<ruby>私<rt>わたし</rt><span class="mean">eu</span></ruby>に<ruby>任<rt>まか</rt><span class="mean">confiar</span></ruby>せて、<ruby>楽<rt>らく</rt><span class="mean">confortável</span></ruby>？」</p>
+      <p>「<ruby>大丈夫<rt>だいじょうぶ</rt><span class="mean">tudo bem</span></ruby>だ。……むしろ、<ruby>朝<rt>あさ</rt><span class="mean">manhã</span></ruby>から、ずっと<ruby>楽<rt>たの</rt><span class="mean">ansioso</span></ruby>しみにしてた」</p>
+      <p>ダンは、その<ruby>場<rt>ば</rt><span class="mean">lugar</span></ruby>に<ruby>片膝<rt>かたひざ</rt><span class="mean">um joelho</span></ruby>をついて、<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby>に<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>を<ruby>当<rt>あ</rt><span class="mean">encostar</span></ruby>てた。</p>
+      <p>「はい、<ruby>舞様<rt>まいさま</rt><span class="mean">Mai-sama</span></ruby>」</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>目<rt>め</rt><span class="mean">olho</span></ruby>が、きらりと<ruby>光<rt>ひか</rt><span class="mean">brilhar</span></ruby>った。<ruby>満足<rt>まんぞく</rt><span class="mean">satisfeito</span></ruby>そうな<ruby>笑<rt>え</rt><span class="mean">sorriso</span></ruby>みが、<ruby>口<rt>くち</rt><span class="mean">boca</span></ruby>の<ruby>端<rt>はし</rt><span class="mean">canto</span></ruby>に<ruby>浮<rt>う</rt><span class="mean">exibir</span></ruby>かぶ。……けれど、それは、ほんの<ruby>数秒<rt>すうびょう</rt><span class="mean">poucos segundos</span></ruby>で<ruby>終<rt>お</rt><span class="mean">terminar</span></ruby>わった。</p>
+      <p>「はっ。……<ruby>舞様<rt>まいさま</rt><span class="mean">Mai-sama</span></ruby>の<ruby>仰<rt>おお</rt><span class="mean">dizer</span></ruby>せのままに。このダン、<ruby>命<rt>いのち</rt><span class="mean">vida</span></ruby>に<ruby>代<rt>か</rt><span class="mean">trocar</span></ruby>えても、ご<ruby>期待<rt>きたい</rt><span class="mean">esperança</span></ruby>に<ruby>応<rt>こた</rt><span class="mean">corresponder</span></ruby>えまする」</p>
+      <p>ダンが、<ruby>床<rt>ゆか</rt><span class="mean">piso</span></ruby>に<ruby>両手<rt>りょうて</rt><span class="mean">ambas as mãos</span></ruby>をついて、<ruby>深<rt>ふか</rt><span class="mean">fundo</span></ruby>く<ruby>頭<rt>あたま</rt><span class="mean">cabeça</span></ruby>を<ruby>下<rt>さ</rt><span class="mean">baixar</span></ruby>げた。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>口<rt>くち</rt><span class="mean">boca</span></ruby>が、ぽかんと<ruby>開<rt>あ</rt><span class="mean">abrir</span></ruby>いた。それから、<ruby>肩<rt>かた</rt><span class="mean">ombro</span></ruby>が<ruby>震<rt>ふる</rt><span class="mean">tremer</span></ruby>え<ruby>始<rt>はじ</rt><span class="mean">começar</span></ruby>めた。</p>
+      <p>「ぷっ……。……あははっ！ ちょっと、ダン、<ruby>待<rt>ま</rt><span class="mean">esperar</span></ruby>って！」</p>
+      <p>「<ruby>問題<rt>もんだい</rt><span class="mean">problema</span></ruby>だらけよ！ それ、<ruby>時代劇<rt>じだいげき</rt><span class="mean">drama de época</span></ruby>の<ruby>家臣<rt>かしん</rt><span class="mean">vassalo</span></ruby>でしょ！ <ruby>私<rt>わたし</rt><span class="mean">eu</span></ruby>、<ruby>殿様<rt>とのさま</rt><span class="mean">senhor feudal</span></ruby>じゃないの！」</p>
+      <p>「<ruby>違<rt>ちが</rt><span class="mean">diferente</span></ruby>うわよ！ <ruby>権威<rt>けんい</rt><span class="mean">autoridade</span></ruby>と、<ruby>大河<rt>たいが</rt><span class="mean">drama histórico</span></ruby>ドラマの<ruby>登場人物<rt>とうじょうじんぶつ</rt><span class="mean">personagem</span></ruby>を、<ruby>混<rt>ま</rt><span class="mean">misturar</span></ruby>ぜないで！」</p>
+      <p>「……では、<ruby>具体的<rt>ぐたいてき</rt><span class="mean">concreto</span></ruby>な<ruby>指示<rt>しじ</rt><span class="mean">instrução</span></ruby>を、お<ruby>願<rt>ねが</rt><span class="mean">pedir</span></ruby>いしたい。<ruby>何<rt>なに</rt><span class="mean">o quê</span></ruby>をすれば、いい？」</p>
+      <p>「そうね。……<ruby>最初<rt>さいしょ</rt><span class="mean">primeiro</span></ruby>の<ruby>指示<rt>しじ</rt><span class="mean">instrução</span></ruby>は」</p>
+      <p>「<ruby>全部<rt>ぜんぶ</rt><span class="mean">tudo</span></ruby>の<ruby>台本<rt>だいほん</rt><span class="mean">roteiro</span></ruby>を、<ruby>先回<rt>さきまわ</rt><span class="mean">antecipar</span></ruby>りして<ruby>考<rt>かんが</rt><span class="mean">pensar</span></ruby>えるのを、やめること」</p>
+      <p>「さっきから、<ruby>三<rt>みっ</rt><span class="mean">três</span></ruby>つ<ruby>目<rt>め</rt><span class="mean">olho</span></ruby>の<ruby>展開<rt>てんかい</rt><span class="mean">desenvolvimento</span></ruby>を、<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby>に<ruby>書<rt>か</rt><span class="mean">escrever</span></ruby>いてあるわよ」</p>
+      <p>「それと。……<ruby>痛<rt>いた</rt><span class="mean">dor</span></ruby>いとか、<ruby>嫌<rt>いや</rt><span class="mean">desagradável</span></ruby>だとかは、『ストップ』よ。ちょっと<ruby>待<rt>ま</rt><span class="mean">esperar</span></ruby>ってほしいときは、『<ruby>待<rt>ま</rt><span class="mean">esperar</span></ruby>って』。どちらも、<ruby>私<rt>わたし</rt><span class="mean">eu</span></ruby>にも<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby>っていいの」</p>
+      <p>「まず、これを、<ruby>脱<rt>ぬ</rt><span class="mean">tirar</span></ruby>がせて」</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、ベッドの<ruby>縁<rt>ふち</rt><span class="mean">borda</span></ruby>に<ruby>腰<rt>こし</rt><span class="mean">quadril</span></ruby>を<ruby>下<rt>お</rt><span class="mean">descer</span></ruby>ろして、<ruby>革<rt>かわ</rt><span class="mean">couro</span></ruby>のブーツをダンに<ruby>差<rt>さ</rt><span class="mean">oferecer</span></ruby>し<ruby>出<rt>だ</rt><span class="mean">sair</span></ruby>した。ダンは、<ruby>紐<rt>ひも</rt><span class="mean">cadarço</span></ruby>を<ruby>解<rt>ほど</rt><span class="mean">desfazer</span></ruby>いて、<ruby>現<rt>あらわ</rt><span class="mean">aparecer</span></ruby>れた<ruby>白<rt>しろ</rt><span class="mean">branco</span></ruby>い<ruby>足<rt>あし</rt><span class="mean">pé</span></ruby>の<ruby>甲<rt>こう</rt><span class="mean">dorso</span></ruby>に、そっと<ruby>唇<rt>くちびる</rt><span class="mean">lábio</span></ruby>を<ruby>寄<rt>よ</rt><span class="mean">aproximar</span></ruby>せた。<ruby>指<rt>ゆび</rt><span class="mean">dedo</span></ruby>の<ruby>間<rt>あいだ</rt><span class="mean">entre</span></ruby>を、<ruby>一<rt>ひと</rt><span class="mean">um</span></ruby>つずつ、<ruby>丁寧<rt>ていねい</rt><span class="mean">cuidadoso</span></ruby>に。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>爪先<rt>つまさき</rt><span class="mean">ponta dos pés</span></ruby>が、<ruby>小<rt>ちい</rt><span class="mean">pequeno</span></ruby>さく<ruby>丸<rt>まる</rt><span class="mean">redondo</span></ruby>まる。<ruby>足首<rt>あしくび</rt><span class="mean">tornozelo</span></ruby>、ふくらはぎ、<ruby>膝<rt>ひざ</rt><span class="mean">joelho</span></ruby>の<ruby>裏<rt>うら</rt><span class="mean">atrás</span></ruby>、<ruby>太<rt>ふと</rt><span class="mean">coxa</span></ruby>もも、そして<ruby>柔<rt>やわ</rt><span class="mean">macio</span></ruby>らかいお<ruby>腹<rt>なか</rt><span class="mean">barriga</span></ruby>へ。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、<ruby>背<rt>せ</rt><span class="mean">costas</span></ruby>をベッドに<ruby>預<rt>あず</rt><span class="mean">confiar</span></ruby>けて、そっと<ruby>囁<rt>ささや</rt><span class="mean">sussurrar</span></ruby>いた。</p>
+      <p>「……もう<ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby>し、ゆっくり」</p>
+      <p><ruby>革<rt>かわ</rt><span class="mean">couro</span></ruby>の<ruby>衣装<rt>いしょう</rt><span class="mean">fantasia</span></ruby>の<ruby>胸元<rt>むなもと</rt><span class="mean">peito</span></ruby>が、ダンの<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>で、<ruby>慎重<rt>しんちょう</rt><span class="mean">cuidadosamente</span></ruby>に<ruby>外<rt>はず</rt><span class="mean">tirar</span></ruby>された。<ruby>白<rt>しろ</rt><span class="mean">branco</span></ruby>い<ruby>肌<rt>はだ</rt><span class="mean">pele</span></ruby>が、<ruby>灯<rt>あか</rt><span class="mean">luz</span></ruby>りの<ruby>下<rt>した</rt><span class="mean">baixo</span></ruby>で<ruby>現<rt>あらわ</rt><span class="mean">aparecer</span></ruby>れる。ダンの<ruby>唇<rt>くちびる</rt><span class="mean">lábio</span></ruby>が、<ruby>鎖骨<rt>さこつ</rt><span class="mean">clavícula</span></ruby>に、<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby>の<ruby>上<rt>うえ</rt><span class="mean">em cima</span></ruby>に、ゆっくりと<ruby>降<rt>お</rt><span class="mean">descer</span></ruby>りていく。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、<ruby>腕<rt>うで</rt><span class="mean">braço</span></ruby>を<ruby>頭<rt>あたま</rt><span class="mean">cabeça</span></ruby>の<ruby>上<rt>うえ</rt><span class="mean">em cima</span></ruby>に<ruby>上<rt>あ</rt><span class="mean">levantar</span></ruby>げて、<ruby>指<rt>ゆび</rt><span class="mean">dedo</span></ruby>をシーツに<ruby>絡<rt>から</rt><span class="mean">enroscar</span></ruby>めた。</p>
+      <p>「……<ruby>脇<rt>わき</rt><span class="mean">axila</span></ruby>も、よ」</p>
+      <p>わざと、<ruby>低<rt>ひく</rt><span class="mean">baixo</span></ruby>い<ruby>声<rt>こえ</rt><span class="mean">voz</span></ruby>で<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby>った。ダンが、<ruby>一瞬<rt>いっしゅん</rt><span class="mean">um instante</span></ruby>、<ruby>動<rt>うご</rt><span class="mean">mover</span></ruby>きを<ruby>止<rt>と</rt><span class="mean">parar</span></ruby>めた。それから、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>上<rt>あ</rt><span class="mean">levantar</span></ruby>げた<ruby>腕<rt>うで</rt><span class="mean">braço</span></ruby>の<ruby>内側<rt>うちがわ</rt><span class="mean">lado de dentro</span></ruby>に、<ruby>唇<rt>くちびる</rt><span class="mean">lábio</span></ruby>を<ruby>寄<rt>よ</rt><span class="mean">aproximar</span></ruby>せる。<ruby>脇<rt>わき</rt><span class="mean">axila</span></ruby>の<ruby>柔<rt>やわ</rt><span class="mean">macio</span></ruby>らかい<ruby>肌<rt>はだ</rt><span class="mean">pele</span></ruby>を、<ruby>舌<rt>した</rt><span class="mean">língua</span></ruby>の<ruby>先<rt>さき</rt><span class="mean">ponta</span></ruby>で、ゆっくりとなぞる。</p>
+      <p>「……<ruby>止<rt>と</rt><span class="mean">parar</span></ruby>めたら、<ruby>罰<rt>ばつ</rt><span class="mean">punição</span></ruby>よ」</p>
+      <p>「……では、あなたの<ruby>番<rt>ばん</rt><span class="mean">vez</span></ruby>。ベッドの<ruby>上<rt>うえ</rt><span class="mean">em cima</span></ruby>に、うつ<ruby>伏<rt>ぶ</rt><span class="mean">de bruços</span></ruby>せになりなさい」</p>
+      <p>「……はい」</p>
+      <p>ダンは、<ruby>素直<rt>すなお</rt><span class="mean">honesto</span></ruby>に<ruby>従<rt>したが</rt><span class="mean">obedecer</span></ruby>って、シャツを<ruby>脱<rt>ぬ</rt><span class="mean">tirar</span></ruby>いで、うつ<ruby>伏<rt>ぶ</rt><span class="mean">de bruços</span></ruby>せになった。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、<ruby>革<rt>かわ</rt><span class="mean">couro</span></ruby>の<ruby>鞭<rt>むち</rt><span class="mean">chicote</span></ruby>の<ruby>先<rt>さき</rt><span class="mean">ponta</span></ruby>で、ダンの<ruby>背中<rt>せなか</rt><span class="mean">costas</span></ruby>を、そっと<ruby>撫<rt>な</rt><span class="mean">acariciar</span></ruby>でた。<ruby>背骨<rt>せぼね</rt><span class="mean">coluna</span></ruby>に<ruby>沿<rt>そ</rt><span class="mean">acompanhar</span></ruby>って、ゆっくりと。</p>
+      <p>ぴしっ。ぴしっ。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>が、<ruby>調子<rt>ちょうし</rt><span class="mean">tom</span></ruby>に<ruby>乗<rt>の</rt><span class="mean">subir</span></ruby>って、<ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby>しだけ、<ruby>力<rt>ちから</rt><span class="mean">força</span></ruby>が<ruby>入<rt>はい</rt><span class="mean">entrar</span></ruby>った。ダンが、<ruby>低<rt>ひく</rt><span class="mean">baixo</span></ruby>く<ruby>息<rt>いき</rt><span class="mean">respiração</span></ruby>を<ruby>吐<rt>は</rt><span class="mean">soltar</span></ruby>く。</p>
+      <p>「……っ、……<ruby>舞様<rt>まいさま</rt><span class="mean">Mai-sama</span></ruby>、もう、<ruby>十分<rt>じゅうぶん</rt><span class="mean">suficiente</span></ruby>では」</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>が、ぴたりと<ruby>止<rt>と</rt><span class="mean">parar</span></ruby>まった。ダンの<ruby>背中<rt>せなか</rt><span class="mean">costas</span></ruby>には、<ruby>赤<rt>あか</rt><span class="mean">vermelho</span></ruby>い<ruby>線<rt>せん</rt><span class="mean">linha</span></ruby>が、<ruby>何本<rt>なんぼん</rt><span class="mean">quantas linhas</span></ruby>も<ruby>浮<rt>う</rt><span class="mean">exibir</span></ruby>かんでいた。<ruby>肩<rt>かた</rt><span class="mean">ombro</span></ruby>から<ruby>背中<rt>せなか</rt><span class="mean">costas</span></ruby>にかけて、ミミズ<ruby>腫<rt>ば</rt><span class="mean">inchar</span></ruby>れのように、<ruby>盛<rt>も</rt><span class="mean">elevar</span></ruby>り<ruby>上<rt>あ</rt><span class="mean">levantar</span></ruby>がっている。</p>
+      <p>「……ダン！ ごめん、<ruby>強<rt>つよ</rt><span class="mean">forte</span></ruby>すぎた！ <ruby>痛<rt>いた</rt><span class="mean">dor</span></ruby>くない！？」</p>
+      <p>「……<ruby>痛<rt>いた</rt><span class="mean">dor</span></ruby>いか<ruby>痛<rt>いた</rt><span class="mean">dor</span></ruby>くないかで<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby>えば、<ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby>し<ruby>痛<rt>いた</rt><span class="mean">dor</span></ruby>い。……でも、<ruby>嫌<rt>いや</rt><span class="mean">desagradável</span></ruby>じゃない」</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、<ruby>鞭<rt>むち</rt><span class="mean">chicote</span></ruby>を<ruby>脇<rt>わき</rt><span class="mean">lado</span></ruby>に<ruby>置<rt>お</rt><span class="mean">colocar</span></ruby>いて、ダンの<ruby>背中<rt>せなか</rt><span class="mean">costas</span></ruby>に、<ruby>赤<rt>あか</rt><span class="mean">vermelho</span></ruby>い<ruby>線<rt>せん</rt><span class="mean">linha</span></ruby>を<ruby>一<rt>ひと</rt><span class="mean">um</span></ruby>つずつ、<ruby>指<rt>ゆび</rt><span class="mean">dedo</span></ruby>でなぞった。それから、<ruby>身<rt>み</rt><span class="mean">corpo</span></ruby>を<ruby>屈<rt>かが</rt><span class="mean">inclinar</span></ruby>めて、<ruby>肩<rt>かた</rt><span class="mean">ombro</span></ruby>の<ruby>一番<rt>いちばん</rt><span class="mean">mais</span></ruby><ruby>赤<rt>あか</rt><span class="mean">vermelho</span></ruby>いところに、そっと<ruby>唇<rt>くちびる</rt><span class="mean">lábio</span></ruby>を<ruby>落<rt>お</rt><span class="mean">deixar cair</span></ruby>とした。</p>
+      <p>ダンの<ruby>体<rt>からだ</rt><span class="mean">corpo</span></ruby>が、ゆっくりと、<ruby>仰向<rt>あおむ</rt><span class="mean">de costas</span></ruby>けに<ruby>返<rt>かえ</rt><span class="mean">virar</span></ruby>された。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>が、ダンの<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby>に<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>を<ruby>当<rt>あ</rt><span class="mean">encostar</span></ruby>てて、ゆっくりと<ruby>上<rt>うえ</rt><span class="mean">em cima</span></ruby>に<ruby>跨<rt>またが</rt><span class="mean">montar</span></ruby>った。<ruby>革<rt>かわ</rt><span class="mean">couro</span></ruby>の<ruby>衣装<rt>いしょう</rt><span class="mean">fantasia</span></ruby>は、すでに<ruby>脱<rt>ぬ</rt><span class="mean">tirar</span></ruby>がれて、<ruby>床<rt>ゆか</rt><span class="mean">piso</span></ruby>に<ruby>落<rt>お</rt><span class="mean">cair</span></ruby>ちていた。</p>
+      <p>「……ここからは、<ruby>私<rt>わたし</rt><span class="mean">eu</span></ruby>の<ruby>好<rt>す</rt><span class="mean">gostar</span></ruby>きに、させて」</p>
+      <p>「……はい」</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>唇<rt>くちびる</rt><span class="mean">lábio</span></ruby>が、ダンの<ruby>唇<rt>くちびる</rt><span class="mean">lábio</span></ruby>に、<ruby>重<rt>かさ</rt><span class="mean">empilhar</span></ruby>なった。<ruby>深<rt>ふか</rt><span class="mean">fundo</span></ruby>く、<ruby>長<rt>なが</rt><span class="mean">longo</span></ruby>く。それから、<ruby>首<rt>くび</rt><span class="mean">pescoço</span></ruby>に、<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby>に、お<ruby>腹<rt>なか</rt><span class="mean">barriga</span></ruby>に。ダンの<ruby>両手<rt>りょうて</rt><span class="mean">ambas as mãos</span></ruby>が、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>腰<rt>こし</rt><span class="mean">quadril</span></ruby>から、<ruby>背中<rt>せなか</rt><span class="mean">costas</span></ruby>へ、<ruby>背中<rt>せなか</rt><span class="mean">costas</span></ruby>から、お<ruby>尻<rt>しり</rt><span class="mean">bumbum</span></ruby>へと、ゆっくりと<ruby>滑<rt>すべ</rt><span class="mean">deslizar</span></ruby>っていく。</p>
+      <p>ダンの<ruby>掌<rt>てのひら</rt><span class="mean">palma da mão</span></ruby>が、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>のお<ruby>尻<rt>しり</rt><span class="mean">bumbum</span></ruby>を、<ruby>包<rt>つつ</rt><span class="mean">envolver</span></ruby>み<ruby>込<rt>こ</rt><span class="mean">entrar</span></ruby>んだ。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>吐息<rt>といき</rt><span class="mean">suspiro</span></ruby>が、ダンの<ruby>耳<rt>みみ</rt><span class="mean">orelha</span></ruby>に<ruby>触<rt>ふ</rt><span class="mean">tocar</span></ruby>れる。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>指<rt>ゆび</rt><span class="mean">dedo</span></ruby>が、ダンの<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby>の<ruby>小<rt>ちい</rt><span class="mean">pequeno</span></ruby>さな<ruby>突起<rt>とっき</rt><span class="mean">ponta</span></ruby>を、そっと<ruby>摘<rt>つま</rt><span class="mean">beliscar</span></ruby>んだ。ダンの<ruby>体<rt>からだ</rt><span class="mean">corpo</span></ruby>が、びくりと<ruby>揺<rt>ゆ</rt><span class="mean">balançar</span></ruby>れる。</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>唇<rt>くちびる</rt><span class="mean">lábio</span></ruby>が、ダンの<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby>を、ゆっくりと<ruby>下<rt>くだ</rt><span class="mean">baixar</span></ruby>りていく。お<ruby>腹<rt>なか</rt><span class="mean">barriga</span></ruby>を、<ruby>腰<rt>こし</rt><span class="mean">quadril</span></ruby>を、<ruby>脚<rt>あし</rt><span class="mean">perna</span></ruby>の<ruby>付<rt>つ</rt><span class="mean">juntar</span></ruby>け<ruby>根<rt>ね</rt><span class="mean">base</span></ruby>を。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>が、ダンの<ruby>一番<rt>いちばん</rt><span class="mean">mais</span></ruby><ruby>熱<rt>あつ</rt><span class="mean">quente</span></ruby>くなった<ruby>場所<rt>ばしょ</rt><span class="mean">lugar</span></ruby>を、<ruby>優<rt>やさ</rt><span class="mean">gentil</span></ruby>しく<ruby>包<rt>つつ</rt><span class="mean">envolver</span></ruby>んだ。ダンの<ruby>喉<rt>のど</rt><span class="mean">garganta</span></ruby>から、<ruby>低<rt>ひく</rt><span class="mean">baixo</span></ruby>い<ruby>声<rt>こえ</rt><span class="mean">voz</span></ruby>が<ruby>漏<rt>も</rt><span class="mean">escapar</span></ruby>れる。</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、<ruby>意地悪<rt>いじわる</rt><span class="mean">maldade</span></ruby>に<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby>って、<ruby>動<rt>うご</rt><span class="mean">mover</span></ruby>きを<ruby>止<rt>と</rt><span class="mean">parar</span></ruby>めた。ダンが、<ruby>歯<rt>は</rt><span class="mean">dente</span></ruby>を<ruby>食<rt>く</rt><span class="mean">morder</span></ruby>いしばって、シーツを<ruby>掴<rt>つか</rt><span class="mean">segurar</span></ruby>む。<ruby>長<rt>なが</rt><span class="mean">longo</span></ruby>い<ruby>数秒<rt>すうびょう</rt><span class="mean">poucos segundos</span></ruby>。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>目<rt>め</rt><span class="mean">olho</span></ruby>が、ダンの<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby>を、<ruby>楽<rt>たの</rt><span class="mean">ansioso</span></ruby>しそうに<ruby>見下<rt>みお</rt><span class="mean">olhar de cima</span></ruby>ろしている。</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、ゆっくりと<ruby>体<rt>からだ</rt><span class="mean">corpo</span></ruby>を<ruby>沈<rt>しず</rt><span class="mean">afundar</span></ruby>めた。<ruby>二人<rt>ふたり</rt><span class="mean">duas pessoas</span></ruby>の<ruby>口<rt>くち</rt><span class="mean">boca</span></ruby>から、<ruby>同時<rt>どうじ</rt><span class="mean">ao mesmo tempo</span></ruby>に、<ruby>長<rt>なが</rt><span class="mean">longo</span></ruby>い<ruby>息<rt>いき</rt><span class="mean">respiração</span></ruby>が<ruby>漏<rt>も</rt><span class="mean">escapar</span></ruby>れた。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>腰<rt>こし</rt><span class="mean">quadril</span></ruby>が、ゆっくりと<ruby>動<rt>うご</rt><span class="mean">mover</span></ruby>き<ruby>始<rt>はじ</rt><span class="mean">começar</span></ruby>める。ダンの<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>は、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>腰<rt>こし</rt><span class="mean">quadril</span></ruby>を、しっかりと<ruby>支<rt>ささ</rt><span class="mean">apoiar</span></ruby>えていた。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>髪<rt>かみ</rt><span class="mean">cabelo</span></ruby>が、ダンの<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby>に、ゆっくりと<ruby>落<rt>お</rt><span class="mean">cair</span></ruby>ちる。</p>
+      <p>「……ダン……。……あ……っ」</p>
+      <p><ruby>動<rt>うご</rt><span class="mean">mover</span></ruby>きが、<ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby>しずつ、<ruby>速<rt>はや</rt><span class="mean">rápido</span></ruby>くなっていく。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>爪<rt>つめ</rt><span class="mean">unha</span></ruby>が、ダンの<ruby>肩<rt>かた</rt><span class="mean">ombro</span></ruby>に<ruby>食<rt>く</rt><span class="mean">morder</span></ruby>い<ruby>込<rt>こ</rt><span class="mean">entrar</span></ruby>んだ。ダンは、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>名前<rt>なまえ</rt><span class="mean">nome</span></ruby>を、<ruby>何度<rt>なんど</rt><span class="mean">muitas vezes</span></ruby>も、<ruby>小<rt>ちい</rt><span class="mean">pequeno</span></ruby>さな<ruby>声<rt>こえ</rt><span class="mean">voz</span></ruby>で<ruby>呼<rt>よ</rt><span class="mean">chamar</span></ruby>んだ。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>背中<rt>せなか</rt><span class="mean">costas</span></ruby>が、<ruby>弓<rt>ゆみ</rt><span class="mean">arco</span></ruby>のように<ruby>反<rt>そ</rt><span class="mean">arquear</span></ruby>って、<ruby>短<rt>みじか</rt><span class="mean">curto</span></ruby>い<ruby>声<rt>こえ</rt><span class="mean">voz</span></ruby>が<ruby>漏<rt>も</rt><span class="mean">escapar</span></ruby>れた。ほとんど<ruby>同時<rt>どうじ</rt><span class="mean">ao mesmo tempo</span></ruby>に、ダンの<ruby>体<rt>からだ</rt><span class="mean">corpo</span></ruby>も、<ruby>大<rt>おお</rt><span class="mean">grande</span></ruby>きく<ruby>震<rt>ふる</rt><span class="mean">tremer</span></ruby>えた。</p>
+      <p><ruby>二人<rt>ふたり</rt><span class="mean">duas pessoas</span></ruby>は、そのまま、しばらく<ruby>動<rt>うご</rt><span class="mean">mover</span></ruby>かなかった。<ruby>汗<rt>あせ</rt><span class="mean">suor</span></ruby>ばんだ<ruby>肌<rt>はだ</rt><span class="mean">pele</span></ruby>が、<ruby>触<rt>ふ</rt><span class="mean">tocar</span></ruby>れ<ruby>合<rt>あ</rt><span class="mean">mutuamente</span></ruby>っている。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>が、ダンの<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby>の<ruby>上<rt>うえ</rt><span class="mean">em cima</span></ruby>に、ゆっくりと<ruby>倒<rt>たお</rt><span class="mean">cair</span></ruby>れ<ruby>込<rt>こ</rt><span class="mean">entrar</span></ruby>んだ。</p>
+      <p>……しばらく<ruby>後<rt>あと</rt><span class="mean">depois</span></ruby>。</p>
+      <p><ruby>二人<rt>ふたり</rt><span class="mean">duas pessoas</span></ruby>は、<ruby>一<rt>ひと</rt><span class="mean">um</span></ruby>つのシーツに<ruby>包<rt>くる</rt><span class="mean">embrulhar</span></ruby>まって、<ruby>天井<rt>てんじょう</rt><span class="mean">teto</span></ruby>を<ruby>見<rt>み</rt><span class="mean">olhar</span></ruby>ていた。<ruby>汗<rt>あせ</rt><span class="mean">suor</span></ruby>は、<ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby>しずつ、<ruby>引<rt>ひ</rt><span class="mean">puxar</span></ruby>いていく。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、ダンの<ruby>腕<rt>うで</rt><span class="mean">braço</span></ruby>に<ruby>頭<rt>あたま</rt><span class="mean">cabeça</span></ruby>を<ruby>預<rt>あず</rt><span class="mean">confiar</span></ruby>けて、<ruby>指<rt>ゆび</rt><span class="mean">dedo</span></ruby>で、ダンの<ruby>胸<rt>むね</rt><span class="mean">peito</span></ruby>を、ゆっくりと<ruby>撫<rt>な</rt><span class="mean">acariciar</span></ruby>でていた。</p>
+      <p>「……<ruby>好<rt>す</rt><span class="mean">gostar</span></ruby>きよ。……<ruby>本当<rt>ほんとう</rt><span class="mean">de verdade</span></ruby>に」</p>
+      <p>「……<ruby>俺<rt>おれ</rt><span class="mean">eu</span></ruby>も、<ruby>好<rt>す</rt><span class="mean">gostar</span></ruby>きだ」</p>
+      <p>「……<ruby>愛<rt>あい</rt><span class="mean">amor</span></ruby>してる」</p>
+      <p>「……<ruby>愛<rt>あい</rt><span class="mean">amor</span></ruby>してる。……<ruby>誰<rt>だれ</rt><span class="mean">ninguém</span></ruby>より」</p>
+      <p>……<ruby>翌朝<rt>よくあさ</rt><span class="mean">manhã seguinte</span></ruby>。</p>
+      <p>ダンは、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>より<ruby>先<rt>さき</rt><span class="mean">antes</span></ruby>に<ruby>目<rt>め</rt><span class="mean">olho</span></ruby>を<ruby>覚<rt>さ</rt><span class="mean">despertar</span></ruby>ました。<ruby>薄<rt>うす</rt><span class="mean">fino</span></ruby>い<ruby>朝<rt>あさ</rt><span class="mean">manhã</span></ruby>の<ruby>光<rt>ひかり</rt><span class="mean">luz</span></ruby>が、カーテンの<ruby>隙間<rt>すきま</rt><span class="mean">fresta</span></ruby>から<ruby>差<rt>さ</rt><span class="mean">entrar</span></ruby>し<ruby>込<rt>こ</rt><span class="mean">entrar</span></ruby>んでいる。<ruby>隣<rt>となり</rt><span class="mean">ao lado</span></ruby>で、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>が<ruby>小<rt>ちい</rt><span class="mean">pequeno</span></ruby>さく<ruby>丸<rt>まる</rt><span class="mean">redondo</span></ruby>まって、<ruby>静<rt>しず</rt><span class="mean">calmo</span></ruby>かな<ruby>寝息<rt>ねいき</rt><span class="mean">respiração do sono</span></ruby>を<ruby>立<rt>た</rt><span class="mean">erguer</span></ruby>てていた。</p>
+      <p>ダンは、しばらく、その<ruby>寝顔<rt>ねがお</rt><span class="mean">rosto dormindo</span></ruby>を<ruby>眺<rt>なが</rt><span class="mean">olhar</span></ruby>めていた。<ruby>背中<rt>せなか</rt><span class="mean">costas</span></ruby>の<ruby>赤<rt>あか</rt><span class="mean">vermelho</span></ruby>い<ruby>線<rt>せん</rt><span class="mean">linha</span></ruby>が、<ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby>しだけ<ruby>疼<rt>うず</rt><span class="mean">doer</span></ruby>いた。でも、それさえ、<ruby>何<rt>なん</rt><span class="mean">de algum modo</span></ruby>だか<ruby>悪<rt>わる</rt><span class="mean">ruim</span></ruby>くない。</p>
+      <p>ダンは、そっと<ruby>毛布<rt>もうふ</rt><span class="mean">cobertor</span></ruby>を<ruby>引<rt>ひ</rt><span class="mean">puxar</span></ruby>き<ruby>上<rt>あ</rt><span class="mean">levantar</span></ruby>げて、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>肩<rt>かた</rt><span class="mean">ombro</span></ruby>まで<ruby>掛<rt>か</rt><span class="mean">pôr</span></ruby>けた。</p>
+      <p>ダンは、<ruby>音<rt>おと</rt><span class="mean">som</span></ruby>を<ruby>立<rt>た</rt><span class="mean">ficar de pé</span></ruby>てないように<ruby>部屋<rt>へや</rt><span class="mean">quarto</span></ruby>を<ruby>出<rt>で</rt><span class="mean">sair</span></ruby>て、<ruby>台所<rt>だいどころ</rt><span class="mean">cozinha</span></ruby>へ<ruby>向<rt>む</rt><span class="mean">virar</span></ruby>かった。</p>
+      <p><ruby>三十分後<rt>さんじゅっぷんご</rt><span class="mean">trinta minutos depois</span></ruby>。</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、<ruby>大<rt>おお</rt><span class="mean">grande</span></ruby>きなあくびをしながら、<ruby>台所<rt>だいどころ</rt><span class="mean">cozinha</span></ruby>に<ruby>入<rt>はい</rt><span class="mean">entrar</span></ruby>ってきた。<ruby>寝<rt>ね</rt><span class="mean">dormir</span></ruby>ぐせのついた<ruby>髪<rt>かみ</rt><span class="mean">cabelo</span></ruby>に、<ruby>大<rt>おお</rt><span class="mean">grande</span></ruby>きめのシャツ。<ruby>普通<rt>ふつう</rt><span class="mean">comum</span></ruby>の<ruby>朝<rt>あさ</rt><span class="mean">manhã</span></ruby>の<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>だ。<ruby>食卓<rt>しょくたく</rt><span class="mean">mesa</span></ruby>では、ティファが<ruby>皿<rt>さら</rt><span class="mean">prato</span></ruby>を<ruby>並<rt>なら</rt><span class="mean">enfileirar</span></ruby>べて、キャミィが<ruby>新聞<rt>しんぶん</rt><span class="mean">jornal</span></ruby>を<ruby>広<rt>ひろ</rt><span class="mean">abrir</span></ruby>げている。</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、<ruby>何<rt>なに</rt><span class="mean">nada</span></ruby>も<ruby>考<rt>かんが</rt><span class="mean">pensar</span></ruby>えずに<ruby>席<rt>せき</rt><span class="mean">lugar</span></ruby>に<ruby>着<rt>つ</rt><span class="mean">acalmar</span></ruby>いた。そこへ、ダンが<ruby>湯呑<rt>ゆの</rt><span class="mean">xícara de chá</span></ruby>みを<ruby>載<rt>の</rt><span class="mean">pôr</span></ruby>せたお<ruby>盆<rt>ぼん</rt><span class="mean">bandeja</span></ruby>を<ruby>持<rt>も</rt><span class="mean">erguer</span></ruby>って<ruby>現<rt>あらわ</rt><span class="mean">aparecer</span></ruby>れた。</p>
+      <p>「お<ruby>茶<rt>ちゃ</rt><span class="mean">chá</span></ruby>で、よろしいですか、<ruby>舞様<rt>まいさま</rt><span class="mean">Mai-sama</span></ruby>？」</p>
+      <p>ティファの<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>が、<ruby>目玉焼<rt>めだまや</rt><span class="mean">ovo frito</span></ruby>きの<ruby>皿<rt>さら</rt><span class="mean">prato</span></ruby>の<ruby>上<rt>うえ</rt><span class="mean">em cima</span></ruby>で、ぴたりと<ruby>止<rt>と</rt><span class="mean">parar</span></ruby>まった。<ruby>顔<rt>かお</rt><span class="mean">rosto</span></ruby>が、ゆっくりと<ruby>上<rt>あ</rt><span class="mean">levantar</span></ruby>がる。キャミィは、<ruby>新聞<rt>しんぶん</rt><span class="mean">jornal</span></ruby>を<ruby>下<rt>お</rt><span class="mean">descer</span></ruby>ろして、<ruby>三秒<rt>さんびょう</rt><span class="mean">três segundos</span></ruby>、<ruby>何<rt>なに</rt><span class="mean">nada</span></ruby>も<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby>わなかった。それから、<ruby>静<rt>しず</rt><span class="mean">calmo</span></ruby>かに、<ruby>口<rt>くち</rt><span class="mean">boca</span></ruby>を<ruby>開<rt>ひら</rt><span class="mean">abrir</span></ruby>いた。</p>
+      <p>「……アパートの<ruby>管理体制<rt>かんりたいせい</rt><span class="mean">sistema de gestão</span></ruby>に、<ruby>変更<rt>へんこう</rt><span class="mean">mudança</span></ruby>があったのか」</p>
+      <p>「トーストも、<ruby>焼<rt>や</rt><span class="mean">assar</span></ruby>けております」</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>表情<rt>ひょうじょう</rt><span class="mean">expressão</span></ruby>が、ぱきっと<ruby>崩<rt>くず</rt><span class="mean">desmoronar</span></ruby>れた。<ruby>肩<rt>かた</rt><span class="mean">ombro</span></ruby>が、がくっと<ruby>落<rt>お</rt><span class="mean">cair</span></ruby>ちる。ティファが、<ruby>吹<rt>ふ</rt><span class="mean">soprar</span></ruby>き<ruby>出<rt>だ</rt><span class="mean">sair</span></ruby>しそうになって、<ruby>慌<rt>あわ</rt><span class="mean">apressado</span></ruby>てて<ruby>口<rt>くち</rt><span class="mean">boca</span></ruby>に<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>を<ruby>当<rt>あ</rt><span class="mean">encostar</span></ruby>てた。</p>
+      <p>「<ruby>承知<rt>しょうち</rt><span class="mean">entendido</span></ruby>しました。……ところで、<ruby>舞様<rt>まいさま</rt><span class="mean">Mai-sama</span></ruby>。バターを、<ruby>取<rt>と</rt><span class="mean">pegar</span></ruby>っていただけますか」</p>
+      <p>「……もう、<ruby>無理<rt>むり</rt><span class="mean">impossível</span></ruby>！ その<ruby>呼<rt>よ</rt><span class="mean">chamar</span></ruby>び<ruby>方<rt>かた</rt><span class="mean">modo</span></ruby>、<ruby>今<rt>いま</rt><span class="mean">agora</span></ruby>すぐ、やめて！ <ruby>朝<rt>あさ</rt><span class="mean">manhã</span></ruby>から、<ruby>恥<rt>は</rt><span class="mean">vergonha</span></ruby>ずかしすぎる！」</p>
+      <p>「……わかった」</p>
+      <p>ダンは、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>隣<rt>となり</rt><span class="mean">ao lado</span></ruby>に<ruby>回<rt>まわ</rt><span class="mean">girar</span></ruby>り<ruby>込<rt>こ</rt><span class="mean">entrar</span></ruby>んで、<ruby>自然<rt>しぜん</rt><span class="mean">natural</span></ruby>な<ruby>声<rt>こえ</rt><span class="mean">voz</span></ruby>で<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby>った。</p>
+      <p>「……<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>」</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、ぽかんとして、それから、ふっと<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby>った。ダンが、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>頬<rt>ほお</rt><span class="mean">bochecha</span></ruby>に、そっとキスをする。</p>
+      <p>「……ありがとう。でも、やっぱり」</p>
+      <p>「<ruby>俺<rt>おれ</rt><span class="mean">eu</span></ruby>は、どうやら、<ruby>従<rt>したが</rt><span class="mean">obedecer</span></ruby>う<ruby>側<rt>がわ</rt><span class="mean">lado</span></ruby>の<ruby>方<rt>ほう</rt><span class="mean">lado</span></ruby>が、<ruby>性<rt>しょう</rt><span class="mean">natureza</span></ruby>に<ruby>合<rt>あ</rt><span class="mean">combinar</span></ruby>ってるらしい。……<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>に、<ruby>任<rt>まか</rt><span class="mean">confiar</span></ruby>せて、ついていくのが、<ruby>一番<rt>いちばん</rt><span class="mean">mais</span></ruby>、<ruby>楽<rt>らく</rt><span class="mean">confortável</span></ruby>だ」</p>
+      <p>そのとき、ティファが、ダンの<ruby>肩<rt>かた</rt><span class="mean">ombro</span></ruby>を<ruby>見<rt>み</rt><span class="mean">olhar</span></ruby>て、<ruby>目<rt>め</rt><span class="mean">olho</span></ruby>を<ruby>丸<rt>まる</rt><span class="mean">redondo</span></ruby>くした。</p>
+      <p>「……ダン、その<ruby>背中<rt>せなか</rt><span class="mean">costas</span></ruby>の<ruby>赤<rt>あか</rt><span class="mean">vermelho</span></ruby>い<ruby>線<rt>せん</rt><span class="mean">linha</span></ruby>……」</p>
+      <p>「シャツの<ruby>襟<rt>えり</rt><span class="mean">gola</span></ruby>から、<ruby>少<rt>すこ</rt><span class="mean">um pouco</span></ruby>しだけ。……<ruby>昨夜<rt>さくや</rt><span class="mean">ontem à noite</span></ruby>は、<ruby>壁<rt>かべ</rt><span class="mean">parede</span></ruby>が、ずっと<ruby>震<rt>ふる</rt><span class="mean">tremer</span></ruby>えてたよ」</p>
+      <p>「……<ruby>音<rt>おと</rt><span class="mean">som</span></ruby>の<ruby>管理<rt>かんり</rt><span class="mean">gestão</span></ruby>を、<ruby>要請<rt>ようせい</rt><span class="mean">solicitar</span></ruby>する」</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>が、テーブルに<ruby>突<rt>つ</rt><span class="mean">de repente</span></ruby>っ<ruby>伏<rt>ぷ</rt><span class="mean">cair de bruços</span></ruby>した。</p>
+      <p>「……お<ruby>互<rt>たが</rt><span class="mean">um ao outro</span></ruby>い<ruby>様<rt>さま</rt><span class="mean">mútuo</span></ruby>でしょ。<ruby>一昨日<rt>おととい</rt><span class="mean">anteontem</span></ruby>は、<ruby>鈴<rt>すず</rt><span class="mean">sino</span></ruby>の<ruby>音<rt>おと</rt><span class="mean">som</span></ruby>が……」</p>
+      <p>「<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>。……その<ruby>話<rt>はなし</rt><span class="mean">assunto</span></ruby>は、<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby>わない<ruby>約束<rt>やくそく</rt><span class="mean">promessa</span></ruby>」</p>
+      <p><ruby>四人<rt>よにん</rt><span class="mean">quatro pessoas</span></ruby>は、<ruby>同時<rt>どうじ</rt><span class="mean">ao mesmo tempo</span></ruby>に<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby>い<ruby>出<rt>だ</rt><span class="mean">sair</span></ruby>した。<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>が、トーストを<ruby>手<rt>て</rt><span class="mean">mão</span></ruby>に<ruby>取<rt>と</rt><span class="mean">pegar</span></ruby>りながら、<ruby>静<rt>しず</rt><span class="mean">calmo</span></ruby>かに<ruby>言<rt>い</rt><span class="mean">dizer</span></ruby>った。</p>
+      <p>「……でも、<ruby>考<rt>かんが</rt><span class="mean">pensar</span></ruby>えてみたら。<ruby>別<rt>べつ</rt><span class="mean">outro</span></ruby>に、<ruby>毎回<rt>まいかい</rt><span class="mean">todas as vezes</span></ruby>、こういう<ruby>役<rt>やく</rt><span class="mean">papel</span></ruby>を、<ruby>繰<rt>く</rt><span class="mean">repetir</span></ruby>り<ruby>返<rt>かえ</rt><span class="mean">virar</span></ruby>さなくても、いいのよね」</p>
+      <p>「ああ。<ruby>何<rt>なに</rt><span class="mean">algo</span></ruby>かを、<ruby>証明<rt>しょうめい</rt><span class="mean">provar</span></ruby>するために、することじゃない」</p>
+      <p>「でも、また、<ruby>新<rt>あたら</rt><span class="mean">novo</span></ruby>しいサプライズを<ruby>準備<rt>じゅんび</rt><span class="mean">preparar</span></ruby>する<ruby>権利<rt>けんり</rt><span class="mean">direito</span></ruby>は、<ruby>私<rt>わたし</rt><span class="mean">eu</span></ruby>にも、<ruby>残<rt>のこ</rt><span class="mean">restar</span></ruby>しておいて」</p>
+      <p>「もちろん。……ただし、<ruby>一<rt>ひと</rt><span class="mean">um</span></ruby>つだけ、<ruby>条件<rt>じょうけん</rt><span class="mean">condição</span></ruby>が、ある」</p>
+      <p>「<ruby>朝食<rt>ちょうしょく</rt><span class="mean">café da manhã</span></ruby>を、<ruby>公式<rt>こうしき</rt><span class="mean">oficial</span></ruby>の<ruby>式典<rt>しきてん</rt><span class="mean">cerimônia</span></ruby>に、しないこと」</p>
+      <p><ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>は、<ruby>噴<rt>ふ</rt><span class="mean">soprar</span></ruby>き<ruby>出<rt>だ</rt><span class="mean">sair</span></ruby>した。ティファも、キャミィも、<ruby>笑<rt>わら</rt><span class="mean">rir</span></ruby>った。ダンは、<ruby>舞<rt>まい</rt><span class="mean">Mai</span></ruby>の<ruby>皿<rt>さら</rt><span class="mean">prato</span></ruby>に、バターを<ruby>塗<rt>ぬ</rt><span class="mean">passar</span></ruby>ったトーストを、<ruby>普通<rt>ふつう</rt><span class="mean">comum</span></ruby>に、ひとつ<ruby>置<rt>お</rt><span class="mean">colocar</span></ruby>いた。</p>
+      <p><ruby>朝<rt>あさ</rt><span class="mean">manhã</span></ruby>の<ruby>光<rt>ひかり</rt><span class="mean">luz</span></ruby>が、<ruby>食卓<rt>しょくたく</rt><span class="mean">mesa</span></ruby>を、<ruby>明<rt>あか</rt><span class="mean">claro</span></ruby>るく<ruby>照<rt>て</rt><span class="mean">iluminar</span></ruby>らしていた。</p>
 
       <div class="notes">
-        <p><i>※ ダンは三人それぞれの贈り物の詳細を全て語り、四人の絆はより一層深まった。</i></p>
-        <p><i>※ ケーキは誕生日の翌朝に食べることになったが、誰も気にしていなかった。</i></p>
-        <p><i>※ 誕生日編はこれで幕を閉じる。</i></p>
+        <p>1. 「舞様」は、朝食まで: "Mai-sama até o café da manhã". 様 (さま) é o tratamento honorífico mais formal, e aqui vira uma brincadeira particular do ダン. O título avisa que o jogo deve acabar no café, e não virar uma regra da casa.</p>
+        <p>2. 時代劇 e 大河ドラマ: dramas de época da TV japonesa, cheios de vassalos que se ajoelham e dizem frases como 「仰せのままに」. A 舞 reclama que o ダン está imitando um vassalo e não uma "dona" de brincadeira, e a primeira ordem dela é parar de planejar o roteiro inteiro.</p>
+        <p>3. ストップ e 待って: os sinais de parada e de pausa, repetidos na cena do quarto. Os vergões nas costas do ダン vêm da chibata de couro fina da 舞, que ela usou com mais força do que pretendia, e ele disse que não se importava. Ela pediu desculpas depois, "como obrigação de quem manda".</p>
       </div>
     </div>
-
   </body>
 </html>

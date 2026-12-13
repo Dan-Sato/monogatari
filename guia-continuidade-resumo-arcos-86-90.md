@@ -371,7 +371,7 @@ No fim, dividem o restante. A discussão sobre o passeio continua enquanto lavam
 
 ## Continuidade e direção
 
-- **Sem repetir a recuperação de Pequim:** ダン participa normalmente; o treinamento aparece apenas como um compromisso da semana.
+- **Treinamento:** ダン participa normalmente; o treinamento aparece apenas como um compromisso da semana.
 - **Humor distribuído:** todos se distraem, provocam e acabam sendo alvo das piadas. キャミィ não precisa transformar as tarefas em missões.
 - **Romance no meio da rotina:** dividir comida, aproximar-se durante uma montagem, procurar espaço no sofá — sem parar cada capítulo para uma declaração.
 - **Referências pequenas:** a mostarda esquecida retoma o hábito das compras incompletas; uma brincadeira sobre “rolar os dados” pode aparecer, mas o RPG não domina as conversas.
