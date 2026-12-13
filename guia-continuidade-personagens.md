@@ -198,7 +198,8 @@ Focada em:
 - **ミク:** Gata marrom que apareceu na porta do apartamento. Depois ficou aos cuidados da 山田さん. _Arcos: 猫と本屋の季節_
 - **ユーリ (Juli):** Foi capturada pela Shadaloo e resgatada por Chun-Li e o grupo. Ficou aos cuidados de Juni e a Delta Red. _Arcos: 上海の影 ; ドールズの帰る場所編 1 , 再会の約束編_
 - **春麗 (Chun-Li):** Agente da Interpol. Derrotou a célula da Shadaloo em Xangai com o grupo. Antiga amiga de キャミィ e 舞. _Arcos: 上海の影_
-- **エルヴィラ:** Voluptuosa rainha de アルディア, costuma flertar com o grupo, principalmente com as garotas. Personagem das campanhas de RPG _Arcos: 雨の週とダンジョンの夜; 戦国異聞録編_
+- **エルヴィラ:** Voluptuosa rainha de アルディア, costuma flertar com o grupo, principalmente com as garotas. Personagem das campanhas de RPG _Arcos: 雨の週とダンジョンの夜; 戦国異聞録編 ; 88 — アルディア再訪編 — 王国対抗大闘技会_
+- **ロイド:** General aliado da rainha _Arcos: 88 — アルディア再訪編 — 王国対抗大闘技会_
 - **レインボー・ミカ (R. Mika):** Veterana carismática e generosa; treinou Tifa do zero, tornou-se sua parceira de título e despediu-se sem rancor, prometendo revanche amistosa no futuro. _Arcos: 虹色の挑戦者編_
 - **ナデシコ (Nadeshiko)** — Parceira original da Mika; afastada por concussão durante o arco, retornou recuperada para retomar seu posto ao lado da campeã. _Arcos: 虹色の挑戦者編_
 - **源田のばあさん**: uma senhora que encenava a lenda para proteger os visitantes de uma área do santuário em risco de desabamento; descobrem, por um jornal, que ela já havia falecido dez anos antes. _Arcos: 仮面の祭_
@@ -207,4 +208,4 @@ Focada em:
 - **Personagens do FFVII:** Personagens do FFVII aparecem por meio do passado narrado por ティファ. _Arcos: ティファの過去編_
 - **ヤンユー** (Jianyu): Irmã de Xiayu; Escapa da instalação e volta para buscar a irmã, com um bastão e trança longa (635). Desconfia da Delta Red e exige que o resgate não vire recrutamento. Chama a ジウユー pelo nome, abre as presilhas da máscara (639) e assina o termo de tratamento (640). _Arcos: ドールズの帰る場所編 1_
 - **ジウユー** (Xiayu): Irmã de Jianyu; Mantida por uma máscara de rosto inteiro que dá ordens e confunde a orientação. Ataca com nunchaku e repete 「対象を排除する」 (638). Hesita com o hábito de dividir o prato, perde a máscara e diz 「お姉ちゃん？」 (639). Aceita ir a Londres com a irmã (640). _Arcos: ドールズの帰る場所編 1_
--
+

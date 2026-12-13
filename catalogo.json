@@ -6138,60 +6138,105 @@
       "chapter_kanji": "第六百八十二章",
       "arc": "88 - アルディア再訪編 — 王国対抗大闘技会",
       "group": "88 - アルディア再訪編 — 王国対抗大闘技会",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "十二月の夜、冒険の続きを",
+      "file": "chapters/第682章　十二月の夜、冒険の続きを.html",
+      "status": "existing"
     },
     {
       "chapter": 683,
       "chapter_kanji": "第六百八十三章",
       "arc": "88 - アルディア再訪編 — 王国対抗大闘技会",
       "group": "88 - アルディア再訪編 — 王国対抗大闘技会",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "中立都市と、最初の失敗",
+      "file": "chapters/第683章　中立都市と、最初の失敗.html",
+      "status": "existing"
     },
     {
       "chapter": 684,
       "chapter_kanji": "第六百八十四章",
       "arc": "88 - アルディア再訪編 — 王国対抗大闘技会",
       "group": "88 - アルディア再訪編 — 王国対抗大闘技会",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "槍と魔法と、予定外の拍手",
+      "file": "chapters/第684章　槍と魔法と、予定外の拍手.html",
+      "status": "existing"
     },
     {
       "chapter": 685,
       "chapter_kanji": "第六百八十五章",
       "arc": "88 - アルディア再訪編 — 王国対抗大闘技会",
       "group": "88 - アルディア再訪編 — 王国対抗大闘技会",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "武闘の舞台と、消えた職人",
+      "file": "chapters/第685章　武闘の舞台と、消えた職人.html",
+      "status": "existing"
     },
     {
       "chapter": 686,
       "chapter_kanji": "第六百八十六章",
       "arc": "88 - アルディア再訪編 — 王国対抗大闘技会",
       "group": "88 - アルディア再訪編 — 王国対抗大闘技会",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "仮面の宴と、四つの手がかり",
+      "file": "chapters/第686章　仮面の宴と、四つの手がかり.html",
+      "status": "existing"
     },
     {
       "chapter": 687,
       "chapter_kanji": "第六百八十七章",
       "arc": "88 - アルディア再訪編 — 王国対抗大闘技会",
       "group": "88 - アルディア再訪編 — 王国対抗大闘技会",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "優勝よりも、大事なもの",
+      "file": "chapters/第687章　優勝よりも、大事なもの.html",
+      "status": "existing"
     },
     {
       "chapter": 688,
       "chapter_kanji": "第六百八十八章",
       "arc": "88 - アルディア再訪編 — 王国対抗大闘技会",
       "group": "88 - アルディア再訪編 — 王国対抗大闘技会",
+      "title": "女王の褒美と、冷めたお茶",
+      "file": "chapters/第688章　女王の褒美と、冷めたお茶.html",
+      "status": "existing"
+    },
+    {
+      "chapter": 689,
+      "chapter_kanji": "第六百八十九章",
+      "arc": "89 -",
+      "group": "89 -",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 690,
+      "chapter_kanji": "第六百九十章",
+      "arc": "89 -",
+      "group": "89 -",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 691,
+      "chapter_kanji": "第六百九十一章",
+      "arc": "89 -",
+      "group": "89 -",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 692,
+      "chapter_kanji": "第六百九十二章",
+      "arc": "89 -",
+      "group": "89 -",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 693,
+      "chapter_kanji": "第六百九十三章",
+      "arc": "89 -",
+      "group": "89 -",
       "title": null,
       "file": null,
       "status": "planned"

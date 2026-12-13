@@ -381,8 +381,8 @@ Ao longo de três dias chuvosos, 舞 conta duas histórias: um conto misterioso,
 
 Cumprindo a promessa de visitar a loja de "brinquedos adultos", o arco 86 encerra no 676, e o arco 64 permanece registrado como uma experiência consensual de intimidade e confiança entre os casais. A continuação pode desenvolver a comunicação entre eles sem repetir as mesmas situações.
 
-### 88 — 682–688 - アルディア再訪編 — 王国対抗大闘技会 (De volta a アルディア — O Grande Torneio dos Reinos)
+### 88 — 682–688 - アルディア再訪編 — 王国対抗大闘技会 (De volta a アルディア — O Grande Torneio dos Reinos) ⭐⭐⭐
 
-A cidade neutra de リーベル recebe, a cada dez anos, delegações de vários reinos para uma competição de combate, magia, justas e astúcia. エルヴィラ contrata novamente os quatro mercenários para representar アルディア e acompanhá-la durante o evento.
-O torneio terá provas individuais que somam pontos para cada equipe, terminando numa disputa coletiva. Assim, todos participam sem precisar dominar todas as modalidades.
-A conspiração será conduzida por ヴァルター, responsável pela segurança mágica do evento. Ele pretende transformar a cerimônia final numa armadilha contra os governantes e atribuir o atentado a uma das delegações, provocando uma guerra. Sua identidade será descoberta pelas pistas, não por uma revelação sem preparação.
+Numa noite de dezembro, o grupo retoma a campanha de RPG no apartamento e volta a アルディア, onde a rainha エルヴィラ os convida para o torneio entre reinos na cidade neutra de リーベル que ocorre a cada dez anos. São competições de combate, magia, justas e astúcia. Durante as provas, a 舞 acha um crachá com um símbolo estranho e o grupo descobre lâminas de cristal sabotando a proteção da arena. O artesão ガルム, coagido a fabricá-las, revela uma autorização do gabinete de segurança mágica. No banquete de máscaras, quatro pistas apontam o chefe de segurança ヴァルター, que usaria o bastão para transformar a barreira em prisão com descargas contra os líderes. Na final, o grupo ganha pontos, resgata um competidor e a rainha e desmascara ヴァルター. Vence o torneio por 1 ponto (66 a 65) e recebe uma medalha de mérito. De volta a アルディア, a 舞 escolhe ouro em vez do jantar, e a rainha deixa suas propostas em aberto. Na mesa, o ダン guarda uma aventura não jogada: a torre da ilusão e o labirinto de espelhos.
+
+### 89 — 689–693
