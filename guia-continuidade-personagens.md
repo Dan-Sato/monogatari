@@ -6,6 +6,7 @@ _Projeto de leitura em japonês._
 
 ### 舞 (Mai Shiranui — SNK)
 
+- Sucessora do estilo Shiranui de artes ninja. Uma kunoichi encantadora tão dedicada ao amor quanto ao treino. Adora cozinhar, fazer roupas japonesas, arranjos florais e dança tradicional japonesa.
 - Aniversário: 1 de janeiro
 - Medidas: Altura: 165 cm; Peso: 48 kg; B87 / W55 / H91 cm
 - Tipo sanguíneo: B
@@ -15,7 +16,7 @@ _Projeto de leitura em japonês._
 - Confiante, provocadora, sensual, lidera emocionalmente
 - SEMPRE carrega o leque (扇子) — mesmo de 浴衣 ou em combate (principal arma de combate)
 - Filosofia: 「蝶のように舞い、蜂のように刺す」
-- **Likes:** passar tempo com quem ama, presilha ornamental da avó falecida, tempo livre
+- **Likes:** passar tempo com quem ama, presilha ornamental da avó falecida, tempo livre, Ozoni, ohagi
 - **Dislikes:** aranhas 🕷️
 - **Hobbies:** cozinhar (bento, pratos Ano Novo), fazer dieta, costura japonesa
 - **Comidas favoritas:** sopa bolinho arroz, bolinhos cobertos feijão doce vermelho
@@ -36,6 +37,7 @@ _Projeto de leitura em japonês._
 
 ### ティファ (Tifa Lockhart — FFVII)
 
+- Integrante do grupo de resistência Avalanche e mestre de artes marciais. Enquanto viajava com os companheiros, ela foi levada para um outro mundo.
 - Aniversário: 3 de maio
 - Medidas: Altura: 167 cm; Peso: xx kg; B92 / W60 / H88 cm
 - Tipo sanguíneo: B
@@ -46,14 +48,15 @@ _Projeto de leitura em japonês._
 - Membro da AVALANCHE (anti-Shinra)
 - Cicatriz no peito: ferida de Sephiroth — já revelada ao grupo (cap 317)
 - クラウド: existe no background, 「遠くにいる」 — não elaborar mais por ora
-- **Likes:** crianças, amigos, ajudar pessoas
-- **Dislikes:** pessoas arrogantes, Shinra
+- **Likes:** crianças, amigos, ajudar pessoas, treinar artes marciais
+- **Dislikes:** pessoas arrogantes, Shinra, Noites em claro
 - **Hobbies:** trabalhar bar, tocar piano 🎹, treinar artes marciais
 - ❤️ キャミィ, dormem juntas
 - **Desenvolvimento:** Mais vocal sobre sentimentos; papel organizador do grupo; aprendeu respiração ninja com ホクトマル; já contou a história do passado visto no Traces of Two Pasts, e FFVII Remake;
 
 ### キャミィ (Cammy White — Street Fighter)
 
+- Integrante da unidade das forças especiais britânicas Delta Red. Destacou-se na operação contra a Shadaloo, com a qual tem uma ligação predestinada. Ultracompetente, mas taciturna.
 - Aniversário: 6 de janeiro
 - Medidas: Altura: 164 cm; Peso: 61 kg; B86 / W57 / H88 cm
 - Tipo sanguíneo: B
@@ -63,7 +66,7 @@ _Projeto de leitura em japonês._
 - Ex-Shadaloo (Killer Bee) — sem memória dessa época
 - Extremamente direta, fala pouco, não gosta de barulho
 - **Likes:** GATOS 🐱 (running gag SF6!), bolo/torta, torta de maçã, Delta Red, Chun-Li
-- **Dislikes:** sopas
+- **Dislikes:** sopas, tudo (quando está mal humorada)
 - **Hobbies:** lançamento de facas
 - **Personalidade:** séria, direta, senso justiça forte, educada/amigável com quem gosta, disciplina militar, não gosta festas/eventos sociais MAS acaba indo com grupo
 - Avalia sentimentos com linguagem de missão

@@ -388,3 +388,5 @@ Numa noite de dezembro, o grupo retoma a campanha de RPG no apartamento e volta 
 ### 89 — 689–693 - 師走のうっかり日和編 (Dezembro, dias de pequenas distrações)
 
 Um intervalo leve antes do encontro de Natal: despertador, comida, uma encomenda, fotografias e discussões sem importância — que os quatro conseguem prolongar bastante.
+
+### 90 —

@@ -531,6 +531,12 @@
     "arc": "89 - 師走のうっかり日和編",
     "start": 689,
     "end": 693,
+    "status": "ok"
+  },
+  {
+    "arc": "89 - ",
+    "start": 694,
+    "end": 700,
     "status": "planned"
   }
 ]

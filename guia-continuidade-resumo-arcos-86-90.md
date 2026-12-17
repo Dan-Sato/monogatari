@@ -287,7 +287,7 @@ Enquanto guardam as fichas, conversam sobre a melhor falha da campanha. O cavalo
 - O símbolo de dois círculos com uma linha oblíqua do crachá não foi totalmente explicado.
 - A porta no fim do corredor do palácio nunca foi aberta, e o ダン a guardou para outra aventura.
 - A proposta da rainha segue em aberto.
-- Campanha seguinte: "A torre da ilusão e o labirinto de espelhos"
+- Campanha seguinte: 『幻の塔と、鏡の迷宮』 "A torre da ilusão e o labirinto de espelhos"
 
 
 ## 89 — 689–693 - 師走のうっかり日和編
@@ -300,73 +300,49 @@ Um intervalo leve antes do encontro de Natal: despertador, comida, uma encomenda
 *Quantos minutos são “só mais cinco”?*
 
 Numa manhã mais fria, o despertador toca e uma mão desaparece sob a coberta depois de silenciá-lo. Quando ティファ finalmente se senta, ninguém admite ter ouvido nada. キャミィ afirma que estava acordada; 舞 pergunta por que continua de olhos fechados.
-
 ダン tenta levantar, mas 舞 prende seu braço e pede cinco minutos. Ele aceita. Pouco depois, é ela quem reclama que estão atrasados para o café. 「五分って言ったの、誰だっけ？」. Ela responde que não especificou quando começariam a contar.
-
 Na cozinha, descobrem que cada um imaginou que outra pessoa colocaria o pão para aquecer. キャミィ prepara o chá, ティファ assume os ovos e ダン encontra uma marca de travesseiro no rosto de 舞. Ela tenta conferir no reflexo da chaleira; ele oferece o celular e recebe uma ordem para não fotografar.
-
 Durante a refeição, combinam o horário de um treino já habitual, sem desenvolver a aula. 舞 pergunta se dormir também conta como recuperação. ティファ responde que sim, mas não enquanto alguém está falando com ela.
-
 O capítulo termina com キャミィ encontrando quatro alarmes programados para horários diferentes. Propõe deixar apenas um. Ninguém concorda em ser a pessoa responsável por atendê-lo.
 
 ### 690 — お昼ごはんは、まだ決まらない
 *O almoço ainda não foi decidido*
 
 Perto do almoço, os quatro passam por um konbini para comprar algo rápido. ティファ sugere escolherem antes de entrar. 舞 garante que levará dois minutos; ダン pergunta se são os mesmos cinco da manhã.
-
 Lá dentro, cada escolha muda depois que alguém encontra outra opção. ティファ pega um sanduíche, vê uma sopa e devolve o sanduíche. キャミィ escolhe um pão salgado e recebe de 舞 um comentário sobre o que combina melhor com sua bebida. Em poucos minutos, todas estão opinando na cesta alheia.
-
 ダン tenta resolver comprando um pouco de cada coisa para dividir. Descobre no caixa que três pessoas tiveram a mesma ideia com a sobremesa. 「昼ごはんより、デザートのほうが多くない？」. 舞 declara que fizeram uma boa previsão para a tarde.
-
 De volta, trocam bocados, discutem quem escolheu o melhor e percebem que ninguém comprou a mostarda que pretendiam buscar. キャミィ levanta o olhar: novamente não.
-
 ダン oferece metade do próprio sanduíche a 舞; ela aceita, mas devolve a parte com o recheio de que ele gosta mais. ティファ observa o gesto e faz o mesmo com キャミィ, que demora a perceber.
-
 O almoço rápido termina quase uma hora depois. Ainda precisam decidir qual sobremesa abrir primeiro.
 
 ### 691 — 説明書は、最後まで読みましょう
 *Vamos ler o manual até o fim*
 
-Chega uma pequena mesa lateral para apoiar xícaras perto do sofá. ダン abre a caixa e comenta que a montagem parece simples. キャミィ separa as peças; 舞 encontra o plástico-bolha; ティファ pede que alguém deixe o manual visível.
-
+Logo que voltam do treino, vão ao banho para ficarem cheirosinhos e sem suor. Depois chega uma pequena mesa lateral para apoiar xícaras perto do sofá. ダン abre a caixa e comenta que a montagem parece simples. キャミィ separa as peças; 舞 encontra o plástico-bolha; ティファ pede que alguém deixe o manual visível.
 ダン começa por uma etapa que reconhece do desenho. キャミィ recomenda conferir a numeração. Ele responde que está olhando — para a página errada. Descobrem o equívoco antes de apertar tudo, mas 舞 já declarou que a mesa terá “personalidade”.
-
 Para ajudar, ela segura uma peça enquanto ele ajusta outra. Ficam tão próximos que ele lhe dá um beijo rápido. キャミィ pede que o intervalo romântico não inclua soltar a estrutura. ティファ concorda, embora esteja rindo demais para manter a própria peça imóvel. 舞 pede para elas pararem de reclamar ou as duas serão alvos de beijos.
-
 Quando finalmente terminam, sobra um parafuso. Todos ficam em silêncio. Recontam os furos, conferem o desenho e descobrem que é uma peça reserva, identificada desde a primeira página.
-
 A mesa vai para o lugar planejado. 舞 põe a xícara, キャミィ coloca o livro e ティファ deixa o celular. ダン chega com a própria bebida e encontra a superfície ocupada.
-
 「これ、誰のために買ったんだっけ？」
-
 As três afastam um objeto ao mesmo tempo — mas nenhum espaço fica realmente livre.
 
 ### 692 — その写真、送らないで！
 *Não mande essa fotografia!*
 
 ダン tenta liberar espaço no celular e encontra sequências inteiras de fotografias quase idênticas. 舞 se aproxima para ajudar e descobre que ele preservou suas expressões entre uma pose e outra. Exige revisão imediata.
-
 ティファ entra na conversa ao reconhecer uma imagem de キャミィ olhando uma vitrine de gatos. Ela garante que estava lendo o preço. ダン amplia a fotografia: o preço nem aparece. キャミィ tenta mudar o assunto para a quantidade de imagens borradas.
-
-Decidem escolher uma nova foto para o grupo de mensagens. Cada proposta esbarra numa objeção: cabelo estranho, olhos fechados, enquadramento ruim. 舞 defende uma em que saiu ótima; as outras três pessoas estão praticamente cortadas. Entre as fotos aparece uma da 舞 sem roupas em poses sensuais que ダン tirou numa noite quente. Ela tenta esconder, mas ティファ e キャミィ querem ver as outras.
-
+Decidem escolher uma nova foto para o grupo de mensagens. Cada proposta esbarra numa objeção: cabelo estranho, olhos fechados, enquadramento ruim. 舞 defende uma em que saiu ótima; as outras três pessoas estão praticamente cortadas. Entre as fotos aparece uma da 舞 sem roupas em poses sensuais que ダン tirou numa noite de amor. Ela tenta esconder, mas ティファ e キャミィ querem continuar vendo se aparecem outras fotos comprometedoras. Ainda há várias outras... Os três elogiam as fotos.
 Enquanto discutem, ティファ envia por engano uma captura da própria seleção. O grupo recebe uma grade de rostos ampliados e uma imagem do teto. ダン responde apenas: 「全員、いい顔してる」. キャミィ pergunta a quem pertence aquele teto.
-
 Para resolver, tentam uma foto nova no sofá. O temporizador dispara quando 舞 ainda está puxando ダン para perto e ティファ procura espaço junto de キャミィ.
-
 Todos reclamam. Depois de olhar melhor, concordam em usá-la. 舞 estabelece uma condição: as outras fotografias continuam sob investigação.
 
 ### 693 — 鍋の中まで、自由すぎる
 *Liberdade demais até dentro da panela*
 
 Numa noite fria, decidem preparar um nabe com o que já têm. A proposta parece fácil até descobrirem que cada um imaginou um jantar diferente. 舞 quer algo mais encorpado, キャミィ prefere pouco tempero, ダン encontrou um molho e ティファ pede que ninguém despeje nada antes de provar.
-
 Organizam acompanhamentos separados. Mesmo assim, o conteúdo da panela muda toda vez que ela vira as costas. Um ingrediente aparece cortado grande demais; outro desaparece porque ダン o levou à mesa errada. 舞 tenta defender a estética dos cogumelos enquanto キャミィ pergunta se a decoração altera o tempo de espera.
-
 Quando começam a comer, o silêncio dura pouco. ダン captura um pedaço que 舞 estava observando. Ela protesta; ele o coloca no prato dela e recebe uma acusação de estar provocando de propósito.
-
 A televisão mostra iluminações natalinas. ティファ comenta que poderiam sair juntos em breve. キャミィ pergunta qual dia; 舞 já começa a imaginar roupas e lugares. ダン aponta para a panela: primeiro precisam decidir quem ficará com a última porção.
-
 No fim, dividem o restante. A discussão sobre o passeio continua enquanto lavam os pratos, mas sem fechar um roteiro. Ao apagar a luz da cozinha, 舞 acrescenta apenas uma exigência: dessa vez, a fotografia do encontro não será tirada enquanto ela estiver mastigando.
 
 ## Continuidade e direção
