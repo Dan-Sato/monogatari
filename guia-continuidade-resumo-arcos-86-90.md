@@ -353,3 +353,128 @@ No fim, dividem o restante. A discussão sobre o passeio continua enquanto lavam
 - **Referências pequenas:** a mostarda esquecida retoma o hábito das compras incompletas; uma brincadeira sobre “rolar os dados” pode aparecer, mas o RPG não domina as conversas.
 - **Natal só como passagem:** o último capítulo abre espaço para o date seguinte, sem antecipar seus passeios, presentes ou acontecimentos principais.
 - **Sem moral obrigatória:** cada episódio pode terminar numa piada ou numa tarefa concluída pela metade. A bobagem cotidiana é o próprio assunto do arco.
+
+
+## 90 — 雪明かりと四人のクリスマス編
+*O Natal dos quatro à luz da neve*
+
+**Oito capítulos, 694–701**, entre os preparativos, a véspera e a manhã de Natal. O passeio terá uma progressão confortável: compras separadas, reencontro para o almoço, tarde descontraída, luzes, jantar e uma noite reservada aos quatro, com intimidade.
+
+Consultei o capítulo 693: a conversa já aponta para compras durante o dia, iluminações à noite e uma refeição quente, mas ainda sem data ou lugar definidos. Este arco começa resolvendo esses detalhes. [GitHub: capítulo 693](https://github.com/Dan-Sato/monogatari/blob/HEAD/chapters/第693章%E3%80%80鍋の中まで、自由すぎる.html)
+
+Para fechar a logística, proponho um love hotel fictício que aceite quatro adultos no mesmo quarto e permita reserva de pernoite. O bolo será comprado à tarde e ficará sob refrigeração no hotel até a saída; assim, não passa a noite acompanhando o passeio dentro de uma sacola.
+
+### 694 — クリスマスの予定は、四人分
+*Planos de Natal para quatro*
+
+Alguns dias antes da véspera, os quatro se reúnem na sala já decorada. 舞 apresenta suas primeiras ideias enquanto ajeita um enfeite que ninguém havia considerado torto. ダン pergunta se o passeio terá espaço para sentar; ela responde que reservou dois momentos para comer. ティファ conta três, incluindo o lanche. キャミィ observa que o bolo ainda não entrou nessa soma.
+
+Definem o dia 24: trem pela manhã, compras de presentes em separado, almoço juntos e passeio até as iluminações. Cada um comprará algo para os outros três, com um orçamento aproximado. 舞 pergunta se “aproximado” permite exceções; recebe três olhares desconfiados.
+
+A previsão de neve muda a discussão para roupas. ダン elogia o casaco vermelho de 舞; ela pergunta se ele está economizando uma visita às lojas. ティファ escolhe um cachecol para キャミィ, que protesta que já sabe se vestir para o frio, mas continua segurando a peça.
+
+A ideia de passar a noite fora surge sem grande cerimônia. Conferem juntos uma opção de hotel e combinam levar o necessário numa bolsa discreta. 舞 afirma que isso transforma o passeio num encontro completo; ティファ lembra que já era um encontro antes da reserva.
+
+No final, cada um recebe uma tarefa. Só a lista dos presentes fica secreta. ダン tenta olhar a tela de 舞 e descobre que ela já estava tentando olhar a dele.
+
+### 695 — 雪の朝と、三つの贈り物
+*Uma manhã de neve e três presentes*
+
+Na manhã do dia 24, a neve cobre levemente os parapeitos. 舞 abre a cortina com entusiasmo e imediatamente reclama do frio junto à janela. キャミィ pergunta se a neve deveria ter vindo aquecida. Enquanto tomam café, ティファ confere se desligaram tudo; ダン procura as luvas que estão no bolso do casaco.
+
+No trem, dividem o banco e observam a paisagem. 舞 aquece as mãos nas de ダン; キャミィ ajusta o cachecol de ティファ depois de apontar que estava frouxo. O gesto fica mais demorado que a explicação.
+
+No centro, combinam horário e ponto de encontro antes de se separar. Começa uma pequena comédia de desvios: 舞 entra numa loja para evitar que ティファ veja sua sacola; キャミィ encontra ダン na mesma seção e os dois fingem interesse em prateleiras diferentes.
+
+As escolhas se baseiam nas preferências dos destinatários, não apenas em objetos “úteis”. ダン demora num detalhe de acabamento; ティファ troca uma opção depois de imaginar quem realmente a usaria. キャミィ descobre que escolher para pessoas conhecidas pode ser mais difícil do que esperava.
+
+Reúnem-se para o almoço com sacolas de tamanhos suspeitos. 舞 exige que ninguém tente identificar as lojas pelas embalagens. ダン aponta que ela mesma está inclinando a cabeça para ler uma etiqueta. Ela endireita a postura e pergunta onde vão comer.
+
+### 696 — ランチの話題は、秘密です
+*O assunto do almoço é segredo*
+
+Escolhem um restaurante aquecido e deixam os casacos perto da mesa. A primeira dificuldade é acomodar as sacolas sem revelar seu conteúdo. キャミィ propõe reuni-las num único lado; 舞 recusa porque “certas embalagens são reconhecíveis”. ティファ pergunta se ela está ajudando ou fornecendo pistas.
+
+Entre pratos quentes e bebidas, cada comentário parece esconder um presente. ダン pergunta casualmente se キャミィ prefere determinada cor. Ela encara a sacola dele. 「今、確認するのか？」. Ele afirma que se trata de uma pesquisa sem relação com o Natal.
+
+舞 tenta extrair informações de ティファ oferecendo uma parte de sua sobremesa. Recebe o doce dividido de volta e nenhuma resposta. キャミィ, que permaneceu em silêncio, acaba entregando uma pista ao perguntar se alguém já possui um objeto específico. Três pessoas respondem ao mesmo tempo: “Para quem?”
+
+A conversa se afasta das compras e chega às roupas da manhã, ao trem e ao número de fotografias que ダン já tirou. 舞 recorda sua exigência de não ser fotografada mastigando. Ele mostra uma imagem da neve pela janela e garante que aprendeu.
+
+Antes de sair, ティファ limpa discretamente um pouco de molho do rosto dele; 舞 observa e pergunta se também precisa passar por inspeção. キャミィ examina seu rosto com seriedade exagerada. O almoço termina em risadas, sem que nenhum segredo tenha permanecido completamente seguro.
+
+### 697 — ケーキの箱は、水平に
+*A caixa do bolo precisa ficar reta*
+
+À tarde, passeiam por lojas decoradas e pequenas barracas. Já não precisam correr atrás dos presentes, então as paradas acontecem por curiosidade: uma vitrine, uma música conhecida, um acessório que 舞 coloca diante do rosto de ダン apenas para ver sua reação.
+
+Dividem um lanche quente num canto protegido da neve. ティファ tenta falar enquanto segura o copo e o guardanapo; キャミィ pega um deles sem interromper a conversa. 舞 oferece um pedaço a ダン e o recolhe no último instante para soprar, lembrando que ainda está quente. Ele a acusa de prolongar a espera de propósito.
+
+Na confeitaria, a escolha do bolo exige mais negociação que a do restaurante. Concordam num bolo de morango e creme, com decoração natalina. ダン assume a caixa, e キャミィ avisa para mantê-la na horizontal. 舞 passa a repetir a instrução sempre que ele muda a sacola de mão.
+
+Antes do passeio noturno, fazem o check-in no hotel reservado. Conferem o quarto, deixam compras e bagagens e combinam a refrigeração do bolo, que será recolhido pela manhã. A cama ampla provoca comentários; o controle da iluminação provoca testes demais.
+
+ティファ interrompe a exploração lembrando que ainda vão sair. Já na porta, ダン pergunta se trouxeram tudo. 舞 aponta para suas mãos vazias: pela primeira vez naquele dia, ele não está carregando uma sacola sequer.
+
+### 698 — 光の下で、手をつないで
+*De mãos dadas sob as luzes*
+
+Com a cidade escurecendo, caminham até a área iluminada. A neve agora é fina, visível diante das lâmpadas. 舞, que vinha comentando todas as vitrines, diminui a voz ao chegar. ダン prepara a câmera, mas primeiro fica alguns instantes apenas olhando com elas.
+
+Começam em pares, trocando de posição conforme o caminho e as paradas. ティファ segura a mão de キャミィ dentro do bolso do casaco; 舞 apoia a cabeça no ombro de ダン enquanto esperam espaço diante de uma árvore iluminada.
+
+A fotografia dos quatro dá trabalho. Quando alguém se oferece para tirar, ダン explica o enquadramento mais do que precisa. 舞 o puxa para o lugar antes que a pessoa desista. A imagem sai boa — e uma segunda registra os quatro rindo da própria preparação.
+
+Param numa passagem menos movimentada. ティファ comenta que gosta de poder sair sem uma ocasião complicada por trás. キャミィ responde que uma fila para fotografias já oferece dificuldades suficientes. O comentário encerra qualquer risco de a conversa virar um discurso.
+
+ダン beija 舞, que permanece perto em vez de fazer uma provocação imediata. ティファ encosta os lábios nos de キャミィ e ajeita seu cachecol depois. Mais adiante, caminham os quatro próximos, decidindo qual instalação querem rever antes de seguir para o jantar. Ninguém consulta um cronograma.
+
+### 699 — ピザとワインと、四つの乾杯
+*Pizza, vinho e quatro brindes*
+
+Na pizzaria reservada, o calor do salão faz todos soltarem os ombros ao tirar os casacos. 舞 anuncia que precisa de algo quente; ダン aponta para o forno e pergunta se ela escolheu bem o endereço. キャミィ já está dividida entre duas pizzas, enquanto ティファ lê as opções de vinho.
+
+Pedem sabores diferentes para compartilhar e uma quantidade moderada de vinho, com água à mesa. O primeiro brinde quase acontece antes que todos tenham os copos. O segundo é interrompido porque ダン percebe que a manga de 舞 está perto de um prato. No terceiro, finalmente conseguem desejar feliz Natal.
+
+A conversa passa pelas compras e pelas luzes. キャミィ admite ter escolhido um presente muito depressa e demorado nos outros dois. ティファ pede que não revele qual foi o fácil. 舞 tenta adivinhar mesmo assim.
+
+O queijo de uma fatia se estica além do razoável, transformando o gesto elegante de ダン numa operação desajeitada. 舞 começa a rir; ele pergunta se existe uma proibição equivalente à fotografia de quem mastiga. Ela aceita o acordo apenas depois de ティファ confirmar que não registrou nada.
+
+Comem sem pressa, compartilhando as últimas fatias conforme os gostos de cada um. Ao sair, conferem pertences e seguem para o hotel. O frio aperta, mas o caminho é curto. 舞 entrelaça o braço no de ダン e sugere que o resto da noite não precisa de nenhum passeio.
+
+### 700 — 今夜は、四人だけの灯り
+*Esta noite, uma luz só para os quatro*
+
+De volta ao quarto, deixam os casacos e trocam os sapatos por chinelos. O contraste entre a cidade gelada e o ambiente aquecido provoca um suspiro coletivo. ダン experimenta um botão e acende luzes coloridas demais. キャミィ pede que a decoração não tente competir com o passeio.
+
+Depois de descansarem e beberem água, preparam o banho. A entrada dos quatro transforma qualquer intenção de elegância em negociação por espaço. 舞 reclama de um pé frio; ティファ acusa ダン de ter escolhido exatamente o lugar onde ela pretendia sentar. Ele oferece espaço, e a solução aproxima ainda mais o grupo.
+
+A conversa fica baixa, entre vapor, mãos entrelaçadas e beijos. ティファ se acomoda junto de キャミィ; 舞 descansa perto de ダン. Os carinhos circulam naturalmente entre os quatro, sem necessidade de manter uma divisão rígida ou transformar a noite numa apresentação.
+
+Mais tarde, já fora do banho, escolhem uma iluminação suave e deixam os celulares de lado. ダン agradece pelo dia; 舞 o interrompe com um beijo antes que ele comece um discurso. A intimidade continua entre os quatro, se amam ao mesmo tempo, não há distinção de casais. Há beijos, abraços, mãos no seios, bumbum, coxas. Beijos no corpo inteiro, nos mamilos, virilha, axilas, pescoço.
+
+A narrativa retorna com os quatro próximos, sob os lençóis, comentando alguma bobagem da pizzaria. キャミィ pergunta se colocaram o alarme. Ninguém quer se afastar para conferir. ティファ alcança o celular e resolve, recebendo três agradecimentos sonolentos.
+
+### 701 — おかえり、クリスマスの朝
+*Bem-vindos de volta, manhã de Natal*
+
+Na manhã do dia 25, o alarme toca antes que alguém queira sair da cama. 舞 tenta negociar mais alguns minutos; キャミィ lembra que o bolo os espera. ダン observa que essa é a primeira vez que uma sobremesa ajuda tanto a organizar a partida.
+
+Arrumam-se entre sacolas, cachecóis e a conferência de objetos esquecidos. Recolhem o bolo refrigerado e voltam de trem. Agora ninguém tenta esconder as embalagens: a dificuldade é impedir que tombem. 舞 encosta em ダン e afirma que ele recebeu a responsabilidade mais importante do Natal.
+
+Em casa, acendem as luzes da decoração e preparam café e chá. O bolo ocupa o centro da mesa, cercado pelos doze presentes. Decidem abrir um por vez, sem transformar os agradecimentos em discursos formais.
+
+舞 recebe uma pequena joia, um estojo para leques e uma seleção de doces. ダン abre uma caneta, uma toalha de treino e um cachecol. ティファ encontra um caderno de receitas, um avental e um pingente. キャミィ recebe luvas, uma manta e um marcador de livros com um gato. Cada presente vem acompanhado de uma razão simples, lembrada por quem escolheu.
+
+Os beijos e abraços interrompem a distribuição; o bolo precisa esperar mais do que previa. Quando finalmente comem, キャミィ descobre que deixaram uma fita presa em seu cabelo. Ninguém admite a autoria. A última fotografia registra a mesa ocupada, os presentes abertos e os quatro ainda de roupa de passeio, felizes demais para começar a arrumação.
+
+## Continuidade e direção
+
+- **Apartamento já decorado:** não repetir um capítulo de montagem; os enfeites aparecem no planejamento e acolhem o retorno.
+- **Neve como cenário:** suficiente para criar atmosfera e pequenas dificuldades, sem bloquear trens ou transformar o date numa aventura de sobrevivência.
+- **Compras realmente recíprocas:** cada um escolhe três presentes. As sugestões do capítulo 701 podem ser ajustadas caso algum objeto já tenha valor específico nos capítulos anteriores.
+- **Bolo com percurso definido:** compra à tarde, refrigeração durante o pernoite e retirada na manhã seguinte. Ele também vira uma piada recorrente sobre quem deve carregar a caixa.
+- **ホテル sem surpresa logística:** reserva e aceitação dos quatro ficam estabelecidas no 694; o check-in à tarde evita carregar todas as compras durante as iluminações.
+- **Romance dos quatro:** não é necessário preservar os vínculos de 舞 com ダン e ティファ com キャミィ, há gestos de carinho coletivo.
+- **Noite sem cobrança:** o capítulo 700 privilegia proximidade, humor e afeto; não retoma jogos ou papéis do arco 87.
+- **Encerramento em casa:** o hotel é parte do encontro, mas o ponto final é a mesa do apartamento, com bolo, presentes e nenhuma urgência para guardar as sacolas.

@@ -76,3 +76,17 @@ semelhante ao arco 59. 雨の週とダンジョンの夜編 (518–523) e contin
 no último mes do ano, o clima já começa a querer esfriar, depois de terminarem de assistir um filme/serie/anime com tema medieval, ダン pergunta se elas topam continuar a campanha de RPG. ダン prepara uma terceira campanha e leva o grupo de volta ao reino de アルディア. A voluptuosa rainha エルヴィラ pede ajuda para os quatro mercenários.
 O Torneio dos Reinos: A cada dez anos, uma cidade neutra sedia um grande torneio de combates, justas, magia e provas de astúcia. Enquanto competem pela glória e pelo prêmio, os personagens se envolvem em uma conspiração para assassinar os líderes presentes no evento. O grupo participa do torneio e no fim defendem a rainha da tentativa ded assassinato.
 舞, ティファ e キャミィ retomam suas personagens, enquanto decisões absurdas, falhas nos dados e flertes da rainha ameaçam destruir o planejamento do mestre. Os papéis originais permanecem ダン como mago/mestre, 舞 como ladra, ティファ como monge e キャミィ como guerreira.
+
+
+
+arco de natal
+Comédia / Slice of life / Sensual / Romântico
+arco de date e atividades natalinas, o apartamento já decorado, combinam a saída para o centro da cidade, há compras, almoço, janta, uma noite quente num love hotel, volta para casa para comer o bolo e trocar os presentes.
+1. planejamento, decidem onde ir, o que vestir, o que fazer;
+2. na véspera fria do natal, de manhã, pegam o trem para o centro da cidade, se separam e cada um faz compras de presentes para os outros três, no fim se reúnem para o almoço;
+3. almoço;
+4. passeiam juntos durante a tarde, comem algum coisinha, compram o bolo;
+5. passeio noturno para ver as decoraçoes iluminadas;
+6. jantar numa pizzaria com vinho;
+7. love hotel, banho juntos, noite de amor entre os quatro;
+8. dia do natal, volta para casa logo de manhã com várias sacolas e o bolo, trocam os presentes enquanto comem o bolo

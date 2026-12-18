@@ -371,7 +371,7 @@ No dia seguinte, ティファ acorda mais cedo e por causa das lembranças do tr
 
 Cotidiano distribuídos por alguns dias: supermercado, roupa para lavar, uma pequena reorganização da casa e uma noite sem programação. A graça está nas diferenças de hábitos dos quatro, sem transformar toda tarefa numa competição ou numa operação militar.
 
-## Arcos 86–90 (folclore, sem-rosto e jizo; Brincadeiras adultas; RPG; Rotina ; )
+## Arcos 86–90 (folclore, sem-rosto e jizo; Brincadeiras adultas; RPG; Rotina ; Natal)
 
 ### 86 — 672–676 - 昔語り編 — のっぺらぼうと笠地蔵 (Contos de outros tempos — O sem-rosto e os Jizō de chapéu)
 
@@ -389,4 +389,4 @@ Numa noite de dezembro, o grupo retoma a campanha de RPG no apartamento e volta 
 
 Um intervalo leve antes do encontro de Natal: despertador, comida, uma encomenda, fotografias e discussões sem importância — que os quatro conseguem prolongar bastante.
 
-### 90 —
+### 90 — 694–701 - 雪明かりと四人のクリスマス編 (O Natal dos quatro à luz da neve)
