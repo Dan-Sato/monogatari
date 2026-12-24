@@ -90,3 +90,20 @@ arco de date e atividades natalinas, o apartamento já decorado, combinam a saí
 6. jantar numa pizzaria com vinho;
 7. love hotel, banho juntos, noite de amor entre os quatro;
 8. dia do natal, volta para casa logo de manhã com várias sacolas e o bolo, trocam os presentes enquanto comem o bolo
+
+arco de ano novo
+Comédia / Slice of life / Romântico
+arco de atividades tradicionais de ano novo japponês, limpeza (a contragosto da 舞), presentear as vizinhas do apartamento, etc..
+uns 5 capítulos
+o capítulo final é a virada do ano, durante a virada, desejam coisas boas, e parabenizam 舞 pelo aniversário (1º de janeiro), há abraços e e beijos. no fim do capítulo, vão dormir depois de assistirem os fogos
+o arco seguinte será o arco do aniversário da 舞
+
+arco do aniversário da 舞
+Comédia / Slice of life / Romântico
+continua na manhã do dia 1º, 舞 terá um date presente com cada um dos três.
+o ultimo será com ダン com jantar romântico e noite num love hotel
+
+arco do aniversário da キャミイ
+Comédia / Slice of life / Romântico
+dia 6 de janeiro é o aniversário da キャミイ, ela terá um date presente com cada um dos três.
+o ultimo será com ティファ com jantar romântico e noite num love hotel. antes das duas saírem do apartamento, 舞 se joga no colo do ダン dizendo que a noite é só deles.

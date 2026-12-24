@@ -6246,69 +6246,114 @@
       "chapter_kanji": "第六百九十四章",
       "arc": "90 - 雪明かりと四人のクリスマス編",
       "group": "90 - 雪明かりと四人のクリスマス編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "クリスマスの予定は、四人分",
+      "file": "chapters/第694章　クリスマスの予定は、四人分.html",
+      "status": "existing"
     },
     {
       "chapter": 695,
       "chapter_kanji": "第六百九十五章",
       "arc": "90 - 雪明かりと四人のクリスマス編",
       "group": "90 - 雪明かりと四人のクリスマス編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "雪の朝と、三つの贈り物",
+      "file": "chapters/第695章　雪の朝と、三つの贈り物.html",
+      "status": "existing"
     },
     {
       "chapter": 696,
       "chapter_kanji": "第六百九十六章",
       "arc": "90 - 雪明かりと四人のクリスマス編",
       "group": "90 - 雪明かりと四人のクリスマス編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "ランチの話題は、秘密です",
+      "file": "chapters/第696章　ランチの話題は、秘密です.html",
+      "status": "existing"
     },
     {
       "chapter": 697,
       "chapter_kanji": "第六百九十七章",
       "arc": "90 - 雪明かりと四人のクリスマス編",
       "group": "90 - 雪明かりと四人のクリスマス編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "ケーキの箱は、水平に",
+      "file": "chapters/第697章　ケーキの箱は、水平に.html",
+      "status": "existing"
     },
     {
       "chapter": 698,
       "chapter_kanji": "第六百九十八章",
       "arc": "90 - 雪明かりと四人のクリスマス編",
       "group": "90 - 雪明かりと四人のクリスマス編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "光の下で、手をつないで",
+      "file": "chapters/第698章　光の下で、手をつないで.html",
+      "status": "existing"
     },
     {
       "chapter": 699,
       "chapter_kanji": "第六百九十九章",
       "arc": "90 - 雪明かりと四人のクリスマス編",
       "group": "90 - 雪明かりと四人のクリスマス編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "ピザとワインと、四つの乾杯",
+      "file": "chapters/第699章　ピザとワインと、四つの乾杯.html",
+      "status": "existing"
     },
     {
       "chapter": 700,
       "chapter_kanji": "第七百章",
       "arc": "90 - 雪明かりと四人のクリスマス編",
       "group": "90 - 雪明かりと四人のクリスマス編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "今夜は、四人だけの灯り",
+      "file": "chapters/第700章　今夜は、四人だけの灯り.html",
+      "status": "existing"
     },
     {
       "chapter": 701,
       "chapter_kanji": "第七百一章",
       "arc": "90 - 雪明かりと四人のクリスマス編",
       "group": "90 - 雪明かりと四人のクリスマス編",
+      "title": "おかえり、クリスマスの朝",
+      "file": "chapters/第701章　おかえり、クリスマスの朝.html",
+      "status": "existing"
+    },
+    {
+      "chapter": 702,
+      "chapter_kanji": "第七百二章",
+      "arc": "91 - 新年の誓い編",
+      "group": "91 - 新年の誓い編",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 703,
+      "chapter_kanji": "第七百三章",
+      "arc": "91 - 新年の誓い編",
+      "group": "91 - 新年の誓い編",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 704,
+      "chapter_kanji": "第七百四章",
+      "arc": "91 - 新年の誓い編",
+      "group": "91 - 新年の誓い編",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 705,
+      "chapter_kanji": "第七百五章",
+      "arc": "91 - 新年の誓い編",
+      "group": "91 - 新年の誓い編",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 706,
+      "chapter_kanji": "第七百六章",
+      "arc": "91 - 新年の誓い編",
+      "group": "91 - 新年の誓い編",
       "title": null,
       "file": null,
       "status": "planned"

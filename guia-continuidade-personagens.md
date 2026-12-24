@@ -14,7 +14,7 @@ _Projeto de leitura em japonês._
 - Cor do cabelo: Marrom
 - Herdeira do clã ninja 不知火流, agora 名誉当主 (chefe honorário)
 - Confiante, provocadora, sensual, lidera emocionalmente
-- SEMPRE carrega o leque (扇子) — mesmo de 浴衣 ou em combate (principal arma de combate)
+- SEMPRE carrega o leque (扇子) — mesmo de 浴衣 ou em combate (principal arma de combate), geralmente guardado entre os seios
 - Filosofia: 「蝶のように舞い、蜂のように刺す」
 - **Likes:** passar tempo com quem ama, presilha ornamental da avó falecida, tempo livre, Ozoni, ohagi
 - **Dislikes:** aranhas 🕷️
@@ -43,13 +43,13 @@ _Projeto de leitura em japonês._
 - Tipo sanguíneo: B
 - Cor dos olhos: Vermelho
 - Cor do cabelo: Marrom/Preto
-- Doce, expressiva, cuidadora, materna, bartender do 7th Heaven
+- Doce, gentil, tímida, expressiva, cuidadora, materna, bartender do 7th Heaven
 - Zangan-ryu: sem hesitação, golpes que penetram para dentro, fluxo contínuo
 - Membro da AVALANCHE (anti-Shinra)
 - Cicatriz no peito: ferida de Sephiroth — já revelada ao grupo (cap 317)
 - クラウド: existe no background, 「遠くにいる」 — não elaborar mais por ora
 - **Likes:** crianças, amigos, ajudar pessoas, treinar artes marciais
-- **Dislikes:** pessoas arrogantes, Shinra, Noites em claro
+- **Dislikes:** pessoas arrogantes, Shinra, Noites em claro, caranguejo/siri
 - **Hobbies:** trabalhar bar, tocar piano 🎹, treinar artes marciais
 - ❤️ キャミィ, dormem juntas
 - **Desenvolvimento:** Mais vocal sobre sentimentos; papel organizador do grupo; aprendeu respiração ninja com ホクトマル; já contou a história do passado visto no Traces of Two Pasts, e FFVII Remake;
