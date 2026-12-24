@@ -408,3 +408,10 @@ Os beijos e abraços interrompem a distribuição; o bolo precisa esperar mais d
 - **Romance dos quatro:** não é necessário preservar os vínculos de 舞 com ダン e ティファ com キャミィ, há gestos de carinho coletivo.
 - **Noite sem cobrança:** o capítulo 700 privilegia proximidade, humor e afeto; não retoma jogos ou papéis do arco 87.
 - **Encerramento em casa:** o hotel é parte do encontro, mas o ponto final é a mesa do apartamento, com bolo, presentes e nenhuma urgência para guardar as sacolas.
+
+## Os quatro personagens
+
+- **舞:** lidera o passeio, com o leque à mão em toda cena. Fica sem fala diante das luzes, bebe um pouco além da conta na pizzaria e insiste no 「水平に！」 do bolo. Recebe uma borboleta de prata (ティファ), um estojo de leque (ダン) e doces de あんこ (キャミィ). Dá a 「ダン」 o cachecol verde, a ティファ o avental e a キャミィ o brinco de gato.
+- **ダン:** fotografa com a câmera e protege o grupo, no trem e com o bolo, mas a 舞 o interrompe em todo discurso. Escolhe o estojo de leque pela costura e o pingente de golfinho para a ティファ. Ganha um estojo de câmera (キャミィ), uma toalha de treino (ティファ) e o cachecol (舞).
+- **ティファ:** organiza tudo (reserva a pizzaria, confere as coisas, programa o alarme) e explica os vinhos como bartender. Dá a borboleta, a toalha e a manta, e recebe um pingente de golfinho, um avental e um caderno de receitas. Fica emocionada com a frase da キャミィ no caderno.
+- **キャミィ:** atenta a detalhes (o bolo, a caixa, a cor do cachecol) e acompanhada pelo olhar assassino contra quem incomoda. Admite ter demorado mais no presente da 舞, que ela escolheu entre doces, e mais rápido no do ダン. No fim, diz o primeiro 「ただいま」 da casa e ganha as luvas, a manta e o brinco de gato.

@@ -390,3 +390,8 @@ Numa noite de dezembro, o grupo retoma a campanha de RPG no apartamento e volta 
 Um intervalo leve antes do encontro de Natal: despertador, comida, uma encomenda, fotografias e discussões sem importância — que os quatro conseguem prolongar bastante.
 
 ### 90 — 694–701 - 雪明かりと四人のクリスマス編 (O Natal dos quatro à luz da neve) ⭐⭐⭐⭐
+
+ os quatro planejam o dia 24 e saem de trem com neve fina. Compram os presentes em separado, almoçam juntos e passam a tarde entre lojas, lanche quente e a confeitaria 「こぐま堂」. Fazem o check-in no 「ホテル　星の灯り」 e passam a noite nas luzes, na pizzaria e no quarto, com banho e uma noite de intimidade entre os quatro, sem divisão de casais. De manhã voltam de trem, o ダン protegendo as garotas e o bolo, e abrem os doze presentes na mesa de casa.
+
+
+ ## Arcos 91-95 (ano novo; aniversário da 舞; aniverário da キャミィ;)

@@ -106,4 +106,4 @@ o ultimo será com ダン com jantar romântico e noite num love hotel
 arco do aniversário da キャミイ
 Comédia / Slice of life / Romântico
 dia 6 de janeiro é o aniversário da キャミイ, ela terá um date presente com cada um dos três.
-o ultimo será com ティファ com jantar romântico e noite num love hotel. antes das duas saírem do apartamento, 舞 se joga no colo do ダン dizendo que a noite é só deles.
+o ultimo será com ティファ com jantar romântico e noite num love hotel. antes das duas saírem do apartamento, 舞 se joga no colo do ダン dizendo que a noite é só deles (não é preciso descrever a cena da noite deles, só essa menção é suficiente, o foco é キャミィ e ティファ).
