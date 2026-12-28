@@ -100,10 +100,13 @@ o arco seguinte será o arco do aniversário da 舞
 
 arco do aniversário da 舞
 Comédia / Slice of life / Romântico
-continua na manhã do dia 1º, 舞 terá um date presente com cada um dos três.
-o ultimo será com ダン com jantar romântico e noite num love hotel
+continua na manhã do dia 1º, 舞 terá um date presente com cada um dos três. cada um propõe alguma atividade para o date.
+logo de manhã cedinho, キャミィ já acorda 舞 para o início do date, que acorda reclamando bastante. alguma atividade e café da manhã ou almoço (você decide o que fica melhor para a fluidez da história)
+na hora do almoço ou a tarde, dependendo do que vc decidiu, voltam pra casa, é a vez do date com a ティファ. almoço ou só passeio. depois do passeio vão a um bar de mulheres. e voltam pro apartamento.
+o ultimo será com ダン com jantar romântico e noite num love hotel.
+no dia seguinte voltam para casa, comentam que o atraso parece que está virando tradição. dão os presente, cantam parabéns e comem o ショートケーキ comprado em algum momento dos date
 
-arco do aniversário da キャミイ
+arco do aniversário da キャミィ
 Comédia / Slice of life / Romântico
-dia 6 de janeiro é o aniversário da キャミイ, ela terá um date presente com cada um dos três.
+dia 6 de janeiro é o aniversário da キャミィ, ela terá um date presente com cada um dos três.
 o ultimo será com ティファ com jantar romântico e noite num love hotel. antes das duas saírem do apartamento, 舞 se joga no colo do ダン dizendo que a noite é só deles (não é preciso descrever a cena da noite deles, só essa menção é suficiente, o foco é キャミィ e ティファ).

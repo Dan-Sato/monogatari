@@ -319,7 +319,7 @@ No fim, dividem o restante. A discussão sobre o passeio continua enquanto lavam
 - **Sem moral obrigatória:** cada episódio pode terminar numa piada ou numa tarefa concluída pela metade. A bobagem cotidiana é o próprio assunto do arco.
 
 
-## 90 — 雪明かりと四人のクリスマス編
+## 90 — 694–701 - 雪明かりと四人のクリスマス編
 *O Natal dos quatro à luz da neve*
 
 **Oito capítulos, 694–701**, entre os preparativos, a véspera e a manhã de Natal. O passeio terá uma progressão confortável: compras separadas, reencontro para o almoço, tarde descontraída, luzes, jantar e uma noite reservada aos quatro, com intimidade.

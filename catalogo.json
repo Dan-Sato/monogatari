@@ -6318,42 +6318,87 @@
       "chapter_kanji": "第七百二章",
       "arc": "91 - 新年の誓い編",
       "group": "91 - 新年の誓い編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "大掃除からは、逃げられない",
+      "file": "chapters/第702章　大掃除からは、逃げられない.html",
+      "status": "existing"
     },
     {
       "chapter": 703,
       "chapter_kanji": "第七百三章",
       "arc": "91 - 新年の誓い編",
       "group": "91 - 新年の誓い編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "「今年もありがとう」を、小さな包みに",
+      "file": "chapters/第703章　「今年もありがとう」を、小さな包みに.html",
+      "status": "existing"
     },
     {
       "chapter": 704,
       "chapter_kanji": "第七百四章",
       "arc": "91 - 新年の誓い編",
       "group": "91 - 新年の誓い編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "お正月の支度と、つまみ食い",
+      "file": "chapters/第704章　お正月の支度と、つまみ食い.html",
+      "status": "existing"
     },
     {
       "chapter": 705,
       "chapter_kanji": "第七百五章",
       "arc": "91 - 新年の誓い編",
       "group": "91 - 新年の誓い編",
-      "title": null,
-      "file": null,
-      "status": "planned"
+      "title": "大晦日、そばがのびる前に",
+      "file": "chapters/第705章　大晦日、そばがのびる前に.html",
+      "status": "existing"
     },
     {
       "chapter": 706,
       "chapter_kanji": "第七百六章",
       "arc": "91 - 新年の誓い編",
       "group": "91 - 新年の誓い編",
+      "title": "あけましておめでとう、そして舞へ",
+      "file": "chapters/第706章　あけましておめでとう、そして舞へ.html",
+      "status": "existing"
+    },
+    {
+      "chapter": 707,
+      "chapter_kanji": "第七百七章",
+      "arc": "92 -",
+      "group": "92 -",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 708,
+      "chapter_kanji": "第七百八章",
+      "arc": "92 -",
+      "group": "92 -",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 709,
+      "chapter_kanji": "第七百九章",
+      "arc": "92 -",
+      "group": "92 -",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 710,
+      "chapter_kanji": "第七百十章",
+      "arc": "92 -",
+      "group": "92 -",
+      "title": null,
+      "file": null,
+      "status": "planned"
+    },
+    {
+      "chapter": 711,
+      "chapter_kanji": "第七百十一章",
+      "arc": "92 -",
+      "group": "92 -",
       "title": null,
       "file": null,
       "status": "planned"

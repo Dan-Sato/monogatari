@@ -543,6 +543,12 @@
     "arc": "91 - 新年の誓い編",
     "start": 702,
     "end": 706,
+    "status": "ok"
+  },
+  {
+    "arc": "92 -",
+    "start": 707,
+    "end": 711,
     "status": "planned"
   }
 ]

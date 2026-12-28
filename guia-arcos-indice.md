@@ -391,7 +391,15 @@ Um intervalo leve antes do encontro de Natal: despertador, comida, uma encomenda
 
 ### 90 — 694–701 - 雪明かりと四人のクリスマス編 (O Natal dos quatro à luz da neve) ⭐⭐⭐⭐
 
- os quatro planejam o dia 24 e saem de trem com neve fina. Compram os presentes em separado, almoçam juntos e passam a tarde entre lojas, lanche quente e a confeitaria 「こぐま堂」. Fazem o check-in no 「ホテル　星の灯り」 e passam a noite nas luzes, na pizzaria e no quarto, com banho e uma noite de intimidade entre os quatro, sem divisão de casais. De manhã voltam de trem, o ダン protegendo as garotas e o bolo, e abrem os doze presentes na mesa de casa.
+Os quatro planejam o dia 24 e saem de trem com neve fina. Compram os presentes em separado, almoçam juntos e passam a tarde entre lojas, lanche quente e a confeitaria 「こぐま堂」. Fazem o check-in no 「ホテル　星の灯り」 e passam a noite nas luzes, na pizzaria e no quarto, com banho e uma noite de intimidade entre os quatro, sem divisão de casais. De manhã voltam de trem, o ダン protegendo as garotas e o bolo, e abrem os doze presentes na mesa de casa.
 
 
- ## Arcos 91-95 (ano novo; aniversário da 舞; aniverário da キャミィ;)
+## Arcos 91-95 (ano novo; aniversário da 舞; aniverário da キャミィ;)
+
+
+## 91 — 702–706 - 新年の誓い編 (Promessas de Ano-Novo)
+
+Entre os últimos dias de dezembro e a madrugada de 1º de janeiro. O arco acompanha a preparação da casa, os agradecimentos à vizinhança, a comida e uma virada aconchegante. As “promessas” do título serão pequenas intenções compartilhadas, sem repetir uma grande retrospectiva.
+A base tradicional será o 大掃除, a decoração de Ano-Novo, o preparo de algumas comidas e o 年越しそば na noite do dia 31. Para os fogos, uma transmissão pela televisão. As badaladas de 除夜の鐘 também entram na programação, preservando a ambientação japonesa.
+
+## 92
