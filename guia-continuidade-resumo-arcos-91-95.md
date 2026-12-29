@@ -65,3 +65,94 @@ Quando começam os bocejos, desligam a TV e recolhem as xícaras. Já sozinhos n
 - Os fogos são vistos numa transmissão, sem indicar um evento real específico ou garantir que ocorram diante do prédio.
 - O aniversário começa com abraços e beijos à meia-noite. Passeio, bolo, presentes e celebração principal ficam inteiramente para o arco seguinte.
 - O capítulo final termina com os quatro indo dormir, sem adiantar a manhã de 1º de janeiro nem introduzir uma nova pendência.
+
+## 92 — 舞の誕生日編 — 三つのデートと、翌朝のケーキ
+*O aniversário de 舞 — Três encontros e o bolo da manhã seguinte*
+
+**Seis capítulos, 707–712**, da manhã de 1º de janeiro até o retorno para casa no dia 2. Cada encontro terá uma personalidade própria: キャミィ propõe uma saída ao amanhecer com café da manhã; ティファ organiza almoço, passeio e uma parada num bar de mulheres; ダン encerra com jantar e pernoite. O sexto capítulo reúne os quatro para presentes, parabéns e bolo.
+
+
+### 707 — 誕生日なのに、もう起きるの？
+*É meu aniversário e já tenho que levantar?*
+
+Ainda está escuro quando キャミィ bate à porta e chama 舞. De dentro da cama, ela responde que a aniversariante ainda não começou o expediente. ダン tenta esconder o riso e recebe um puxão na manga: se está acordado, poderia ajudá-la a negociar.
+
+キャミィ explica que preparou o primeiro encontro e que precisam sair logo. 舞 pergunta se ganhou um passeio ou uma convocação. Mesmo reclamando, veste roupas quentes e aceita a mão oferecida na entrada.
+
+O destino é um mirante próximo, escolhido para ver o primeiro nascer do sol. Não há corrida nem treino escondido: キャミィ trouxe uma bebida quente e algo para sentarem. 舞 admite que esperava uma sequência de alongamentos. 「今日は、そういう日じゃない」.
+
+Enquanto o céu clareia, a conversa fica mais tranquila. キャミィ agradece pela companhia ao longo do ano; 舞 a provoca por ter escolhido um horário em que ela mal consegue responder. Depois, aproxima-se e lhe dá um beijo demorado.
+
+Seguem para um café de hotel com mesa reservada. Já aquecida, 舞 come com disposição e pergunta se pode retirar oficialmente as reclamações. キャミィ aceita apenas as relacionadas ao passeio: as do despertador parecem sinceras demais.
+
+Voltam para casa no fim da manhã. Ao encontrar ティファ esperando, 舞 anuncia que aceita o segundo encontro — desde que ninguém proponha outra alvorada.
+
+### 708 — 次のデートは、寄り道つき
+*O próximo encontro inclui alguns desvios*
+
+Depois de um descanso, ティファ convida 舞 para almoçar. Ela troca de roupa e pergunta se existe alguma orientação secreta. 「歩きやすい靴かな」. 舞 olha desconfiada: essa recomendação também poderia anunciar uma caminhada longa demais.
+
+O almoço acontece num restaurante pequeno, reservado com antecedência. ティファ escolheu um lugar em que podem conversar sem pressa. 舞 tenta descobrir quantas mensagens os outros três trocaram para organizar o dia; recebe apenas a confirmação de que ela foi tema de uma quantidade considerável de discussões.
+
+Durante a tarde, passeiam de mãos dadas e param diante das vitrines. ティファ sugere uma brincadeira: escolher, sem comprar, a roupa mais improvável para a outra. ティファ encontra um conjunto excessivamente comportado; 舞 responde com um acessório espalhafatoso que ela insiste conseguir usar com elegância.
+
+No caminho, retiram um ショートケーキ de morango encomendado numa confeitaria. A mensagem na placa é conferida, e combinam levá-lo para a geladeira depois da próxima parada. 舞 pergunta se ganhou o direito de provar o creme. ティファ protege a caixa.
+
+Ao anoitecer, ela anuncia mais um destino: um bar de mulheres, já consultado sobre o funcionamento no feriado. 舞 abre um sorriso. Finalmente entende por que ティファ não quis explicar o roteiro inteiro à mesa.
+
+### 709 — バースデーガールに、一杯
+*Um brinde à aniversariante*
+
+No bar, deixam os casacos e acomodam a caixa do bolo sob refrigeração, conforme combinado. 舞 observa o ambiente e pergunta se ティファ pretende avaliar as bebidas como profissional. Ela responde que, naquela noite, prefere começar como acompanhante, mas o bartenderismo fala mais alto e acaba avaliando as bebidas.
+
+Escolhem um balcão tranquilo. ティファ pede um drinque leve; 舞 aceita uma sugestão sem perder a oportunidade de dizer que está sendo muito bem tratada. Quando a atendente descobre o aniversário, deseja felicidades e comenta que as duas formam um belo casal. ティファ sorri antes de 舞 responder: 「今日は、この人とのデートなの」.
+
+A conversa alterna elogios sinceros e bobagens. 舞 quer saber se キャミィ exigiu um relatório do passeio. ティファ diz que a única recomendação foi devolvê-la alimentada. Ela considera a missão cumprida, mas pede que não usem essa expressão na frente da interessada.
+
+Ao ouvir uma música conhecida, 舞 convida ティファ para dançar. Não fazem uma apresentação: erram um passo, riem perto demais e terminam num beijo. De volta ao balcão, brindam ao aniversário com mais água do que bebida restante.
+
+Retiram o bolo e voltam ao apartamento. キャミィ guarda a caixa; ダン aparece pronto para sair. 舞 o examina de cima a baixo e pede um minuto para trocar de roupa: não pretende ser a única pessoa do próximo encontro que ainda está improvisando.
+
+### 710 — ごちそうと、君の笑顔
+*Um jantar especial e o seu sorriso*
+
+ダン leva 舞 a um restaurante de luz suave, de compida típica japonesa, sem tentar transformar cada gesto numa cerimônia. Mesmo assim, ela percebe que ele conferiu a reserva duas vezes. Pergunta se existe uma ficha com respostas para a conversa; ele diz que a perdeu quando ela apareceu pronta.
+
+O jantar avança entre comida, risadas e relatos dos encontros anteriores. 舞 descreve o despertar como uma injustiça cuidadosamente planejada, mas admite que o nascer do sol valeu a saída. ダン pergunta pelo passeio com ティファ e descobre que houve dança. Ela oferece uma demonstração depois, desde que ele não tente esconder os pés sob a mesa.
+
+Quando ficam mais quietos, ele pergunta do que ela mais gostou. 舞 responde que cada um pensou em estar com ela de um jeito diferente. Depois acrescenta que ainda está avaliando o último candidato.
+
+### 711 — 今夜は、まだ帰らない
+*Esta noite ainda não vamos voltar*
+
+Seguem para o love hotel reservado. ダン havia avisado sobre o pernoite; não existe pressão para prolongar a noite nem preocupação com bagagens esquecidas. No quarto, o primeiro desafio é descobrir como diminuir uma iluminação exageradamente romântica.
+
+Tomam banho, trocam beijos e se acomodam juntos. A intimidade continua. 
+
+Mais tarde, sob o lençol, 舞 diz que foi um aniversário ótimo. Ele lembra que ainda falta o bolo. Ela olha o relógio e ri: conseguiram atravessar o dia inteiro sem chegar à própria festa.
+
+### 712 — 一日遅れも、悪くない
+*Um dia de atraso também não é ruim*
+
+Na manhã do dia 2, 舞 e ダン voltam ao apartamento e encontram ティファ preparando as bebidas, enquanto キャミィ organiza a mesa. A primeira pergunta de 舞 é sobre o bolo. A segunda, sobre por que todos estão sorrindo daquele jeito.
+
+ダン observa que deixar a sobremesa para a manhã seguinte está virando tradição. ティファ corrige: desta vez, adiaram os parabéns também. 舞 protesta que já recebeu felicitações suficientes para cobrir dois aniversários, mas senta depressa quando vê a caixa.
+
+Antes de cortar, entregam os presentes. キャミィ escolheu uma caixa de costura com divisórias; ティファ, uma jarra pequena para seus arranjos florais; ダン, um álbum com espaço para novas fotografias e uma imagem dos quatro na primeira página. 舞 abre cada pacote, comenta as escolhas e distribui abraços e beijos sem tentar disfarçar a alegria.
+
+Cantam parabéns, um pouco desencontrados. Ela apaga a vela e se recusa a revelar o pedido. キャミィ pergunta apenas se envolve todos lavarem a louça por ela. O silêncio divertido parece uma resposta suficiente.
+
+Ao dividir o ショートケーキ, discutem quem ficará com o morango que se soltou da decoração. 舞 o recolhe antes da votação: ainda estão comemorando seu aniversário.
+
+O arco termina com os quatro à mesa, comparando os encontros e escolhendo uma fotografia para o álbum. Dessa vez, ninguém está com pressa de sair.
+
+## Continuidade e direção
+
+- Os encontros são presentes de tempo e atenção, não uma competição. 舞 pode comparar as surpresas por brincadeira, mas não precisa escolher um “vencedor”.
+- A saída com キャミィ será curta e tranquila. O humor vem de acordar cedo depois da virada, não de obrigar a aniversariante a treinar.
+- O almoço fica com ティファ, permitindo uma manhã completa com キャミィ e uma passagem gradual do passeio ao bar.
+- Restaurante, café, confeitaria e bar serão estabelecimentos fictícios com funcionamento previamente confirmado dentro da história, evitando depender de lojas abertas por conveniência no feriado.
+- O bolo é retirado no 708, refrigerado durante a passagem pelo bar e levado ao apartamento no 709. Não acompanha o jantar nem o pernoite.
+- O bar oferece intimidade e diversão às duas, sem introduzir ciúmes ou uma rival romântica desnecessária.
+- Os presentes físicos ficam guardados para o 711. A presilha da avó não é substituída, e as escolhas procuram não repetir os presentes natalinos propostos anteriormente.
+- A noite com ダン privilegia conversa, humor e romance. A festa coletiva no dia seguinte fecha o arco, em vez de funcionar apenas como epílogo do casal.

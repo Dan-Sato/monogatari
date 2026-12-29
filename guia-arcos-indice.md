@@ -399,7 +399,6 @@ Os quatro planejam o dia 24 e saem de trem com neve fina. Compram os presentes e
 
 ## 91 — 702–706 - 新年の誓い編 (Promessas de Ano-Novo)
 
-Entre os últimos dias de dezembro e a madrugada de 1º de janeiro. O arco acompanha a preparação da casa, os agradecimentos à vizinhança, a comida e uma virada aconchegante. As “promessas” do título serão pequenas intenções compartilhadas, sem repetir uma grande retrospectiva.
-A base tradicional será o 大掃除, a decoração de Ano-Novo, o preparo de algumas comidas e o 年越しそば na noite do dia 31. Para os fogos, uma transmissão pela televisão. As badaladas de 除夜の鐘 também entram na programação, preservando a ambientação japonesa.
+新年の誓い編 (702–706) mostra os quatro na última semana do ano. Faxinam, entregam lembranças às vizinhas e recebem as cartas das amigas. Depois preparam o osechi, comem o 年越しそば e passam a virada juntos, onde surpreendem a 舞 com seu aniversário à meia-noite. O arco acaba com o casal 舞 e ダン no próprio quarto, e a celebração do aniversário fica para o arco seguinte.
 
-## 92
+## 92 — 707–712 - 舞の誕生日編 — 三つのデートと、翌朝のケーキ (O aniversário de 舞 — Três encontros e o bolo da manhã seguinte)
